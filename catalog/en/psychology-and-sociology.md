@@ -5,7 +5,7 @@
 
 Psychology, sociology, social work, anthropology, and human behavior open resources.
 
-**Total in this category:** 138 links.
+**Total in this category:** 155 links.
 
 | Name | URL | License / Access | Notes |
 | --- | --- | --- | --- |
@@ -40,6 +40,23 @@ Psychology, sociology, social work, anthropology, and human behavior open resour
 | Educational Psychology | <https://open.umn.edu/opentextbooks/textbooks/educational-psychology> | CC BY | Open Textbook Library open textbook (CC BY) by Kelvin Seifert, Rosemary Sutton. Subjects: . Free PDF download on book page |
 | Psychology | <https://open.umn.edu/opentextbooks/textbooks/psychology> | CC BY | Open Textbook Library open textbook (CC BY) by Rose Spielman, Kathryn Dumper, William Jenkins, Marilyn D. Lovett. Subjects: . Free PDF download on book page |
 | Introduction to Sociology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-sociology-2nd-canadian-edition> | CC BY | Open Textbook Library open textbook (CC BY) by William Little, Ron McGivern. Subjects: . Free PDF download on book page |
+| Health Education | <https://open.umn.edu/opentextbooks/textbooks/health-education> | CC BY | Open Textbook Library open textbook (CC BY) by College of the Canyons. Subjects: . Free PDF download on book page |
+| Introduction to the American Criminal Justice System | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-the-american-criminal-justice-system> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Alison S. Burke, David E. Carter, Brian Fedorek, Tiffany L. Morey, Lore Rutz-Burri, Shanell Sanchez. Subjects: . Free PDF download on book page |
+| Introduction to Community Psychology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-community-psychology> | CC BY | Open Textbook Library open textbook (CC BY) by Leonard A. Jason, Olya Glantsman, Jack F. O'Brien. Subjects: . Free PDF download on book page |
+| Psychology: The Science of Human Potential | <https://open.umn.edu/opentextbooks/textbooks/psychology-the-science-of-human-potential> | CC BY | Open Textbook Library open textbook (CC BY) by Jeffrey Levy. Subjects: . Free PDF download on book page |
+| Classical Sociological Theory and Foundations of American Sociology | <https://open.umn.edu/opentextbooks/textbooks/classical-sociological-theory-and-foundations-of-american-sociology-hurst> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Allison L. Hurst. Subjects: . Free PDF download on book page |
+| Trauma Informed Behaviour Support: A Practical Guide to Developing Resilient Learners | <https://open.umn.edu/opentextbooks/textbooks/trauma-informed-behaviour-support-a-practical-guide-to-developing-resilient-learners> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Kay Ayre, Govind Krishnamoorthy. Subjects: . Free PDF download on book page |
+| Case Studies in Community Psychology Practice: A Global Lens | <https://open.umn.edu/opentextbooks/textbooks/case-studies-in-community-psychology-practice-a-global-lens> | CC BY | Open Textbook Library open textbook (CC BY) by Geraldine L. Palmer, Todd L. Rogers, Judah Viola, Maronica Engel. Subjects: . Free PDF download on book page |
+| Introduction to Anthropology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-anthropology> | CC BY | Open Textbook Library open textbook (CC BY) by Jennifer Hasty, David G. Lewis, Marjorie M. Snipes. Subjects: . Free PDF download on book page |
+| Essentials of Exercise and Sport Psychology: An Open Access Textbook | <https://open.umn.edu/opentextbooks/textbooks/essentials-of-exercise-and-sport-psychology-an-open-access-textbook> | CC BY | Open Textbook Library open textbook (CC BY) by multiple authors. Subjects: . Free PDF download on book page |
+| Individual and Family Development, Health, and Well-being | <https://open.umn.edu/opentextbooks/textbooks/individual-and-family-development-health-and-well-being> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Diana Lang, Nicholas Cone. Subjects: . Free PDF download on book page |
+| Introduction to Criminology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology> | CC BY | Open Textbook Library open textbook (CC BY) by multiple authors. Subjects: . Free PDF download on book page |
+| Psychology of Language | <https://open.umn.edu/opentextbooks/textbooks/psychology-of-language> | CC BY | Open Textbook Library open textbook (CC BY) by Dinesh Ramoo. Subjects: . Free PDF download on book page |
+| Lifespan Development | <https://open.umn.edu/opentextbooks/textbooks/lifespan-development> | CC BY | Open Textbook Library open textbook (CC BY) by Diana Riser, Rose Spielman, David Biek. Subjects: . Free PDF download on book page |
+| Sociology of Gender: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-of-gender-an-equity-lens> | CC BY | Open Textbook Library open textbook (CC BY) by Heidi Esbensen, Dana Pertermann, Nora Karena. Subjects: . Free PDF download on book page |
+| Introduction to Criminology: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology-an-equity-lens> | CC BY | Open Textbook Library open textbook (CC BY) by Jessica René Peterson, Taryn VanderPyl. Subjects: . Free PDF download on book page |
+| Sociology in Everyday Life: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-in-everyday-life> | CC BY | Open Textbook Library open textbook (CC BY) by Jennifer Puentes, Matthew Gougherty. Subjects: . Free PDF download on book page |
+| Understanding Human Development: Prenatal Through Adolescence | <https://open.umn.edu/opentextbooks/textbooks/understanding-human-development-prenatal-through-adolescence> | CC BY | Open Textbook Library open textbook (CC BY) by Terese Jones, Christina Belli, Esmeralda Janeth Julyan. Subjects: . Free PDF download on book page |
 | ATD Introduction to Sociology | <https://openfl.pressbooks.pub/alamosociology/> | CC BY | Open textbook by Curtis Ogland, Alamo Colleges (~755,017 words). Subjects: Sociology. Free PDF/EPUB download on source page |
 | General Psychology | <https://acd.pressbooks.pub/generalpsychologysac/> | CC BY-SA | Open textbook by Pamela Morris, Olimpia Calaway (~721,853 words). Subjects: Psychology. Free PDF/EPUB download on source page |
 | Seven Themes, One Psychology | <https://viva.pressbooks.pub/psycsci/> | CC BY-SA | Open textbook by Alison Heinhold Melley, Anna S. Caruso (~571,644 words). Subjects: Psychology; Psychology. Free PDF/EPUB download on source page |

@@ -5,7 +5,7 @@
 
 Machine learning, deep learning, LLMs, data science, and analytics courses and open books.
 
-**Total in this category:** 138 links.
+**Total in this category:** 145 links.
 
 | Name | URL | License / Access | Notes |
 | --- | --- | --- | --- |
@@ -49,6 +49,13 @@ Machine learning, deep learning, LLMs, data science, and analytics courses and o
 | Hugging Face Spaces & Models Hub | <https://huggingface.co/models> | Free access | Open models, datasets, and interactive ML demos to learn from. |
 | Papers With Code | <https://huggingface.co/papers/trending> | Free access | ML papers linked to open-source code implementations and benchmarks. |
 | Dive into Deep Learning | <https://github.com/d2l-ai/d2l-en> | CC BY-SA | By Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola (CC BY-SA 4.0). Free open textbook. Download: https://github.com/d2l-ai/d2l-en/releases/download/v1.0.3/d2l-en-FULL-1.0.3.pdf |
+| Management Communication 320: Strategic Insights and Practical Skills for Modern Business Communication Leaders | <https://open.umn.edu/opentextbooks/textbooks/management-communication> | CC BY | Open Textbook Library open textbook (CC BY) by Elizabeth A. Dixon, Lisa Thomas. Subjects: . Free PDF download on book page |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-one-introduction-to-data-science> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Stephen Davies. Subjects: . Free PDF download on book page |
+| Exploring the Arts: A Brief Introduction to Art, Theatre, Music, and Dance | <https://open.umn.edu/opentextbooks/textbooks/exploring-the-arts-a-brief-introduction-to-art-theatre-music-and-dance> | CC BY | Open Textbook Library open textbook (CC BY) by Doris Hall, Kimberly Berkeley, Nubia Nurain Khan. Subjects: . Free PDF download on book page |
+| Artificial Intelligence and Librarianship | <https://open.umn.edu/opentextbooks/textbooks/artificial-intelligence-and-librarianship> | CC BY | Open Textbook Library open textbook (CC BY) by Martin Frické. Subjects: . Free PDF download on book page |
+| Gateway to Business Analytics with Microsoft Excel® | <https://open.umn.edu/opentextbooks/textbooks/gateway-to-business-analytics-with-microsoft-excel> | CC BY | Open Textbook Library open textbook (CC BY) by Humberto Barreto. Subjects: . Free PDF download on book page |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-two-foundations-for-data-science> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Stephen Davies. Subjects: . Free PDF download on book page |
+| The Learn-It-All Educator - A Guidebook for Training Brains, Not Replacing Them | <https://open.umn.edu/opentextbooks/textbooks/the-learn-it-all-educator-a-guidebook-for-training-brains-not-replacing-them> | CC BY | Open Textbook Library open textbook (CC BY) by Szymon Machajewski. Subjects: . Free PDF download on book page |
 | microsoft/generative-ai-for-beginners | <https://github.com/microsoft/generative-ai-for-beginners> | 125k★ | 21 Lessons, Get Started Building with Generative AI (GitHub: 125,990 stars, license: MIT) |
 | rasbt/LLMs-from-scratch | <https://github.com/rasbt/LLMs-from-scratch> | 110k★ | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step (GitHub: 110,516 stars, license: NOASSERTION) |
 | microsoft/ML-For-Beginners | <https://github.com/microsoft/ML-For-Beginners> | 93k★ | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all (GitHub: 93,031 stars, license: MIT) |

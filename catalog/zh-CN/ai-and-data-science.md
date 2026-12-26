@@ -5,7 +5,7 @@
 
 机器学习、深度学习、大语言模型、数据科学与分析课程及开放教材。
 
-**本分类链接数量：** 138 条。
+**本分类链接数量：** 145 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -49,6 +49,13 @@
 | Hugging Face 模型与体验中心 | <https://huggingface.co/models> | 免费访问 | 开源模型、数据集与可直接体验的 AI Demo。 |
 | Papers With Code 论文与代码 | <https://huggingface.co/papers/trending> | 免费访问 | 将机器学习论文与开源代码及排行榜对应。 |
 | Dive into Deep Learning | <https://github.com/d2l-ai/d2l-en> | CC BY-SA | 作者：Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola，许可证：CC BY-SA 4.0，可直接下载阅读的开放教材。 下载地址：https://github.com/d2l-ai/d2l-en/releases/download/v1.0.3/d2l-en-FULL-1.0.3.pdf |
+| Management Communication 320: Strategic Insights and Practical Skills for Modern Business Communication Leaders | <https://open.umn.edu/opentextbooks/textbooks/management-communication> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Elizabeth A. Dixon, Lisa Thomas。学科：。书页可免费下载 PDF |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-one-introduction-to-data-science> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科：。书页可免费下载 PDF |
+| Exploring the Arts: A Brief Introduction to Art, Theatre, Music, and Dance | <https://open.umn.edu/opentextbooks/textbooks/exploring-the-arts-a-brief-introduction-to-art-theatre-music-and-dance> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Doris Hall, Kimberly Berkeley, Nubia Nurain Khan。学科：。书页可免费下载 PDF |
+| Artificial Intelligence and Librarianship | <https://open.umn.edu/opentextbooks/textbooks/artificial-intelligence-and-librarianship> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Martin Frické。学科：。书页可免费下载 PDF |
+| Gateway to Business Analytics with Microsoft Excel® | <https://open.umn.edu/opentextbooks/textbooks/gateway-to-business-analytics-with-microsoft-excel> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Humberto Barreto。学科：。书页可免费下载 PDF |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-two-foundations-for-data-science> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科：。书页可免费下载 PDF |
+| The Learn-It-All Educator - A Guidebook for Training Brains, Not Replacing Them | <https://open.umn.edu/opentextbooks/textbooks/the-learn-it-all-educator-a-guidebook-for-training-brains-not-replacing-them> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Szymon Machajewski。学科：。书页可免费下载 PDF |
 | microsoft/generative-ai-for-beginners | <https://github.com/microsoft/generative-ai-for-beginners> | 125k★ | 21 Lessons, Get Started Building with Generative AI（GitHub 星标 125,990，许可证：MIT） |
 | rasbt/LLMs-from-scratch | <https://github.com/rasbt/LLMs-from-scratch> | 110k★ | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step（GitHub 星标 110,516，许可证：NOASSERTION） |
 | microsoft/ML-For-Beginners | <https://github.com/microsoft/ML-For-Beginners> | 93k★ | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all（GitHub 星标 93,031，许可证：MIT） |

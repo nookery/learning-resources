@@ -5,7 +5,7 @@
 
 代数、微积分、离散数学、线性代数、几何、概率统计与形式逻辑。
 
-**本分类链接数量：** 158 条。
+**本分类链接数量：** 201 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -81,6 +81,49 @@
 | Elementary Algebra | <https://open.umn.edu/opentextbooks/textbooks/elementary-algebra-2017> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lynn Marecek, MaryAnne Anthony-Smith。学科：。书页可免费下载 PDF |
 | Statistical Inference For Everyone | <https://open.umn.edu/opentextbooks/textbooks/statistical-inference-for-everyone> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Brian Blais。学科：。书页可免费下载 PDF |
 | Advanced Problems in Mathematics: Preparing for University | <https://open.umn.edu/opentextbooks/textbooks/advanced-problems-in-mathematics-preparing-for-university> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Stephen Siklos。学科：。书页可免费下载 PDF |
+| Introductory Business Statistics | <https://open.umn.edu/opentextbooks/textbooks/introductory-business-statistics-2017> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lex Holmes, Barbara Illowsky, Susan Dean。学科：。书页可免费下载 PDF |
+| Ordinary Differential Equations | <https://open.umn.edu/opentextbooks/textbooks/ordinary-differential-equations> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Stephen Wiggins。学科：。书页可免费下载 PDF |
+| Intermediate Algebra | <https://open.umn.edu/opentextbooks/textbooks/intermediate-algebra-2017> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lynn Marecek, Andrea Honeycutt Mathis。学科：。书页可免费下载 PDF |
+| Introduction to Modern Statistics | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-modern-statistics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Mine Çetinkaya-Rundel, Jo Hardin。学科：。书页可免费下载 PDF |
+| Introduction to GNU Octave: A brief tutorial for linear algebra and calculus students | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-gnu-octave-a-brief-tutorial-for-linear-algebra-and-calculus-students> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jason Lachniet。学科：。书页可免费下载 PDF |
+| Learning Statistics with R: A tutorial for psychology students and other beginners | <https://open.umn.edu/opentextbooks/textbooks/learning-statistics-with-r-a-tutorial-for-psychology-students-and-other-beginners> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Danielle Navarro。学科：。书页可免费下载 PDF |
+| Mathematics for Elementary Teachers | <https://open.umn.edu/opentextbooks/textbooks/mathematics-for-elementary-teachers> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Michelle Manes。学科：。书页可免费下载 PDF |
+| Open Resources for Community College Algebra | <https://open.umn.edu/opentextbooks/textbooks/open-resources-for-community-college-algebra> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Portland Community College Faculty。学科：。书页可免费下载 PDF |
+| Advanced Water Mathematics | <https://open.umn.edu/opentextbooks/textbooks/advanced-waterworks-mathematics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Michael Alvord。学科：。书页可免费下载 PDF |
+| Lies, Damned Lies, or Statistics: How to Tell the Truth with Statistics | <https://open.umn.edu/opentextbooks/textbooks/lies-damned-lies-or-statistics-how-to-tell-the-truth-with-statistics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jonathan A. Poritz。学科：。书页可免费下载 PDF |
+| Yet Another Introductory Number Theory Textbook (Cryptology Emphasis Version) | <https://open.umn.edu/opentextbooks/textbooks/yet-another-introductory-number-theory-textbook-cryptology-emphasis-version> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jonathan A. Poritz。学科：。书页可免费下载 PDF |
+| The Essence of Mathematics Through Elementary Problems | <https://open.umn.edu/opentextbooks/textbooks/the-essence-of-mathematics-through-elementary-problems> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Alexandre Borovik, Tony Gardiner。学科：。书页可免费下载 PDF |
+| Answering questions with data: Introductory Statistics for Psychology Students | <https://open.umn.edu/opentextbooks/textbooks/answering-questions-with-data-introductory-statistics-for-psychology-students> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Matthew J. C. Crump。学科：。书页可免费下载 PDF |
+| Tea Time Numerical Analysis | <https://open.umn.edu/opentextbooks/textbooks/tea-time-numerical-analysis> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Leon Brin。学科：。书页可免费下载 PDF |
+| Geometry with an Introduction to Cosmic Topology | <https://open.umn.edu/opentextbooks/textbooks/geometry-with-an-introduction-to-cosmic-topology> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Michael P. Hitchman。学科：。书页可免费下载 PDF |
+| Multivariable Calculus | <https://open.umn.edu/opentextbooks/textbooks/multivariable-calculus> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Don Shimamoto。学科：。书页可免费下载 PDF |
+| Informal Calculus with Applications to Biological and Environmental Sciences | <https://open.umn.edu/opentextbooks/textbooks/calculus-survey-for-enivronmental-science-majors-seacrest> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tyler Seacrest。学科：。书页可免费下载 PDF |
+| A Cool Brisk Walk Through Discrete Mathematics | <https://open.umn.edu/opentextbooks/textbooks/a-cool-brisk-walkthrough-discrete-mathematics-davis> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科：。书页可免费下载 PDF |
+| Transition to Higher Mathematics: Structure and Proof | <https://open.umn.edu/opentextbooks/textbooks/transition-to-higher-mathematics-structure-and-proof-second-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bob A Dumas, John E McCarthy。学科：。书页可免费下载 PDF |
+| Math in Society: Mathematics for liberal arts majors | <https://open.umn.edu/opentextbooks/textbooks/math-in-society-mathematics-for-liberal-arts-majors> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Cara Lee。学科：。书页可免费下载 PDF |
+| Linear Transformations on Vector Spaces | <https://open.umn.edu/opentextbooks/textbooks/linear-transformations-on-vector-spaces> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Scott Kaschner, Amber Russell。学科：。书页可免费下载 PDF |
+| PSYC 2200: Elementary Statistics for the Behavioral and Social Sciences | <https://open.umn.edu/opentextbooks/textbooks/psyc-2200-elementary-statistics-for-the-behavioral-and-social-sciences> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Michelle Oja。学科：。书页可免费下载 PDF |
+| Introduction to Statistical Thinking | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-statistical-thinking> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Benjamin Yakir。学科：。书页可免费下载 PDF |
+| Euclid's Elements Redux | <https://open.umn.edu/opentextbooks/textbooks/euclid-s-elements-redux> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Daniel Callahan。学科：。书页可免费下载 PDF |
+| Mostly Harmless Elementary Statistics | <https://open.umn.edu/opentextbooks/textbooks/mostly-harmless-statistics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Rachel L. Webb。学科：。书页可免费下载 PDF |
+| Statistics for Research Students | <https://open.umn.edu/opentextbooks/textbooks/statistics-for-research-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Erich C Fein, John Gilmour, Tayna Machin, Liam Hendry。学科：。书页可免费下载 PDF |
+| Tea Time Linear Algebra Explorations in Mathematics | <https://open.umn.edu/opentextbooks/textbooks/tea-time-linear-algebra-explorations-in-mathematics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Leon Q. Brin。学科：。书页可免费下载 PDF |
+| Basic Algebra with Applications | <https://open.umn.edu/opentextbooks/textbooks/basic-algebra-with-applications> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Ivan G. Zaigralin。学科：。书页可免费下载 PDF |
+| Calculus in Context | <https://open.umn.edu/opentextbooks/textbooks/calculus-in-context> | CC BY | Open Textbook Library 开放教材（CC BY），作者：James Callahan, David Cox, Kenneth Hoffman。学科：。书页可免费下载 PDF |
+| Numerical Methods for Ordinary Differential Equations | <https://open.umn.edu/opentextbooks/textbooks/numerical-methods-for-ordinary-differential-equations> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kees Vuik, Fred Vermolen, Martin van Gijzen。学科：。书页可免费下载 PDF |
+| Contemporary Mathematics | <https://open.umn.edu/opentextbooks/textbooks/contemporary-mathematics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Donna Kirk。学科：。书页可免费下载 PDF |
+| Numerical Methods in Scientific Computing | <https://open.umn.edu/opentextbooks/textbooks/numerical-methods-in-scientific-computing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jos van Kan, Guus Segal, Fred Vermolen。学科：。书页可免费下载 PDF |
+| Classical Numerical Methods in Scientific Computing | <https://open.umn.edu/opentextbooks/textbooks/classical-numerical-methods-in-scientific-computing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jos van Kan, Guus Segal, Fred Vermolen, Hans Kraaijevanger。学科：。书页可免费下载 PDF |
+| Introduction to Probability | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-probability-2026> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：John R. Baxter。学科：。书页可免费下载 PDF |
+| Statistics for Ecologists: A Frequentist and Bayesian Treatment of Modern Regression Models | <https://open.umn.edu/opentextbooks/textbooks/statistics-for-ecologists-a-frequentist-and-bayesian-treatment-of-modern-regression-models> | CC BY | Open Textbook Library 开放教材（CC BY），作者：John R. Fieberg。学科：。书页可免费下载 PDF |
+| Basic Statistics Using R for Crime Analysis | <https://open.umn.edu/opentextbooks/textbooks/basic-statistics-using-r-for-crime-analysis> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jaeyoung Choi。学科：。书页可免费下载 PDF |
+| Network quality control | <https://open.umn.edu/opentextbooks/textbooks/network-quality-control> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Peter J.G. Teunissen。学科：。书页可免费下载 PDF |
+| Statistics Minus The Math | <https://open.umn.edu/opentextbooks/textbooks/statistics-minus-the-math> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nathan Favero。学科：。书页可免费下载 PDF |
+| Significant Statistics | <https://open.umn.edu/opentextbooks/textbooks/significant-statistics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：John Morgan Russell。学科：。书页可免费下载 PDF |
+| Learning Statistics with jamovi: A Tutorial for Beginners in Statistical Analysis | <https://open.umn.edu/opentextbooks/textbooks/learning-statistics-with-jamovi-a-tutorial-for-beginners-in-statistical-analysis> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Danielle Navarro, David Foxcroft。学科：。书页可免费下载 PDF |
+| Discrete Math with SageMath: Learn math with open-source software | <https://open.umn.edu/opentextbooks/textbooks/discrete-math-with-sagemath-learn-math-with-open-source-software> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Zunaid Ahmed, Hellen Colman, Samuel Lubliner。学科：。书页可免费下载 PDF |
+| Python for Introductory Statistics | <https://open.umn.edu/opentextbooks/textbooks/python-for-introductory-statistics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Simon Aman。学科：。书页可免费下载 PDF |
+| You're Smarter Than You Think: Statistics | <https://open.umn.edu/opentextbooks/textbooks/youre-smarter-than-you-think-statistics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Safaa Dabagh。学科：。书页可免费下载 PDF |
 | freeCodeCamp/freeCodeCamp | <https://github.com/freeCodeCamp/freeCodeCamp> | 460k★ | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.（GitHub 星标 460,574，许可证：BSD-3-Clause） |
 | 3b1b/manim | <https://github.com/3b1b/manim> | 98k★ | Animation engine for explanatory math videos（GitHub 星标 98,170，许可证：MIT） |
 | FreeCodeCampChina/freecodecamp.cn | <https://github.com/FreeCodeCampChina/freecodecamp.cn> | 37k★ | FCC China open source codebase and curriculum. Learn to code and help nonprofits.（GitHub 星标 37,786，许可证：NOASSERTION） |

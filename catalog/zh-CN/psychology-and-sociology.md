@@ -5,7 +5,7 @@
 
 心理学、社会学、社会工作、人类学与行为科学开放资源。
 
-**本分类链接数量：** 138 条。
+**本分类链接数量：** 155 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -40,6 +40,23 @@
 | Educational Psychology | <https://open.umn.edu/opentextbooks/textbooks/educational-psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kelvin Seifert, Rosemary Sutton。学科：。书页可免费下载 PDF |
 | Psychology | <https://open.umn.edu/opentextbooks/textbooks/psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rose Spielman, Kathryn Dumper, William Jenkins, Marilyn D. Lovett。学科：。书页可免费下载 PDF |
 | Introduction to Sociology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-sociology-2nd-canadian-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：William Little, Ron McGivern。学科：。书页可免费下载 PDF |
+| Health Education | <https://open.umn.edu/opentextbooks/textbooks/health-education> | CC BY | Open Textbook Library 开放教材（CC BY），作者：College of the Canyons。学科：。书页可免费下载 PDF |
+| Introduction to the American Criminal Justice System | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-the-american-criminal-justice-system> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alison S. Burke, David E. Carter, Brian Fedorek, Tiffany L. Morey, Lore Rutz-Burri, Shanell Sanchez。学科：。书页可免费下载 PDF |
+| Introduction to Community Psychology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-community-psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Leonard A. Jason, Olya Glantsman, Jack F. O'Brien。学科：。书页可免费下载 PDF |
+| Psychology: The Science of Human Potential | <https://open.umn.edu/opentextbooks/textbooks/psychology-the-science-of-human-potential> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeffrey Levy。学科：。书页可免费下载 PDF |
+| Classical Sociological Theory and Foundations of American Sociology | <https://open.umn.edu/opentextbooks/textbooks/classical-sociological-theory-and-foundations-of-american-sociology-hurst> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Allison L. Hurst。学科：。书页可免费下载 PDF |
+| Trauma Informed Behaviour Support: A Practical Guide to Developing Resilient Learners | <https://open.umn.edu/opentextbooks/textbooks/trauma-informed-behaviour-support-a-practical-guide-to-developing-resilient-learners> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Kay Ayre, Govind Krishnamoorthy。学科：。书页可免费下载 PDF |
+| Case Studies in Community Psychology Practice: A Global Lens | <https://open.umn.edu/opentextbooks/textbooks/case-studies-in-community-psychology-practice-a-global-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Geraldine L. Palmer, Todd L. Rogers, Judah Viola, Maronica Engel。学科：。书页可免费下载 PDF |
+| Introduction to Anthropology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-anthropology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Hasty, David G. Lewis, Marjorie M. Snipes。学科：。书页可免费下载 PDF |
+| Essentials of Exercise and Sport Psychology: An Open Access Textbook | <https://open.umn.edu/opentextbooks/textbooks/essentials-of-exercise-and-sport-psychology-an-open-access-textbook> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Individual and Family Development, Health, and Well-being | <https://open.umn.edu/opentextbooks/textbooks/individual-and-family-development-health-and-well-being> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Diana Lang, Nicholas Cone。学科：。书页可免费下载 PDF |
+| Introduction to Criminology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Psychology of Language | <https://open.umn.edu/opentextbooks/textbooks/psychology-of-language> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dinesh Ramoo。学科：。书页可免费下载 PDF |
+| Lifespan Development | <https://open.umn.edu/opentextbooks/textbooks/lifespan-development> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Diana Riser, Rose Spielman, David Biek。学科：。书页可免费下载 PDF |
+| Sociology of Gender: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-of-gender-an-equity-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Heidi Esbensen, Dana Pertermann, Nora Karena。学科：。书页可免费下载 PDF |
+| Introduction to Criminology: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology-an-equity-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jessica René Peterson, Taryn VanderPyl。学科：。书页可免费下载 PDF |
+| Sociology in Everyday Life: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-in-everyday-life> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Puentes, Matthew Gougherty。学科：。书页可免费下载 PDF |
+| Understanding Human Development: Prenatal Through Adolescence | <https://open.umn.edu/opentextbooks/textbooks/understanding-human-development-prenatal-through-adolescence> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Terese Jones, Christina Belli, Esmeralda Janeth Julyan。学科：。书页可免费下载 PDF |
 | ATD Introduction to Sociology | <https://openfl.pressbooks.pub/alamosociology/> | CC BY | 开放教材，作者：Curtis Ogland, Alamo Colleges (~755,017 words)。学科：Sociology。书页提供 PDF/EPUB 免费下载 |
 | General Psychology | <https://acd.pressbooks.pub/generalpsychologysac/> | CC BY-SA | 开放教材，作者：Pamela Morris, Olimpia Calaway (~721,853 words)。学科：Psychology。书页提供 PDF/EPUB 免费下载 |
 | Seven Themes, One Psychology | <https://viva.pressbooks.pub/psycsci/> | CC BY-SA | 开放教材，作者：Alison Heinhold Melley, Anna S. Caruso (~571,644 words)。学科：Psychology; Psychology。书页提供 PDF/EPUB 免费下载 |

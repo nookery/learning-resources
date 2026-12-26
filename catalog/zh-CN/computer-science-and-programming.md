@@ -5,7 +5,7 @@
 
 编程语言、算法与数据结构、操作系统、软件工程与开源计算机自学课程。
 
-**本分类链接数量：** 171 条。
+**本分类链接数量：** 184 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -89,6 +89,19 @@
 | Deep into Pharo | <https://open.umn.edu/opentextbooks/textbooks/deep-into-pharo> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alexandre Bergel, Damien Cassou, Stéphane Ducasse, Jannik Laval。学科：。书页可免费下载 PDF |
 | Computer Networking : Principles, Protocols and Practice | <https://open.umn.edu/opentextbooks/textbooks/computer-networking-principles-protocols-and-practice> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Olivier Bonaventure。学科：。书页可免费下载 PDF |
 | Database Design | <https://open.umn.edu/opentextbooks/textbooks/database-design-2nd-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Adrienne Watt。学科：。书页可免费下载 PDF |
+| Introduction to MIPS Assembly Language Programming | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-mips-assembly-language-programming> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Charles Kann。学科：。书页可免费下载 PDF |
+| The Spec UI framework | <https://open.umn.edu/opentextbooks/textbooks/the-spec-ui-framework> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Johan Fabry, Stephane Ducasse。学科：。书页可免费下载 PDF |
+| Enterprise Pharo a Web Perspective | <https://open.umn.edu/opentextbooks/textbooks/enterprise-pharo-a-web-perspective> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科：。书页可免费下载 PDF |
+| Chemical Process Dynamics and Controls | <https://open.umn.edu/opentextbooks/textbooks/chemical-process-dynamics-and-controls> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Peter J. Woolf。学科：。书页可免费下载 PDF |
+| Computer Networks: A Systems Approach | <https://open.umn.edu/opentextbooks/textbooks/computer-networks-a-systems-approach> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Larry Peterson, Bruce Davie。学科：。书页可免费下载 PDF |
+| Blueprints: Creating, Describing, and Implementing Designs for Larger-scale Software Projects | <https://open.umn.edu/opentextbooks/textbooks/blueprints-creating-describing-and-implementing-designs-for-larger-scale-software-projects-davis> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科：。书页可免费下载 PDF |
+| Computer Science I | <https://open.umn.edu/opentextbooks/textbooks/computer-science-i> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Chris Bourke。学科：。书页可免费下载 PDF |
+| An Open Guide to Data Structures and Algorithms | <https://open.umn.edu/opentextbooks/textbooks/an-open-guide-to-data-structures-and-algorithms> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Paul W. Bible, Lucas Moser。学科：。书页可免费下载 PDF |
+| Liquidity, Markets and Trading in Action | <https://open.umn.edu/opentextbooks/textbooks/liquidity-markets-and-trading-in-action> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Deniz Ozenbas , Michael S. Pagano, Robert A. Schwartz , Bruce W. Weber。学科：。书页可免费下载 PDF |
+| Evidence-based Software Engineering | <https://open.umn.edu/opentextbooks/textbooks/evidence-based-software-engineering> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Derek M. Jones。学科：。书页可免费下载 PDF |
+| Earth, Space, and Environmental Science Explorations with ArcGIS Pro | <https://open.umn.edu/opentextbooks/textbooks/earth-space-and-environmental-science-explorations-with-arcgis-pro> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Wing Cheung。学科：。书页可免费下载 PDF |
+| Programming for Computations - Python: A Gentle Introduction to Numerical Simulations with Python 3.6 | <https://open.umn.edu/opentextbooks/textbooks/programming-for-computations-python-a-gentle-introduction-to-numerical-simulations-with-python-3-6> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Svein Linge, Hans Petter Langtangen。学科：。书页可免费下载 PDF |
+| Data Structures, Algorithms, and the Wisdom to Know the Difference | <https://open.umn.edu/opentextbooks/textbooks/data-structures-algorithms-and-the-wisdom-to-know-the-difference> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bjorn Larson, Geetha Karuppasamy。学科：。书页可免费下载 PDF |
 | codecrafters-io/build-your-own-x | <https://github.com/codecrafters-io/build-your-own-x> | 571k★ | Master programming by recreating your favorite technologies from scratch.（GitHub 星标 571,094，许可证：See repo） |
 | EbookFoundation/free-programming-books | <https://github.com/EbookFoundation/free-programming-books> | 404k★ | :books: Freely available programming books（GitHub 星标 404,348，许可证：CC-BY-4.0） |
 | donnemartin/system-design-primer | <https://github.com/donnemartin/system-design-primer> | 381k★ | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.（GitHub 星标 381,479，许可证：NOASSERTION） |

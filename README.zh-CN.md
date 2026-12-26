@@ -6,7 +6,7 @@
 
 一个按学科整理的学习资料总索引，**清楚列出每项资料的名称、链接、许可/访问方式和简介**，覆盖开放教材、OER 平台、免费课程、自学路线图与科研工具。
 
-**规模：** 共 **2,565 个去重后的独立链接**（覆盖 **16 个学科分类**，分类内合计 2,573 条）；下方列出各分类前 50 条精选，完整列表在 `catalog/` 双语目录文件中。
+**规模：** 共 **3,130 个去重后的独立链接**（覆盖 **16 个学科分类**，分类内合计 3,138 条）；下方列出各分类前 50 条精选，完整列表在 `catalog/` 双语目录文件中。
 
 ## 目录
 
@@ -49,21 +49,21 @@
 | 分类 | 中文完整目录 | English Catalog | 链接数 |
 | --- | --- | --- | ---: |
 | 开放课程平台与开放教材目录 | [中文完整目录](catalog/zh-CN/open-platforms-and-oer.md) | [English list](catalog/en/open-platforms-and-oer.md) | 47 |
-| K-12 中小学教育 | [中文完整目录](catalog/zh-CN/k12-and-school-education.md) | [English list](catalog/en/k12-and-school-education.md) | 51 |
-| 计算机科学与编程 | [中文完整目录](catalog/zh-CN/computer-science-and-programming.md) | [English list](catalog/en/computer-science-and-programming.md) | 171 |
-| 人工智能、机器学习与数据科学 | [中文完整目录](catalog/zh-CN/ai-and-data-science.md) | [English list](catalog/en/ai-and-data-science.md) | 138 |
-| 数学与统计 | [中文完整目录](catalog/zh-CN/mathematics-and-statistics.md) | [English list](catalog/en/mathematics-and-statistics.md) | 158 |
-| 物理、化学、生物与地球科学 | [中文完整目录](catalog/zh-CN/natural-sciences.md) | [English list](catalog/en/natural-sciences.md) | 166 |
-| 工程与技术 | [中文完整目录](catalog/zh-CN/engineering-and-technology.md) | [English list](catalog/en/engineering-and-technology.md) | 74 |
-| 医学、护理与健康科学 | [中文完整目录](catalog/zh-CN/medicine-and-health.md) | [English list](catalog/en/medicine-and-health.md) | 189 |
-| 商业、经济与管理 | [中文完整目录](catalog/zh-CN/business-and-economics.md) | [English list](catalog/en/business-and-economics.md) | 206 |
-| 心理学与社会学 | [中文完整目录](catalog/zh-CN/psychology-and-sociology.md) | [English list](catalog/en/psychology-and-sociology.md) | 138 |
-| 教育学与教学法 | [中文完整目录](catalog/zh-CN/education-and-teaching.md) | [English list](catalog/en/education-and-teaching.md) | 400 |
-| 语言、写作与传播 | [中文完整目录](catalog/zh-CN/languages-and-writing.md) | [English list](catalog/en/languages-and-writing.md) | 226 |
+| K-12 中小学教育 | [中文完整目录](catalog/zh-CN/k12-and-school-education.md) | [English list](catalog/en/k12-and-school-education.md) | 61 |
+| 计算机科学与编程 | [中文完整目录](catalog/zh-CN/computer-science-and-programming.md) | [English list](catalog/en/computer-science-and-programming.md) | 184 |
+| 人工智能、机器学习与数据科学 | [中文完整目录](catalog/zh-CN/ai-and-data-science.md) | [English list](catalog/en/ai-and-data-science.md) | 145 |
+| 数学与统计 | [中文完整目录](catalog/zh-CN/mathematics-and-statistics.md) | [English list](catalog/en/mathematics-and-statistics.md) | 201 |
+| 物理、化学、生物与地球科学 | [中文完整目录](catalog/zh-CN/natural-sciences.md) | [English list](catalog/en/natural-sciences.md) | 204 |
+| 工程与技术 | [中文完整目录](catalog/zh-CN/engineering-and-technology.md) | [English list](catalog/en/engineering-and-technology.md) | 100 |
+| 医学、护理与健康科学 | [中文完整目录](catalog/zh-CN/medicine-and-health.md) | [English list](catalog/en/medicine-and-health.md) | 236 |
+| 商业、经济与管理 | [中文完整目录](catalog/zh-CN/business-and-economics.md) | [English list](catalog/en/business-and-economics.md) | 251 |
+| 心理学与社会学 | [中文完整目录](catalog/zh-CN/psychology-and-sociology.md) | [English list](catalog/en/psychology-and-sociology.md) | 155 |
+| 教育学与教学法 | [中文完整目录](catalog/zh-CN/education-and-teaching.md) | [English list](catalog/en/education-and-teaching.md) | 452 |
+| 语言、写作与传播 | [中文完整目录](catalog/zh-CN/languages-and-writing.md) | [English list](catalog/en/languages-and-writing.md) | 299 |
 | 中文学习、文化与中文学习资源 | [中文完整目录](catalog/zh-CN/chinese-learning.md) | [English list](catalog/en/chinese-learning.md) | 24 |
-| 人文、历史、哲学、法律与艺术 | [中文完整目录](catalog/zh-CN/humanities-history-philosophy-law.md) | [English list](catalog/en/humanities-history-philosophy-law.md) | 159 |
+| 人文、历史、哲学、法律与艺术 | [中文完整目录](catalog/zh-CN/humanities-history-philosophy-law.md) | [English list](catalog/en/humanities-history-philosophy-law.md) | 208 |
 | 学习方法、科研与学习工具 | [中文完整目录](catalog/zh-CN/study-and-research-tools.md) | [English list](catalog/en/study-and-research-tools.md) | 91 |
-| 通识与交叉学科 | [中文完整目录](catalog/zh-CN/general-and-interdisciplinary.md) | [English list](catalog/en/general-and-interdisciplinary.md) | 335 |
+| 通识与交叉学科 | [中文完整目录](catalog/zh-CN/general-and-interdisciplinary.md) | [English list](catalog/en/general-and-interdisciplinary.md) | 480 |
 
 <a id="open-platforms-and-oer"></a>
 
@@ -155,6 +155,16 @@
 | World Geography 地理测验 | <https://world-geography-games.com/en/world.html> | 免费访问 | 交互式国家、州省与自然地理地图测验。 |
 | The AP Physics Collection | <https://openstax.org/details/books/college-physics-ap-courses> | CC BY 4.0 | OpenStax 开放教材，作者：Gregg Wolfe, Erika Gasper, John Stoke, Julie Kretchma… |
 | Light and Matter | <https://open.umn.edu/opentextbooks/textbooks/light-and-matter> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Benjamin Crowell。学科： |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-6> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Shantel Ivits。学科： |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-5> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Shantel Ivits。学科： |
+| Advanced High School Statistics | <https://open.umn.edu/opentextbooks/textbooks/advanced-high-school-statistics-first-edition> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：David Diez, Christopher Barr, … |
+| Teaching Mathematics at Secondary Level | <https://open.umn.edu/opentextbooks/textbooks/teaching-mathematics-at-secondary-level> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tony Gardiner。学科： |
+| Astronomy for Educators | <https://open.umn.edu/opentextbooks/textbooks/astronomy-for-educators> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Daniel E. Barth。学科： |
+| Philosophical Ethics | <https://open.umn.edu/opentextbooks/textbooks/philosophical-ethics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：George W. Matthews。学科： |
+| Principles of Macroeconomics for AP® Courses 2e | <https://open.umn.edu/opentextbooks/textbooks/principles-of-macroeconomics-for-ap-courses-2e> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Steven A. Greenlaw, David Shapiro… |
+| Exploring Physical Phenomena | <https://open.umn.edu/opentextbooks/textbooks/exploring-physical-phenomena> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Emily van Zee, Elizabeth Gire。… |
+| Mathematics Methods for Early Childhood | <https://open.umn.edu/opentextbooks/textbooks/mathematics-methods-for-early-childhood> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Janet Stramel。学科： |
+| Atomic Physics for Everyone: An Introduction to Atomic Physics, Quantum Mechanics, and Precision Spectroscopy with No College-Level Prerequisites | <https://open.umn.edu/opentextbooks/textbooks/atomic-physics-for-everyone-an-introduction-to-atomic-physics-quantum-mechanics-and-precision-spectroscopy-with-no-college-level-prerequisites> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Will Raven。学科： |
 | Douglas College Physics 1104 Custom Textbook - Winter and Summer 2020 | <https://pressbooks.bccampus.ca/practicalphysicsphys1104/> | CC BY | 开放教材，作者：Physics Department of Douglas College, OpenStax (~287,459 word… |
 | Student Success | <https://opentextbc.ca/studentsuccess/> | CC BY | 开放教材，作者：Mary Shier (~118,273 words, BCcampus)。学科：Education / Education… |
 | Weber State Foundations of College Success | <https://uen.pressbooks.pub/weberfye/> | CC BY | 开放教材，作者：Morgan Voet (~103,543 words, Weber State University)。学科：Adult … |
@@ -167,18 +177,8 @@
 | Adult Literacy Fundamental English - Course Pack 6 | <https://ecampusontario.pressbooks.pub/adultlitfund6/> | CC BY | 开放教材，作者：Shantel Ivits (~20,275 words)。学科：综合 |
 | BC Reads: Adult Literacy Fundamental English - Course Pack 4 | <https://opentextbc.ca/abealf4/> | CC BY | 开放教材，作者：Shantel Ivits (~18,842 words, BCcampus)。学科：Language learning: … |
 | School of Access Reader 2b | <https://pressbooks.atlanticoer-relatlantique.ca/accessreader2b/> | CC BY | 开放教材，作者：Shantel Ivits (~18,819 words, BCcampus)。学科：Language learning: … |
-| Adult Literacy Fundamental English - Course Pack 4 | <https://ecampusontario.pressbooks.pub/adultlitfund4/> | CC BY | 开放教材，作者：Shantel Ivits (~18,678 words)。学科：综合 |
-| 3D Printing in the K-12 Mathematics Classroom | <https://pressbooks.pub/3dprintinginmath/> | CC BY-SA | 开放教材，作者：Elana Reiser, Reiser, Elana (~17,468 words, Fig Hollow Publis… |
-| Authoring Open Textbooks | <https://pressbooks.howardcc.edu/authoropen/> | CC BY | 开放教材，作者：See source page (~15,988 words, Open Textbook Network)。学科：综合 |
-| BC Reads: Adult Literacy Fundamental English - Course Pack 3 | <https://opentextbc.ca/abealf3/> | CC BY | 开放教材，作者：Shantel Ivits (~14,474 words, BCcampus)。学科：Language learning: … |
-| Adult Literacy Fundamental English - Course Pack 3 | <https://ecampusontario.pressbooks.pub/adultlitfund3/> | CC BY | 开放教材，作者：Shantel Ivits (~14,339 words)。学科：综合 |
-| Facilitating online learning with the 5R's | <https://pressbooks.bccampus.ca/the5rsonline/> | CC BY | 开放教材，作者：Joanna Lake, Hayley Atkins (~13,002 words)。学科：Open learning, d… |
-| Adult Literacy Fundamental English - Course Pack 2 | <https://ecampusontario.pressbooks.pub/adultlitfund2/> | CC BY | 开放教材，作者：Shantel Ivits (~10,548 words, BCcampus)。学科：Language learning: … |
-| BC Reads: Adult Literacy Fundamental English - Course Pack 2 | <https://opentextbc.ca/abealf2/> | CC BY | 开放教材，作者：Shantel Ivits (~10,527 words, BCcampus)。学科：Language learning: … |
-| x-MSTE5120 - Teaching Physics and Chemistry for Elementary School Teachers | <https://pressbooks.bccampus.ca/mste5120physicalscience/> | CC BY | 开放教材，作者：Jennifer Kirkey, Physics Department of Douglas College, Irma H… |
-| Adult Literacy Fundamental English - Course Pack 1 | <https://ecampusontario.pressbooks.pub/adultlitfund1/> | CC BY | 开放教材，作者：Shantel Ivits (~9,630 words, BCcampus)。学科：Language learning: r… |
 
-查看本分类全部 **51** 条链接 → [K-12 中小学教育](catalog/zh-CN/k12-and-school-education.md)
+查看本分类全部 **61** 条链接 → [K-12 中小学教育](catalog/zh-CN/k12-and-school-education.md)
 
 <a id="computer-science-and-programming"></a>
 
@@ -237,7 +237,7 @@
 | Hacker101 安全自学 | <https://www.hacker101.com/> | 免费访问 | HackerOne 免费 Web 安全视频课与 CTF 靶场。 |
 | Flask Mega-Tutorial | <https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world> | 免费访问 | Miguel Grinberg 免费 Flask 完整实战系列教程。 |
 
-查看本分类全部 **171** 条链接 → [计算机科学与编程](catalog/zh-CN/computer-science-and-programming.md)
+查看本分类全部 **184** 条链接 → [计算机科学与编程](catalog/zh-CN/computer-science-and-programming.md)
 
 <a id="ai-and-data-science"></a>
 
@@ -285,18 +285,18 @@
 | Hugging Face 模型与体验中心 | <https://huggingface.co/models> | 免费访问 | 开源模型、数据集与可直接体验的 AI Demo。 |
 | Papers With Code 论文与代码 | <https://huggingface.co/papers/trending> | 免费访问 | 将机器学习论文与开源代码及排行榜对应。 |
 | Dive into Deep Learning | <https://github.com/d2l-ai/d2l-en> | CC BY-SA | 作者：Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola，许可证：CC BY… |
+| Management Communication 320: Strategic Insights and Practical Skills for Modern Business Communication Leaders | <https://open.umn.edu/opentextbooks/textbooks/management-communication> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Elizabeth A. Dixon, Lisa Thomas。学… |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-one-introduction-to-data-science> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科： |
+| Exploring the Arts: A Brief Introduction to Art, Theatre, Music, and Dance | <https://open.umn.edu/opentextbooks/textbooks/exploring-the-arts-a-brief-introduction-to-art-theatre-music-and-dance> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Doris Hall, Kimberly Berkeley, Nu… |
+| Artificial Intelligence and Librarianship | <https://open.umn.edu/opentextbooks/textbooks/artificial-intelligence-and-librarianship> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Martin Frické。学科： |
+| Gateway to Business Analytics with Microsoft Excel® | <https://open.umn.edu/opentextbooks/textbooks/gateway-to-business-analytics-with-microsoft-excel> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Humberto Barreto。学科： |
+| The Crystal Ball Instruction Manual | <https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-two-foundations-for-data-science> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Stephen Davies。学科： |
+| The Learn-It-All Educator - A Guidebook for Training Brains, Not Replacing Them | <https://open.umn.edu/opentextbooks/textbooks/the-learn-it-all-educator-a-guidebook-for-training-brains-not-replacing-them> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Szymon Machajewski。学科： |
 | microsoft/generative-ai-for-beginners | <https://github.com/microsoft/generative-ai-for-beginners> | 125k★ | 21 Lessons, Get Started Building with Generative AI（GitHub 星标 125,990，… |
 | rasbt/LLMs-from-scratch | <https://github.com/rasbt/LLMs-from-scratch> | 110k★ | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step（Git… |
 | microsoft/ML-For-Beginners | <https://github.com/microsoft/ML-For-Beginners> | 93k★ | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all（Git… |
-| shareAI-lab/learn-claude-code | <https://github.com/shareAI-lab/learn-claude-code> | 82k★ | Bash is all you need - A nano claude code–like 「agent harness」, built… |
-| dair-ai/Prompt-Engineering-Guide | <https://github.com/dair-ai/Prompt-Engineering-Guide> | 81k★ | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineer… |
-| josephmisiti/awesome-machine-learning | <https://github.com/josephmisiti/awesome-machine-learning> | 75k★ | A curated list of awesome Machine Learning frameworks, libraries and s… |
-| microsoft/AI-For-Beginners | <https://github.com/microsoft/AI-For-Beginners> | 72k★ | 12 Weeks, 24 Lessons, AI for All!（GitHub 星标 72,210，许可证：MIT） |
-| jakevdp/PythonDataScienceHandbook | <https://github.com/jakevdp/PythonDataScienceHandbook> | 50k★ | Python Data Science Handbook: full text in Jupyter Notebooks（GitHub 星标… |
-| GokuMohandas/Made-With-ML | <https://github.com/GokuMohandas/Made-With-ML> | 50k★ | Learn how to develop, deploy and iterate on production-grade ML applic… |
-| microsoft/Data-Science-For-Beginners | <https://github.com/microsoft/Data-Science-For-Beginners> | 38k★ | 10 Weeks, 20 Lessons, Data Science for All!（GitHub 星标 38,503，许可证：MIT） |
 
-查看本分类全部 **138** 条链接 → [人工智能、机器学习与数据科学](catalog/zh-CN/ai-and-data-science.md)
+查看本分类全部 **145** 条链接 → [人工智能、机器学习与数据科学](catalog/zh-CN/ai-and-data-science.md)
 
 <a id="mathematics-and-statistics"></a>
 
@@ -355,7 +355,7 @@
 | Precalculus: An Investigation of Functions | <https://open.umn.edu/opentextbooks/textbooks/precalculus-an-investigation-of-functions> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：David Lippman, Melonie Rasmuss… |
 | Math in Society | <https://open.umn.edu/opentextbooks/textbooks/math-in-society> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：David Lippman。学科： |
 
-查看本分类全部 **158** 条链接 → [数学与统计](catalog/zh-CN/mathematics-and-statistics.md)
+查看本分类全部 **201** 条链接 → [数学与统计](catalog/zh-CN/mathematics-and-statistics.md)
 
 <a id="natural-sciences"></a>
 
@@ -407,14 +407,14 @@
 | Microbiology | <https://open.umn.edu/opentextbooks/textbooks/microbiology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nina Parker。学科： |
 | Understanding Music: Past and Present | <https://open.umn.edu/opentextbooks/textbooks/understanding-music-past-and-present> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alan Clark, Thomas Heflin, Jef… |
 | British Columbia in a Global Context | <https://open.umn.edu/opentextbooks/textbooks/british-columbia-in-a-global-context> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
-| ossu/bioinformatics | <https://github.com/ossu/bioinformatics> | 7k★ | :microscope: Path to a free self-taught education in Bioinformatics!（G… |
-| Introduction to Physics - Adapted from Openstax College Physics | <https://pressbooks.bccampus.ca/mxchen604b/> | CC BY | 开放教材，作者：OpenStax (~712,593 words)。学科：综合 |
-| College Physics | <https://pressbooks.bccampus.ca/collegephysics/> | CC BY | 开放教材，作者：OpenStax (~695,923 words)。学科：综合 |
-| Introduction to Neurobiology | <https://pressbooks.uiowa.edu/inb/> | CC BY-SA | 开放教材，作者：Mei-ling Joiner (~639,491 words)。学科：Educational: Biology; Neur… |
-| Biology 2e for Biol 111 and Biol 112 | <https://pressbooks.atlanticoer-relatlantique.ca/biology/> | CC BY | 开放教材，作者：Mary Ann Clark, Jung Choi, Matthew Douglas (~607,683 words, St… |
-| BC Introductory Biology Majors text- working copy | <https://pressbooks.bccampus.ca/bcbiomajors1e/> | CC BY | 开放教材，作者：Mary Ann Clark, Jung Choi, Matthew Douglas (~604,842 words)。学科… |
+| Laboratory Manual for Introductory Geology | <https://open.umn.edu/opentextbooks/textbooks/laboratory-manual-for-introductory-geology> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Bradley Deline, Randa Harris, … |
+| Key Elements of Green Chemistry | <https://open.umn.edu/opentextbooks/textbooks/key-elements-of-green-chemistry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lucian Lucia。学科： |
+| Microbiology for Allied Health Students | <https://open.umn.edu/opentextbooks/textbooks/microbiology-for-allied-health-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Molly Smith, Sara Selby。学科： |
+| Human Biology | <https://open.umn.edu/opentextbooks/textbooks/human-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Willy Cushwa, Senior Contributors… |
+| Environmental Biology | <https://open.umn.edu/opentextbooks/textbooks/environmental-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Thermodynamics and Chemistry | <https://open.umn.edu/opentextbooks/textbooks/thermodynamics-and-chemistry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Howard DeVoe。学科： |
 
-查看本分类全部 **166** 条链接 → [物理、化学、生物与地球科学](catalog/zh-CN/natural-sciences.md)
+查看本分类全部 **204** 条链接 → [物理、化学、生物与地球科学](catalog/zh-CN/natural-sciences.md)
 
 <a id="engineering-and-technology"></a>
 
@@ -442,38 +442,38 @@
 | A First Course in Electrical and Computer Engineering | <https://open.umn.edu/opentextbooks/textbooks/a-first-course-in-electrical-and-computer-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Louis Scharf。学科： |
 | History in the Making: A History of the People of the United States of America to 1877 | <https://open.umn.edu/opentextbooks/textbooks/history-in-the-making-a-history-of-the-people-of-the-united-states-of-america-to-1877> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Catherine Locks, Sarah K. Merg… |
 | Introduction to Women, Gender, Sexuality Studies | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-women-gender-sexuality-studies> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Miliann Kang, Donovan Lessard, La… |
+| Electromagnetics | <https://open.umn.edu/opentextbooks/textbooks/electromagnetics-vol-1> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Steven W. Ellingson。学科： |
+| Modern Blueprint for College and Career Success | <https://open.umn.edu/opentextbooks/textbooks/blueprint-for-success-in-college-and-career> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dave Dillon。学科： |
+| A Brief Introduction to Engineering Computation with MATLAB | <https://open.umn.edu/opentextbooks/textbooks/a-brief-introduction-to-engineering-computation-with-matlab> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Serhat Beyenir。学科： |
+| Building Maintenance & Construction: Tools and Maintenance Tasks | <https://open.umn.edu/opentextbooks/textbooks/building-maintenance-construction-tools-and-maintenance-tasks> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Clifford Rutherford。学科： |
+| Object-Oriented Reengineering Patterns | <https://open.umn.edu/opentextbooks/textbooks/object-oriented-reengineering-patterns> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Serge Demeyer, Stéphane Ducass… |
+| Manufacturing Processes | <https://open.umn.edu/opentextbooks/textbooks/manufacturing-processes-4-5> | CC BY | Open Textbook Library 开放教材（CC BY），作者：LamNgeun Virasak。学科： |
+| Electromagnetics | <https://open.umn.edu/opentextbooks/textbooks/electromagnetics-vol-2> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Steven W. Ellingson。学科： |
+| Introduction to Biosystems Engineering | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-biosystems-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Applied Fluid Mechanics Lab Manual | <https://open.umn.edu/opentextbooks/textbooks/applied-fluid-mechanics-lab-manual-ahmari> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Habib Ahmari, Shah Md Imran Kabir… |
+| Introduction to Industrial Engineering | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-industrial-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bonnie Boardman。学科： |
+| Basic Blueprint Reading | <https://open.umn.edu/opentextbooks/textbooks/basic-blueprint-reading> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ric Costin。学科： |
+| Fundamentals of Aerospace Engineering | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-aerospace-engineering> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Manuel Soler Arnedo。学科： |
+| Introduction to Mechanical Engineering Design | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-mechanical-engineering-design> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jacqulyn A. Baughman。学科： |
+| Building Information Modeling using Revit for Architects and Engineers | <https://open.umn.edu/opentextbooks/textbooks/building-information-modeling-using-revit-for-architects-and-engineers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Atefe Makhmalbaf。学科： |
+| Analysis and Design of Elementary MOS Amplifier Stages | <https://open.umn.edu/opentextbooks/textbooks/analysis-and-design-of-elementary-mos-amplifier-stages> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Boris Murmann。学科： |
+| Plan para el éxito en la universidad y la carrera profesional | <https://open.umn.edu/opentextbooks/textbooks/plan-para-el-exito-en-la-universidad-y-la-carrera-profesional-v-1-3> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dave Dillon, Linda Bruce Hill, Al… |
+| Essential Mechanics - Statics and Strength of Materials with MATLAB and Octave | <https://open.umn.edu/opentextbooks/textbooks/essential-mechanics-statics-and-strength-of-materials-with-matlab-and-octave> | CC BY | Open Textbook Library 开放教材（CC BY），作者：P. Venkataraman。学科： |
+| Structured Electronics Design: A Conceptual Approach to Amplifier Design | <https://open.umn.edu/opentextbooks/textbooks/structured-electronics-design-a-conceptual-approach-to-amplifier-design> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Anton J.M. Montagne。学科： |
+| Fracture Mechanics: An Engineering Primer | <https://open.umn.edu/opentextbooks/textbooks/fracture-mechanics-an-engineering-primer> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Michael Janssen, Jan Zuidema, Rus… |
+| Electrolysers, Fuel Cells and Batteries: Analytical Modelling | <https://open.umn.edu/opentextbooks/textbooks/electrolysers-fuel-cells-and-batteries-analytical-modelling> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Willem Haverkort。学科： |
+| Engineering Thermodynamics | <https://open.umn.edu/opentextbooks/textbooks/engineering-thermodynamics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Olivier Cleynen。学科： |
+| Making Meaning With & Through Writing: An Approach to Research Writing | <https://open.umn.edu/opentextbooks/textbooks/making-meaning-with-through-writing-an-approach-to-research-writing> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Ilknur Sancak-Marusa。学科： |
+| Engineering Signal Analysis: From Fourier to filtering: Theory | <https://open.umn.edu/opentextbooks/textbooks/engineering-signal-analysis-from-fourier-to-filtering-theory> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Christian Tiberius, Max Mulder。学科… |
+| Introduction to Drafting and AutoCAD 2D | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-drafting-and-autocad-2d> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Introduction to Drafting and AutoCAD 3D | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-drafting-and-autocad-3d> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Introduction to Welding | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-welding> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Douglas Rupik, David Colameco, Ca… |
 | Modern Blueprint for College and Career Success | <https://pressbooks.pub/modernblueprint/> | CC BY | 开放教材，作者：Dave Dillon (~420,111 words)。学科：Education / Educational scienc… |
 | US History II | <https://pimaopen.pressbooks.pub/ushistory2/> | CC BY | 开放教材，作者：Pima Community College (~344,574 words)。学科：History |
 | Introduction to Machining | <https://openwa.pressbooks.pub/intromachining1/> | CC BY | 开放教材，作者：Micky R. Jennings, D.M. Donner, Tim A. Bacon (~223,767 words)。… |
 | Hybrid Text: Working With PLCs | <https://pressbooks.atlanticoer-relatlantique.ca/eltghybridtext/> | CC BY | 开放教材，作者：Ted Evans (~179,294 words, Nova Scotia Community College)。学科：E… |
-| Introduction to Welding | <https://oer.pressbooks.pub/welding1/> | CC BY | 开放教材，作者：Douglas Rupik, M.Ed., JIW, David Colameco, M.Ed., Cameron Kjel… |
-| Blueprint for Success in College and Career | <https://press.rebus.community/blueprint2/> | CC BY | 开放教材，作者：Dave Dillon (~163,810 words, Rebus Community)。学科：Educational m… |
-| Project Management for Construction (and Deconstruction) - Fundamental Concepts for Owners, Engineers, Architects and Builders | <https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/> | CC BY-SA | 开放教材，作者：Chris Hendrickson, Carl Haas, Tung Au (~149,662 words, Carl Th… |
-| U.S. History II (1865-Modern) for Honors | <https://pressbooks.pub/modernus/> | CC BY-SA | 开放教材，作者：Nick Timmerman (~142,257 words)。学科：History; History of the Ame… |
-| Introduction to Drafting and AutoCAD 2D | <https://opentextbc.ca/autocad2d/> | CC BY | 开放教材，作者：Wally Baumback (~112,015 words, BCcampus)。学科：Engineering graph… |
-| Aerodynamics and Aircraft Performance, 3rd edition | <https://pressbooks.lib.vt.edu/aerodynamics/> | CC BY | 开放教材，作者：James F. Marchman III (~86,443 words, James F. Marchman III in… |
-| College Success Strategies | <https://cod.pressbooks.pub/blueprint1/> | CC BY-SA | 开放教材，作者：Rosie Carbajal-Romo (~82,577 words, College of DuPage Digital … |
-| Introduction to Construction Project Management | <https://colorado.pressbooks.pub/introconstructionmanagement/> | CC BY | 开放教材，作者：Carolyn McGary (~81,659 words)。学科：Project management; Risk ass… |
-| Proceedings of the 15th International Conference on Industrial Engineering and Industrial Management and XXV Congreso de Ingeniería de Organización | <https://pressbooks.pub/cioxxv/> | CC BY | 开放教材，作者：(Eds.) José Manuel Galán, Silvia Díaz-de la Fuente, Carlos Alo… |
-| Engineering Economics | <https://www.saskoer.ca/engecon/> | CC BY | 开放教材，作者：Schmid, B., Vanderby, S. (~70,961 words, OpenPress.USask.Ca)。学… |
-| Introduction to Drafting and AutoCAD 3D | <https://opentextbc.ca/autocad3d/> | CC BY | 开放教材，作者：Wally Baumback (~65,964 words, BCcampus)。学科：Engineering graphi… |
-| Blueprint for Success in College: Indispensable Study Skills and Time Management Strategies | <https://press.rebus.community/blueprint1/> | CC BY | 开放教材，作者：Dave Dillon (~62,413 words, Rebus Community)。学科：综合 |
-| Introduction to Drafting and Autodesk Inventor | <https://opentextbc.ca/autodesk/> | CC BY | 开放教材，作者：Wally Baumback (~60,624 words, BCcampus)。学科：Engineering graphi… |
-| Excel for Contractors | <https://openoregon.pressbooks.pub/constructionexcel/> | CC BY | 开放教材，作者：Barbara Lave, Nick Bredleau, Hallie Puncochar, Julie Romey et … |
-| Applied Electrical Engineering Fundamentals | <https://openbooks.library.umass.edu/funee/> | CC BY | 开放教材，作者：David J. McLaughlin (~49,378 words, University of Massachusett… |
-| Manufacturing Processes 4-5 | <https://openoregon.pressbooks.pub/manufacturingprocesses45/> | CC BY | 开放教材，作者：LamNgeun Virasak, Jenn Kepka (~47,139 words, Open Oregon Educa… |
-| Building Maintenance &amp; Construction: Tools and Maintenance Tasks (Interactive) | <https://pressbooks.oer.hawaii.edu/buildingmaint/> | CC BY | 开放教材，作者：Clifford Rutherford (~45,404 words)。学科：Building construction a… |
-| Teaching Apparel Production | <https://uark.pressbooks.pub/teachingappareldesign/> | CC BY | 开放教材，作者：Sheri Deaton (~43,045 words, University of Arkansas Libraries)… |
-| Blueprint Reading | <https://wtcs.pressbooks.pub/blueprintreading/> | CC BY | 开放教材，作者：Mark Lorier (~38,147 words, WisTech Open)。学科：Engineering graph… |
-| Introduction to Women, Gender, Sexuality Studies | <https://jwu.pressbooks.pub/womengendersexualitystudies/> | CC BY | 开放教材，作者：Miliann Kang, Donovan Lessard, Laura Heston (~36,029 words, Un… |
-| Blueprint for Success in College: Career Decision Making | <https://cod.pressbooks.pub/careerdevelopment/> | CC BY | 开放教材，作者：Dr. Michael W. Duggan, LCPC, CRC (~29,580 words, College of Du… |
-| Semiconductor Devices: Theory and Application Lab Manual | <https://pressbooks.atlanticoer-relatlantique.ca/semiconductorlab/> | CC BY | 开放教材，作者：James Fiore, NSCC (~29,314 words, Nova Scotia Community Colleg… |
-| Common First Year Curriculum for Engineering: OER Reviews | <https://pressbooks.bccampus.ca/engineeroer/> | CC BY | 开放教材，作者：Melanie Meyers (Editor), BCcampus (~26,789 words, BCcampus)。学科… |
-| Open BCT | <https://pimaopen.pressbooks.pub/construction/> | CC BY | 开放教材，作者：Alexander Greengaard, Patrick Moore (~26,669 words, Pima Commu… |
-| Building Information Modeling using Revit for Architects and Engineers | <https://uta.pressbooks.pub/buildinginformationmodeling/> | CC BY | 开放教材，作者：Atefe Makhmalbaf (~26,011 words, Mavs Open Press)。学科：Construct… |
-| Understanding commercial shipbuilding | <https://pressbooks.pub/strategicmaritime/> | CC BY | 开放教材，作者：Dr Paul Stott (~24,477 words, Strategic Maritime: https://stra… |
 
-查看本分类全部 **74** 条链接 → [工程与技术](catalog/zh-CN/engineering-and-technology.md)
+查看本分类全部 **100** 条链接 → [工程与技术](catalog/zh-CN/engineering-and-technology.md)
 
 <a id="medicine-and-health"></a>
 
@@ -484,55 +484,55 @@
 | Anatomy and Physiology | <https://openstax.org/details/books/anatomy-and-physiology> | CC BY 4.0 | OpenStax 开放教材，作者：J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie… |
 | Anatomy and Physiology | <https://open.umn.edu/opentextbooks/textbooks/anatomy-and-physiology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：J. Gordon Betts, Kelly A. Young, … |
 | Clinical Procedures for Safer Patient Care | <https://open.umn.edu/opentextbooks/textbooks/clinical-procedures-for-safer-patient-care> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Glynda Rees Doyle, Jodie McCutche… |
-| BIOL 227: Human Anatomy &amp; Physiology I | <https://boisestate.pressbooks.pub/biol227/> | CC BY-SA | 开放教材，作者：Lindsay M. Biga, Amy Harwell, Robin Hopkins, Joel Kaufmann et … |
-| Podcast Annotation and Resources in Microbiology | <https://iastate.pressbooks.pub/par-twim/> | CC BY | 开放教材，作者：Rebecca Seipelt-Thiemann, Nancy Boury, Gwendowlyn S. Knapp, Am… |
-| Anatomy and Physiology Laboratory Manual for Nursing and Allied Health | <https://viva.pressbooks.pub/anatomyandphysiologylaboratorymanualfornursing/> | CC BY | 开放教材，作者：Aylin Marz, Ganesan Kamatchi, Joseph D'Silva, Krishnan Prabhak… |
-| Anatomy and Physiology | <https://ecampusontario.pressbooks.pub/humananatomyandphysiology/> | CC BY | 开放教材，作者：OpenStax (~576,722 words)。学科：综合 |
-| Anatomy and Physiology 2e | <https://ecampusontario.pressbooks.pub/anatomyphysiologytest/> | CC BY | 开放教材，作者：OpenStax (~551,533 words)。学科：The Arts |
-| Anatomy &amp; Physiology | <https://ecampusontario.pressbooks.pub/hhnp4/> | CC BY-SA | 开放教材，作者：Lindsay M. Biga, Staci Bronson, Sierra Dawson, Amy Harwell et … |
-| Boundless Anatomy and Physiology | <https://university.pressbooks.pub/test456/> | CC BY | 开放教材，作者：Boundless (~545,405 words)。学科：综合 |
-| Mohawk - PN Structure &amp; Function of the Human Body | <https://ecampusontario.pressbooks.pub/structureandfunctionofhumanbodymohawkedition/> | CC BY-SA | 开放教材，作者：Lindsay M. Biga, Staci Bronson, Sierra Dawson, Amy Harwell et … |
-| Nursing Health Promotion | <https://wtcs.pressbooks.pub/healthpromo/> | CC BY | 开放教材，作者：See source page (~512,226 words, WisTech Open)。学科：Medical prof… |
-| Microbiology: Canadian Edition | <https://ecampusontario.pressbooks.pub/microbio/> | CC BY | 开放教材，作者：Wendy Keenleyside (~456,009 words, Pressbooks)。学科：Microbiology… |
-| Fundamentals of Anatomy and Physiology | <https://usq.pressbooks.pub/anatomy/> | CC BY-SA | 开放教材，作者：Anna Chruścik, Kate Kauter, Louisa Windus, Eliza Whiteside (~4… |
-| Human Physiology | <https://lmu.pressbooks.pub/humanphysiology/> | CC BY-SA | 开放教材，作者：Leslie Bach, Nour Al-muhtasib, Leslie King, Nicole Thometz (~3… |
-| Fundamentals of Nursing Pharmacology - Mohawk College Edition | <https://ecampusontario.pressbooks.pub/mohawkcollegenursingpharmacology/> | CC BY | 开放教材，作者：Chippewa Valley Technical College, Amanda Egert, Kimberly Lee,… |
-| On Becoming a Neuroscientist | <https://colorado.pressbooks.pub/neuroscience/> | CC BY-SA | 开放教材，作者：Jim Hutchins (~380,823 words, Colorado School of Mines)。学科：Neu… |
-| HSCI 10171 - Anatomy &amp; Physiology | <https://ecampusontario.pressbooks.pub/hsci10171anatomyandphysiology/> | CC BY | 开放教材，作者：OpenStaxCollege, christytaberner (~373,842 words)。学科：The Arts |
-| Introduction to Biomechanics | <https://pressbooks.openedmb.ca/introtobiomechanics/> | CC BY | 开放教材，作者：Rob Pryce (~363,527 words, Campus Manitoba)。学科：Biomechanics, h… |
-| Health Alterations | <https://wtcs.pressbooks.pub/healthalts/> | CC BY | 开放教材，作者：See source page (~325,660 words, WisTech Open)。学科：Nursing |
-| Physiology I | <https://pressbooks.pub/547a/> | CC BY-SA | 开放教材，作者：Anna Chruścik, Kate Kauter, Louisa Windus, Eliza Whiteside et … |
-| Foundational Patho-Pharmacology for Nurses | <https://uwyo.pressbooks.pub/nurs4650/> | CC BY-SA | 开放教材，作者：University of Wyoming Fay W. Whitney School of Nursing (~270,0… |
-| Nursing Fundamentals 2e | <https://wtcs.pressbooks.pub/nursingfundamentals/> | CC BY | 开放教材，作者：See source page (~269,790 words, WisTech Open)。学科：Nursing fund… |
-| Anatomy and Physiology II at Cambrian College | <https://ecampusontario.pressbooks.pub/anatomyphys2e/> | CC BY | 开放教材，作者：J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson … |
-| HSCI 10171 - Anatomy &amp; Physiology Version 2 | <https://ecampusontario.pressbooks.pub/hsci10171anatomyandphysiologyversion2/> | CC BY | 开放教材，作者：Douglas College adapted from OpenStax (~261,948 words)。学科：The … |
-| Nursing Mental Health and Community Concepts 2e | <https://wtcs.pressbooks.pub/nursingmhcc/> | CC BY | 开放教材，作者：Ernstmeyer &amp; Christman - Open Resources for Nursing (Open … |
-| Microbiology 201 | <https://psu.pb.unizin.org/microb201/> | CC BY | 开放教材，作者：OpenStax (~239,955 words, Affordable Course Transformation: Th… |
-| Nursing Fundamentals | <https://openwa.pressbooks.pub/nursingfundamentals/> | CC BY | 开放教材，作者：Open Resources for Nursing (Open RN) (~235,965 words)。学科：Nursi… |
-| Modular Anatomy &amp; Physiology | <https://pressbooks.pub/modularanatomy/> | CC BY-SA | 开放教材，作者：Jim Hutchins, James K Schaffer (~232,277 words, Jim Hutchins)。… |
-| A_Introductory Statistical Methods for Biomedical Engineering | <https://ecampusontario.pressbooks.pub/introstatsibiomedkaran/> | CC BY | 开放教材，作者：bassimc (~231,545 words, NSCC)。学科：综合 |
-| Nursing Skills 2e | <https://wtcs.pressbooks.pub/nursingskills/> | CC BY | 开放教材，作者：Ernstmeyer &amp; Christman - Open Resources for Nursing (Open … |
-| Nursing: Mental Health and Community Concepts | <https://ecampusontario.pressbooks.pub/mentalhealth/> | CC BY | 开放教材，作者：Open Resources for Nursing (Open RN) (~207,837 words)。学科：Nursi… |
-| Nursing Skills | <https://openwa.pressbooks.pub/nursingskills/> | CC BY | 开放教材，作者：Open Resources for Nursing (Open RN) (~207,392 words)。学科：Nursi… |
-| Integrated Human Anatomy and Physiology | <https://uen.pressbooks.pub/anatomyphysiology/> | CC BY-SA | 开放教材，作者：Travis Price, Jim Hutchins, Justin Burr, Maddison Johnston et … |
-| Human Nutrition: 2020 Edition | <https://openwa.pressbooks.pub/humannutrition2h/> | CC BY | 开放教材，作者：University of Hawai‘i at Mānoa Food Science, Human Nutrition P… |
-| Douglas College Human Anatomy and Physiology I (1st ed.) | <https://pressbooks.bccampus.ca/dcbiol11031109/> | CC BY | 开放教材，作者：Douglas College (~188,614 words, Douglas College)。学科：综合 |
-| Microbiology, Pharmacology, and Immunology for Pre-Clinical Students | <https://pressbooks.lib.vt.edu/micropharmimmuno/> | CC BY | 开放教材，作者：Jennifer L. Cleveland, Andrew P. Binks, Renée J. LeClair (~180… |
-| Douglas College Human Anatomy and Physiology II (1st ed.) | <https://pressbooks.bccampus.ca/dcbiol12031209/> | CC BY | 开放教材，作者：Douglas College (~174,530 words, Douglas College)。学科：综合 |
-| Building a Medical Terminology Foundation 2e | <https://ecampusontario.pressbooks.pub/medicalterminology2/> | CC BY | 开放教材，作者：Kimberlee Carter, Marie Rutherford, Connie Stevens (~169,994 w… |
-| Human Nutrition | <https://pressbooks.bccampus.ca/nutr1100/> | CC BY | 开放教材，作者：Langara College, Nutrition, Food Service Management Program (~… |
-| Clinical Procedures for Safer Patient Care | <https://pressbooks.bccampus.ca/clinicalproceduresforsaferpatientcaretrubscn/> | CC BY | 开放教材，作者：Renée Anderson, Glynda Rees Doyle, Jodie Anita McCutcheon (~16… |
-| Nursing Pharmacology 2e | <https://wtcs.pressbooks.pub/pharmacology2e/> | CC BY | 开放教材，作者：Ernstmeyer &amp; Christman - Open Resources for Nursing (Open … |
-| Medical Terminology - 2e | <https://openwa.pressbooks.pub/medterm2e/> | CC BY | 开放教材，作者：Jonathan Eastabrooks, MBA, RHIA, Open Resources for Nursing (O… |
-| Foundations for Assisting in Home Care | <https://milnepublishing.geneseo.edu/home-health-aide/> | CC BY | 开放教材，作者：Kimberly B. McLain (~163,091 words, Open SUNY Textbooks)。学科：Me… |
-| Animal Physiology | <https://opentext.uoregon.edu/animalphysiology/> | CC BY | 开放教材，作者：Avinash Singh (~159,345 words, University of Oregon Libraries)… |
-| Biomechanics of Human Movement | <https://pressbooks.bccampus.ca/humanbiomechanics/> | CC BY | 开放教材，作者：Karine Hamm (~158,328 words)。学科：Biomechanics, human kinetics |
-| Fundamentals of Nursing Pharmacology - 1st Canadian Edition | <https://opentextbc.ca/nursingpharmacology/> | CC BY | 开放教材，作者：Chippewa Valley Technical College, Amanda Egert, Kimberly Lee,… |
-| Anatomy, Physiology and Medical Language | <https://pressbooks.atlanticoer-relatlantique.ca/medicallanguage/> | CC BY | 开放教材，作者：NSCC, Kimberlee Carter, Marie Rutherford, Douglas College Biol… |
-| Anatomy 337 eReader | <https://wisc.pb.unizin.org/anatomy337/> | CC BY | 开放教材，作者：Patrick Hills-Meyer, Julie Stamm (~147,184 words, OpenStax)。学科… |
-| Microbiomes: Health and the Environment | <https://uta.pressbooks.pub/microbiomeshealthandtheenvironment/> | CC BY | 开放教材，作者：Dylan Parks (~144,407 words, Mavs Open Press)。学科：The Arts |
+| Health Case Studies | <https://open.umn.edu/opentextbooks/textbooks/health-case-studies> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Glynda Rees, Rob Kruger, Janet… |
+| Literature Reviews for Education and Nursing Graduate Students | <https://open.umn.edu/opentextbooks/textbooks/literature-reviews-for-education-and-nursing-graduate-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Linda Frederiksen, Sue F. Phelps。… |
+| Human Nutrition | <https://open.umn.edu/opentextbooks/textbooks/human-nutrition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Marie Kainoa Fialkowski Revilla, … |
+| Brehe’s Grammar Anatomy | <https://open.umn.edu/opentextbooks/textbooks/brehe-s-grammar-anatomy> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Steven Brehe。学科： |
+| Human Anatomy Lab Manual | <https://open.umn.edu/opentextbooks/textbooks/human-anatomy-lab-manual> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Malgosia Wilk-Blaszczak。学科： |
+| Tout un Monde: An Interdisciplinary Approach to Intermediate French | <https://open.umn.edu/opentextbooks/textbooks/tout-un-monde-an-interdisciplinary-approach-to-intermediate-french> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Alicia Soueid。学科： |
+| An EKG Interpretation Primer | <https://open.umn.edu/opentextbooks/textbooks/an-ekg-interpretation-primer> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jacqueline Christianson, NP-C org… |
+| Biotechnology Foundations | <https://open.umn.edu/opentextbooks/textbooks/biotechnology-foundations> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jack O'Grady。学科： |
+| Vaccine Practice for Health Professionals | <https://open.umn.edu/opentextbooks/textbooks/vaccine-practice-for-health-professionals-1st-canadian-edition-st-amant> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Oona St-Amant, Jennifer Lapum,… |
+| Nursing Pharmacology | <https://open.umn.edu/opentextbooks/textbooks/nursing-pharmacology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Chippewa Valley Technical College… |
+| Safety, Health, and Nutrition in Early Childhood Education | <https://open.umn.edu/opentextbooks/textbooks/safety-health-and-nutrition-in-early-childhood-education> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Paris。学科： |
+| Transitions to Professional Nursing Practice | <https://open.umn.edu/opentextbooks/textbooks/transitions-to-professional-nursing-practice-2nd-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jamie Murphy。学科： |
+| Fundamentals of Anatomy and Physiology | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-anatomy-and-physiology> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Anna Chruścik, Kate Kauter, El… |
+| Nursing Fundamentals | <https://open.umn.edu/opentextbooks/textbooks/nursing-fundamentals> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Nursing Skills | <https://open.umn.edu/opentextbooks/textbooks/nursing-skills> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Public Health in Pharmacy Practice: A Casebook | <https://open.umn.edu/opentextbooks/textbooks/public-health-in-pharmacy-practice-a-casebook> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jordan R Covvey, Vibhuti Arya, Na… |
+| Medical Terminology for Healthcare Professions | <https://open.umn.edu/opentextbooks/textbooks/medical-terminology-for-healthcare-professions> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Andrea M. Nelson, Katherine Green… |
+| Anatomy and Physiology 2 Lab Manual | <https://open.umn.edu/opentextbooks/textbooks/anatomy-and-physiology-2-lab-manual> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Sheryl Shook。学科： |
+| Topics in Aquatic Animal Health | <https://open.umn.edu/opentextbooks/textbooks/topics-in-aquatic-animal-health> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：David E. Starling。学科： |
+| Mathematics for Biomedical Physics | <https://open.umn.edu/opentextbooks/textbooks/mathematics-for-biomedical-physics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jogindra M Wadehra。学科： |
+| Nursing: Mental Health and Community Concepts | <https://open.umn.edu/opentextbooks/textbooks/nursing-mental-health-and-community-concepts> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Elizabeth Christman, Kimberly Ern… |
+| The Fundamentals of Healthcare Administration: Navigating Challenges and Coordinating Care | <https://open.umn.edu/opentextbooks/textbooks/the-fundamentals-of-healthcare-administration-navigating-challenges-and-coordinating-care> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Whitney N. Hamilton, Dorothy J… |
+| Healthcare in the United States: Navigating the Basics of a Complex System | <https://open.umn.edu/opentextbooks/textbooks/healthcare-in-the-united-states-navigating-the-basics-of-a-complex-system> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Deanna L. Howe, Andrea L. Dozi… |
+| Overview of: Healthcare Compliance | <https://open.umn.edu/opentextbooks/textbooks/overview-of-healthcare-compliance> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Sarah Godwin Brinson, Lesley C… |
+| Human Anatomy: Self-Assessment Review Questions | <https://open.umn.edu/opentextbooks/textbooks/human-anatomy-self-assessment-review-questions> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Michael F. Nolan, John P. McNamar… |
+| Applied Human Anatomy | <https://open.umn.edu/opentextbooks/textbooks/applied-human-anatomy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Michael F Nolan, John P McNamara。… |
+| Biomedical Engineering for Africa | <https://open.umn.edu/opentextbooks/textbooks/biomedical-engineering-for-africa> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| Ultrasound Physics and its Application in Medicine | <https://open.umn.edu/opentextbooks/textbooks/ultrasound-physics-and-its-application-in-medicine> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Arbin Thapaliya, Alec Sithole, Mi… |
+| Nursing Assistant | <https://open.umn.edu/opentextbooks/textbooks/nursing-assistant> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Myra Sandquist Reuter。学科： |
+| Leading Change in Health Systems: Strategies for RN-BSN Students | <https://open.umn.edu/opentextbooks/textbooks/leading-change-in-health-systems-strategies-for-rn-bsn-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kathy Andresen, Charli Swanson。学科… |
+| Comparative Vertebrate and Human Anatomy: Ecology, Evolution, and Function | <https://open.umn.edu/opentextbooks/textbooks/comparative-vertebrate-and-human-anatomy-ecology-evolution-and-function> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Vanessa K Hilliard, Lisa Whitenac… |
+| Anatomy and Physiology Laboratory Manual for Nursing and Allied Health | <https://open.umn.edu/opentextbooks/textbooks/anatomy-and-physiology-laboratory-manual-for-nursing-and-allied-health> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Aylin Marz, Ganesan Kamatchi, Jos… |
+| Nursing Management and Professional Concepts | <https://open.umn.edu/opentextbooks/textbooks/nursing-management-and-professional-concepts> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Nursing Advanced Skills | <https://open.umn.edu/opentextbooks/textbooks/nursing-advanced-skills> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Open Resources for Nursing Open R… |
+| General Inpatient Management of Pediatric Diabetes Mellitus at University of Iowa Stead Family Children's Hospital | <https://open.umn.edu/opentextbooks/textbooks/general-inpatient-management-of-pediatric-diabetes-mellitus-at-university-of-iowa-stead-family-children-s-hospital> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alex Tuttle。学科： |
+| Creating a circular healthcare economy: Sustainable strategies for a circular healthcare | <https://open.umn.edu/opentextbooks/textbooks/creating-a-circular-healthcare-economy-sustainable-strategies-for-a-circular-healthcare> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bart van Straten, Letizia Alvino,… |
+| Fundamentals of Human Anatomy Laboratory Manual | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-human-anatomy-laboratory-manual> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Carly Manz。学科： |
+| Microbiology, Pharmacology, and Immunology for Pre-Clinical Students | <https://open.umn.edu/opentextbooks/textbooks/microbiology-pharmacology-and-immunology-for-pre-clinical-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer L. Cleveland, Andrew P. … |
+| Community and Public Health Nursing: A Call to Action | <https://open.umn.edu/opentextbooks/textbooks/community-and-public-health-nursing-a-call-to-action> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Andrea Reed, Beth Tremblay, Chloe… |
+| Hands-on Anatomy | <https://open.umn.edu/opentextbooks/textbooks/hands-on-anatomy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jacqueline Phillips, Michael O’Ha… |
+| Population Health for Nurses | <https://open.umn.edu/opentextbooks/textbooks/population-health-for-nurses> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jessica Ochs, Sherry L. Roper, Su… |
+| Transitioning towards a circular (healthcare) economy: Circular Economy principles, leadership, policy and decision-making | <https://open.umn.edu/opentextbooks/textbooks/transitioning-towards-a-circular-healthcare-economy-circular-economy-principles-leadership-policy-and-decision-making> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bart van Straten, Bruno Bruins, T… |
+| Introductory Animal Physiology | <https://open.umn.edu/opentextbooks/textbooks/introductory-animal-physiology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Sanja Hinic-Frlog。学科： |
+| Principles of Epidemiology: A Primer | <https://open.umn.edu/opentextbooks/textbooks/principles-of-epidemiology-a-primer> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Christy N Bazan, Pedro Curi Halla… |
+| Health Promotion in Health Care – Vital Theories and Research | <https://open.umn.edu/opentextbooks/textbooks/health-promotion-in-health-care-vital-theories-and-research> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Psychiatric-Mental Health Nursing | <https://open.umn.edu/opentextbooks/textbooks/psychiatric-mental-health-nursing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rebecca Puchkors, Jeanne Saunders… |
+| Human Physiology | <https://open.umn.edu/opentextbooks/textbooks/human-physiology> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Leslie Bach, Nour Al-muhtasib,… |
 
-查看本分类全部 **189** 条链接 → [医学、护理与健康科学](catalog/zh-CN/medicine-and-health.md)
+查看本分类全部 **236** 条链接 → [医学、护理与健康科学](catalog/zh-CN/medicine-and-health.md)
 
 <a id="business-and-economics"></a>
 
@@ -570,28 +570,28 @@
 | Introduction to Tourism and Hospitality in BC | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-tourism-and-hospitality-in-bc> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
 | Project Management | <https://open.umn.edu/opentextbooks/textbooks/project-management> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Adrienne Watt。学科： |
 | Intermediate Financial Accounting | <https://open.umn.edu/opentextbooks/textbooks/intermediate-financial-accounting-volume-2> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Glenn Arnold, Suzanne Kyle。学科： |
-| Principles of Economics: Scarcity and Social Provisioning (3rd Ed.) | <https://openoregon.pressbooks.pub/socialprovisioning3/> | CC BY | 开放教材，作者：Erik Dean, Justin Elardo, Mitch Green, Benjamin Wilson et al. … |
-| Introduction to Sociology – 3rd Canadian Edition | <https://opentextbc.ca/introductiontosociology3rdedition/> | CC BY | 开放教材，作者：William Little (~480,271 words, BCcampus)。学科：Sociology |
-| Principles of Economics | <https://pressbooks.bccampus.ca/oceconomics/> | CC BY | 开放教材，作者：OpenStax (~439,055 words)。学科：综合 |
-| Women’s voices in tourism research | <https://uq.pressbooks.pub/tourismknowledge/> | CC BY | 开放教材，作者：See source page (~407,960 words, The University of Queensland)… |
-| Introduction to Agricultural Economics | <https://pressbooks.whccd.edu/ag-econ/> | CC BY | 开放教材，作者：Tony Oliveira (~405,348 words)。学科：Agricultural and rural econo… |
-| University of Waterloo: Introduction to Sociology - 2nd Canadian Edition | <https://ecampusontario.pressbooks.pub/aurinisoc101/> | CC BY | 开放教材，作者：William Little (~390,921 words)。学科：social science |
-| Introduction to Sociology - 2nd Canadian Edition | <https://ecampusontario.pressbooks.pub/introsoc2ed/> | CC BY | 开放教材，作者：William Little (~386,746 words)。学科：general; sociology; social … |
-| Principles of Economics 3e | <https://lmu.pressbooks.pub/introecon3e/> | CC BY | 开放教材，作者：Steven A. Greenlaw, David Shapiro, Daniel MacDonald (~382,766 … |
-| Introduction to Marketing - MKTG 34303 | <https://uark.pressbooks.pub/intromarketinguark/> | CC BY | 开放教材，作者：WCOB Marketing Faculty (~317,262 words, University of Arkansas… |
-| Sociology for Social Service Workers | <https://ecampusontario.pressbooks.pub/sociologyforsocialserviceworker/> | CC BY | 开放教材，作者：William Little (~314,421 words, BCcampus)。学科：Sociology |
-| Introduction to Sociology - 1st Canadian Edition | <https://opentextbc.ca/introductiontosociology/> | CC BY | 开放教材，作者：William Little, Little, William (~301,442 words, BCcampus)。学科：… |
-| Principles of Microeconomics - Hawaii Edition | <https://pressbooks.oer.hawaii.edu/principlesofmicroeconomics/> | CC BY | 开放教材，作者：John Lynham, OpenStax (~267,497 words)。学科：Microeconomics |
-| Management: Financial, Social, and Ecological Well-Being | <https://pressbooks.openedmb.ca/management/> | CC BY-SA | 开放教材，作者：Bruno Dyck, Arran Caza, Patrick Adriel H. Aure, James Leaman e… |
-| Principles of Management | <https://ecampusontario.pressbooks.pub/openstaxprinciplesofmgmt/> | CC BY | 开放教材，作者：OpenStax (~261,467 words)。学科：The Arts |
-| A Great Marketing Textbook | <https://pressbooks.pub/agreatmarketingtextbook/> | CC BY | 开放教材，作者：Curtis Brown, Jr. (~240,471 words, BusinessClasses.org)。学科：Sal… |
-| An Introduction to the Fundamentals of Successful Marketing | <https://waikato.studium.pub/fundamentals-successful-marketing/> | CC BY | 开放教材，作者：Roy Larke (~240,186 words, University of Waikato)。学科：Sales and… |
-| MGMT-1010: Introduction to Business | <https://uen.pressbooks.pub/introbusiness/> | CC BY | 开放教材，作者：Lumen Learning (~239,459 words)。学科：综合 |
-| Microeconomics | <https://louis.pressbooks.pub/microeconomics/> | CC BY | 开放教材，作者：Braden Watson, Brian Sherman, Nicole Ortloff, Philippe Lannelo… |
-| ATD Microeconomics | <https://openfl.pressbooks.pub/herkimermicroeconomics/> | CC BY | 开放教材，作者：Peter Turner (~234,011 words)。学科：Microeconomics |
-| Communication at Work | <https://ecampusontario.pressbooks.pub/communicationatwork/> | CC BY | 开放教材，作者：Jordan Smith, PhD (~212,930 words)。学科：Business communication, … |
+| Entrepreneurship and Innovation Toolkit | <https://open.umn.edu/opentextbooks/textbooks/entrepreneurship-and-innovation-toolkit> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Lee Swanson。学科： |
+| Business Plan Development Guide | <https://open.umn.edu/opentextbooks/textbooks/business-plan-development-guide> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Lee Swanson。学科： |
+| Financial Strategy for Public Managers | <https://open.umn.edu/opentextbooks/textbooks/financial-strategy-for-public-managers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Sharon Kioko, Justin Marlowe。学科： |
+| Media Innovation and Entrepreneurship | <https://open.umn.edu/opentextbooks/textbooks/media-innovation-and-entrepreneurship> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Fundamentals of Infrastructure Management | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-infrastructure-management> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Donald Coffelt, Chris Hendrick… |
+| Corporate Governance | <https://open.umn.edu/opentextbooks/textbooks/corporate-governance-2014> | CC BY | Open Textbook Library 开放教材（CC BY），作者：William Frey, Jose a Cruz-Cruz。学科… |
+| Introduction to Business | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-business-2e> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lawrence J. Gitman, Carl McDaniel… |
+| Business Ethics | <https://open.umn.edu/opentextbooks/textbooks/business-ethics-2018> | CC BY | Open Textbook Library 开放教材（CC BY），作者：OpenStax College。学科： |
+| Technical Project Management in Living and Geometric Order | <https://open.umn.edu/opentextbooks/textbooks/technical-project-management-in-living-and-geometric-order> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeffrey Russell, Wayne Pferdehirt… |
+| Principles of Financial Accounting | <https://open.umn.edu/opentextbooks/textbooks/principles-of-financial-accounting> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Christine Jonick。学科： |
+| Digital Accessibility as a Business Practice | <https://open.umn.edu/opentextbooks/textbooks/digital-accessibility-as-a-business-practice> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Digital Education Strategies。学… |
+| Principles of Microeconomics: Scarcity and Social Provisioning | <https://open.umn.edu/opentextbooks/textbooks/principles-of-microeconomics-scarcity-and-social-provisioning> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Erik Dean, Justin Elardo, Mitch G… |
+| Principles of Management | <https://open.umn.edu/opentextbooks/textbooks/principles-of-management-2019> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Contributing Authors。学科： |
+| Organizational Behavior | <https://open.umn.edu/opentextbooks/textbooks/organizational-behavior-2019> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Multiple Authors。学科： |
+| Intermediate Microeconomics with Microsoft Excel | <https://open.umn.edu/opentextbooks/textbooks/intermediate-microeconomicswith-microsoft-excel-2nd-edition-barreto> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Humberto Barreto。学科： |
+| Fundamentals of Business Law | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-business-law-randall> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Melissa Randall, Community Colleg… |
+| Financial Management for Small Businesses: Financial Statements & Present Value Models | <https://open.umn.edu/opentextbooks/textbooks/financial-management-for-small-businesses-financial-statements-present-value-models> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lindon J. Robinson, Steven D. Han… |
+| Inventory Analytics | <https://open.umn.edu/opentextbooks/textbooks/inventory-analytics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Roberto Rossi。学科： |
+| Principles of Finance | <https://open.umn.edu/opentextbooks/textbooks/principles-of-finance> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Julie Dahlquist, Rainford Knight,… |
+| Introduction to Social Media | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-social-media> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Cheryl Lawson。学科： |
 
-查看本分类全部 **206** 条链接 → [商业、经济与管理](catalog/zh-CN/business-and-economics.md)
+查看本分类全部 **251** 条链接 → [商业、经济与管理](catalog/zh-CN/business-and-economics.md)
 
 <a id="psychology-and-sociology"></a>
 
@@ -630,27 +630,27 @@
 | Educational Psychology | <https://open.umn.edu/opentextbooks/textbooks/educational-psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kelvin Seifert, Rosemary Sutton。学… |
 | Psychology | <https://open.umn.edu/opentextbooks/textbooks/psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rose Spielman, Kathryn Dumper, Wi… |
 | Introduction to Sociology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-sociology-2nd-canadian-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：William Little, Ron McGivern。学科： |
+| Health Education | <https://open.umn.edu/opentextbooks/textbooks/health-education> | CC BY | Open Textbook Library 开放教材（CC BY），作者：College of the Canyons。学科： |
+| Introduction to the American Criminal Justice System | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-the-american-criminal-justice-system> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alison S. Burke, David E. Cart… |
+| Introduction to Community Psychology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-community-psychology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Leonard A. Jason, Olya Glantsman,… |
+| Psychology: The Science of Human Potential | <https://open.umn.edu/opentextbooks/textbooks/psychology-the-science-of-human-potential> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeffrey Levy。学科： |
+| Classical Sociological Theory and Foundations of American Sociology | <https://open.umn.edu/opentextbooks/textbooks/classical-sociological-theory-and-foundations-of-american-sociology-hurst> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Allison L. Hurst。学科： |
+| Trauma Informed Behaviour Support: A Practical Guide to Developing Resilient Learners | <https://open.umn.edu/opentextbooks/textbooks/trauma-informed-behaviour-support-a-practical-guide-to-developing-resilient-learners> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Kay Ayre, Govind Krishnamoorth… |
+| Case Studies in Community Psychology Practice: A Global Lens | <https://open.umn.edu/opentextbooks/textbooks/case-studies-in-community-psychology-practice-a-global-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Geraldine L. Palmer, Todd L. Roge… |
+| Introduction to Anthropology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-anthropology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Hasty, David G. Lewis, M… |
+| Essentials of Exercise and Sport Psychology: An Open Access Textbook | <https://open.umn.edu/opentextbooks/textbooks/essentials-of-exercise-and-sport-psychology-an-open-access-textbook> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Individual and Family Development, Health, and Well-being | <https://open.umn.edu/opentextbooks/textbooks/individual-and-family-development-health-and-well-being> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Diana Lang, Nicholas Cone。学科： |
+| Introduction to Criminology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Psychology of Language | <https://open.umn.edu/opentextbooks/textbooks/psychology-of-language> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dinesh Ramoo。学科： |
+| Lifespan Development | <https://open.umn.edu/opentextbooks/textbooks/lifespan-development> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Diana Riser, Rose Spielman, David… |
+| Sociology of Gender: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-of-gender-an-equity-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Heidi Esbensen, Dana Pertermann, … |
+| Introduction to Criminology: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminology-an-equity-lens> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jessica René Peterson, Taryn Vand… |
+| Sociology in Everyday Life: An Equity Lens | <https://open.umn.edu/opentextbooks/textbooks/sociology-in-everyday-life> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Puentes, Matthew Gougher… |
+| Understanding Human Development: Prenatal Through Adolescence | <https://open.umn.edu/opentextbooks/textbooks/understanding-human-development-prenatal-through-adolescence> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Terese Jones, Christina Belli, Es… |
 | ATD Introduction to Sociology | <https://openfl.pressbooks.pub/alamosociology/> | CC BY | 开放教材，作者：Curtis Ogland, Alamo Colleges (~755,017 words)。学科：Sociology |
 | General Psychology | <https://acd.pressbooks.pub/generalpsychologysac/> | CC BY-SA | 开放教材，作者：Pamela Morris, Olimpia Calaway (~721,853 words)。学科：Psychology |
-| Seven Themes, One Psychology | <https://viva.pressbooks.pub/psycsci/> | CC BY-SA | 开放教材，作者：Alison Heinhold Melley, Anna S. Caruso (~571,644 words)。学科：Psy… |
-| Lifespan Human Development: A Topical Approach | <https://openbooks.library.baylor.edu/lifespanhumandevelopment/> | CC BY-SA | 开放教材，作者：Meredith Palm (~518,895 words)。学科：Development studies |
-| Introduction to Sociology (ECE) 3e | <https://pressbooks.atlanticoer-relatlantique.ca/eceintroductiontosociology3rdedition/> | CC BY | 开放教材，作者：William Little (~473,360 words, Nova Scotia Community College)… |
-| Introduction to Sociology Lumen/OpenStax | <https://pressbooks.atlanticoer-relatlantique.ca/lumensociology2/> | CC BY | 开放教材，作者：Lumen Learning, OpenStax (~423,012 words, Nova Scotia Communit… |
-| Introduction to Psychology [Lumen/OpenStax] | <https://pressbooks.atlanticoer-relatlantique.ca/lumenpsychology/> | CC BY | 开放教材，作者：OpenStax, Lumen Learning (~394,938 words, Nova Scotia Communit… |
-| Introduction to Psychology &amp; Neuroscience (2nd Edition) | <https://pressbooks.atlanticoer-relatlantique.ca/intropsychneuro/> | CC BY | 开放教材，作者：See source page (~377,745 words, Dalhousie University Librarie… |
-| Introduction to Psychology &amp; Neuroscience - MUN Edition | <https://pressbooks.atlanticoer-relatlantique.ca/psychneuro/> | CC BY | 开放教材，作者：See source page (~371,845 words, Atlantic OER)。学科：Psychology; … |
-| OpenStax Psychology Revisions | <https://wsu.pressbooks.pub/ospsychrevisions/> | CC BY | 开放教材，作者：Amy Nusbaum, OpenStaxCollege (~311,424 words)。学科：综合 |
-| Psychology | <https://wsu.pressbooks.pub/psych105nusbaum/> | CC BY | 开放教材，作者：OpenStaxCollege (~310,812 words)。学科：综合 |
-| General Psychology 2e | <https://fhsu.pressbooks.pub/openstaxpsychologynycctversion/> | CC BY | 开放教材，作者：Will Stutterheim (~309,099 words, Openstax)。学科：Psychology |
-| Psychology 2e OpenStax | <https://txwes.pressbooks.pub/openstaxpsychologynycctversion/> | CC BY | 开放教材，作者：Jay Brown, Marie Parnes Ph. D, Maria Pagano Ph. D (~302,459 wo… |
-| Introduction to Psychology | <https://pressbooks.openeducationalberta.ca/saitintropsychology/> | CC BY | 开放教材，作者：Joanna McDouall (~298,952 words, Southern Alberta Institute of… |
-| Psychology - H5P Edition | <https://opentextbc.ca/h5ppsychology/> | CC BY | 开放教材，作者：Rose M. Spielman, Kathryn Dumper, William Jenkins, Arlene Laco… |
-| Inequality and Interdependence: Social Problems and Social Justice | <https://openoregon.pressbooks.pub/socproblems1e/> | CC BY | 开放教材，作者：Kimberly Puttman, Patricia Antoine, Kathryn Burrows, Bethany G… |
-| Psychology 2e | <https://pressbooks.drake.edu/intropsych/> | CC BY | 开放教材，作者：Deborah Cronin, Julie Lazzara, Meaghan Rowe-Johnson (~294,764 … |
-| Contemporary Families in the US: An Equity Lens 2e | <https://openoregon.pressbooks.pub/contempfamilies2e/> | CC BY | 开放教材，作者：Elizabeth B. Pearce (~275,494 words)。学科：Sociology: family, kin… |
-| Western Civilization I | <https://pimaopen.pressbooks.pub/westciv1/> | CC BY | 开放教材，作者：Julianna Wilson (~268,927 words)。学科：History; Sociology |
 
-查看本分类全部 **138** 条链接 → [心理学与社会学](catalog/zh-CN/psychology-and-sociology.md)
+查看本分类全部 **155** 条链接 → [心理学与社会学](catalog/zh-CN/psychology-and-sociology.md)
 
 <a id="education-and-teaching"></a>
 
@@ -682,34 +682,34 @@
 | Reading With My Eyes Open: Embracing the critical and the personal in language pedagogy | <https://open.umn.edu/opentextbooks/textbooks/reading-with-my-eyes-open-embracing-the-critical-and-the-personal-in-language-pedagogy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Gerdi Quist。学科： |
 | Media Studies 101 | <https://open.umn.edu/opentextbooks/textbooks/media-studies-101> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Erika Pearson。学科： |
 | Open Research | <https://open.umn.edu/opentextbooks/textbooks/open-research> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Rebecca Pitt, Beatriz de los A… |
-| All means all! - OpenTextbook for diversity in education | <https://book.all-means-all.education/ama-2025-en/> | CC BY | 开放教材，作者：A community project from all-means-all.education (~583,990 wor… |
-| OPEN MUSIC THEORY | <https://open.library.okstate.edu/sandbox/> | CC BY-SA | 开放教材，作者：Mark Gotham, Kyle Gullings, Chelsey Hamm, Bryn Hughes et al. (… |
-| Composition and Literature | <https://opentextbc.ca/provincialenglish/> | CC BY | 开放教材，作者：James Sexton, Derek Soles (~512,040 words, BCcampus)。学科：Litera… |
-| English Literature: Victorians and Moderns | <https://opentextbc.ca/englishliterature/> | CC BY | 开放教材，作者：Dr. James Sexton (~460,276 words, BCcampus)。学科：Biography, Lite… |
-| Foundations of Learning and Instructional Design Technology | <https://pressbooks.pub/lidtfoundations/> | CC BY | 开放教材，作者：Richard E. West (~274,249 words)。学科：综合 |
-| Open Music Theory - Fall 2023 | <https://pressbooks.nebraska.edu/openmusictheory/> | CC BY-SA | 开放教材，作者：Mark Gotham, Kyle Gullings, Chelsey Hamm, Bryn Hughes et al. (… |
-| RANGE: Undergraduate Research Journal (2023) | <https://uen.pressbooks.pub/2023range/> | CC BY | 开放教材，作者：Office of Undergraduate Research (~235,471 words, University o… |
-| He Huaka'i Honua: Journeys in World History I, to 1500 CE | <https://pressbooks.nvcc.edu/his111nol/> | CC BY-SA | 开放教材，作者：Mieko Matsumoto, Cynthia Smith, Patrick Patterson, Eugene Berg… |
-| He Huaka'i Honua: Journeys in World History I, to 1500 CE Honolulu CC HIST 151 | <https://pressbooks.oer.hawaii.edu/honcchist151/> | CC BY-SA | 开放教材，作者：Mieko Matsumoto, Cynthia Smith, Patrick Patterson, Eugene Berg… |
-| OER by Subject Directory | <https://www.saskoer.ca/oerdiscipline/> | CC BY | 开放教材，作者：Donna Thiessen (~201,030 words, Saskatchewan Polytechnic)。学科：E… |
-| American Literatures After 1865 | <https://umsystem.pressbooks.pub/ala1865/> | CC BY-SA | 开放教材，作者：Scott D. Peterson, Amy Berke, Robert Bleil, Jordan Cofer et al… |
-| Open Curriculum Development Model | <https://openoregon.pressbooks.pub/opencurriculum/> | CC BY | 开放教材，作者：Amy Hofer, Veronica Vold (~173,297 words)。学科：The Arts |
-| College Success | <https://ua.pressbooks.pub/collegesuccess/> | CC BY | 开放教材，作者：Marsha Olson (~171,750 words, OpenStax)。学科：Advice on careers a… |
-| Diverse Russian: A Multicultural Exploration | <https://wisc.pb.unizin.org/diverserussian/> | CC BY-SA | 开放教材，作者：Anna Tumarkin, Shannon Donnally Quinn (~151,779 words)。学科：Lang… |
-| Open Pedagogy Approaches | <https://milnepublishing.geneseo.edu/openpedagogyapproaches/> | CC BY | 开放教材，作者：Alexis Clifton, Kimberly Davies Hoffman (~146,386 words)。学科：Hi… |
-| 100 Ideas for Active Learning | <https://openpress.sussex.ac.uk/ideasforactivelearning/> | CC BY | 开放教材，作者：Active Learning Network (~142,397 words, University of Sussex … |
-| From College to Career: A Handbook for Student Writers | <https://utsa.pressbooks.pub/fromcollegetocareer/> | CC BY-SA | 开放教材，作者：Christina Frasier, Darren Meritz, Melissa Elston (~131,488 wor… |
-| The Evolution of Affordable Content Efforts in the Higher Education Environment: Programs, Case Studies, and Examples | <https://open.lib.umn.edu/affordablecontent/> | CC BY | 开放教材，作者：Kristi Jensen, Shane Nackerud, Editors (~127,923 words)。学科：综合 |
-| Introduction to Early Childhood Education | <https://openwa.pressbooks.pub/ece1/> | CC BY | 开放教材，作者：Gayle Julian, Brenda Boyd Brown, Ph.D., Angela Blums, PhD, Chr… |
-| OER by Discipline Guide: University of Ottawa (Version 2.0 - June 2022) | <https://ecampusontario.pressbooks.pub/uottawaoerdisciplineversion2/> | CC BY | 开放教材，作者：Mélanie Brunet, Catherine Lachaîne (~127,515 words, University… |
-| OER by Discipline Guide: University of Calgary | <https://pressbooks.openeducationalberta.ca/oerguideucalgary/> | CC BY | 开放教材，作者：See source page (~126,510 words, University of Calgary)。学科：Ref… |
-| Post-Secondary Peer Support Training Curriculum | <https://opentextbc.ca/peersupport/> | CC BY | 开放教材，作者：Jenn Cusick (~125,530 words, BCcampus)。学科：Health, Relationship… |
-| Tokyo University and the War | <https://openbooks.library.umass.edu/tokyouniversityandthewar/> | CC BY | 开放教材，作者：Tachibana Takashi (~123,133 words, University of Massachusetts… |
-| OER by Discipline Guide: University College of the North | <https://pressbooks.openedmb.ca/ucnoerdiscipline/> | CC BY | 开放教材，作者：See source page (~122,316 words, Campus Manitoba)。学科：Reference… |
-| Introduction to Curriculum for Early Childhood Education | <https://pressbooks.atlanticoer-relatlantique.ca/ece-curriculum/> | CC BY | 开放教材，作者：Jennifer Paris, Kristin Beeve, Clint Springer (~120,878 words,… |
-| Pathways to College Success | <https://idaho.pressbooks.pub/pathwaystocollegesuccess/> | CC BY | 开放教材，作者：CWI 101 Leaders (~118,291 words)。学科：综合 |
+| In the Community: An Intermediate Integrated Skills Textbook | <https://open.umn.edu/opentextbooks/textbooks/in-the-community-an-intermediate-integrated-skills-textbook> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| Writing and Literature: Composition as Inquiry, Learning, Thinking, and Communication | <https://open.umn.edu/opentextbooks/textbooks/writing-and-literature-composition-as-inquiry-learning-thinking-and-communication> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Tanya Long Bennet。学科： |
+| Evaluación del Aprendizaje en Inglés | <https://open.umn.edu/opentextbooks/textbooks/evaluacion-del-aprendizaje-en-ingles> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jannett Fonseca, Francisca Hen… |
+| No Limits | <https://open.umn.edu/opentextbooks/textbooks/no-limits> | CC BY | Open Textbook Library 开放教材（CC BY），作者：University of Texas at Arlington。… |
+| Introduction to Curriculum for Early Childhood Education | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-curriculum-for-early-childhood-education> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Paris, Kristin Beeve, Cl… |
+| College Success | <https://open.umn.edu/opentextbooks/textbooks/college-success-2020> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Amy Baldwin, Lisa August, James B… |
+| Resonances: Engaging Music in Its Cultural Context | <https://open.umn.edu/opentextbooks/textbooks/resonances-engaging-music-in-its-cultural-context> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| University 101: Study, Strategize and Succeed | <https://open.umn.edu/opentextbooks/textbooks/university-101-study-strategize-and-succeed> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Kwantlen Polytechnic Universit… |
+| Ethical Use of Technology in Digital Learning Environments: Graduate Student Perspectives | <https://open.umn.edu/opentextbooks/textbooks/ethical-use-of-technology-in-digital-learning-environments-graduate-student-perspectives> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Barbara Brown, Verena Roberts, Mi… |
+| Foundations of Learning and Instructional Design Technology | <https://open.umn.edu/opentextbooks/textbooks/foundations-of-learning-and-instructional-design-technology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Richard E> West。学科： |
+| Learning in the Digital Age | <https://open.umn.edu/opentextbooks/textbooks/learning-in-the-digital-age> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rebecca Bayeck, Wilmon Brown, Ray… |
+| Malayalam: A University Course and Reference Grammar . | <https://open.umn.edu/opentextbooks/textbooks/malayalam-a-university-course-and-reference-grammar> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Rodney F. Moag。学科： |
+| Ancient Greek I: A 21st Century Approach | <https://open.umn.edu/opentextbooks/textbooks/ancient-greek-i-a-21st-century-approach> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Philip @. Peek。学科： |
+| A Possession Forever: A Guide to Using Commemorative Memorials and Monuments in the Classroom | <https://open.umn.edu/opentextbooks/textbooks/a-possession-forever-a-guide-to-using-commemorative-memorials-and-monuments-in-the-classroom> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Martin Kerby , Margaret Bagule… |
+| Making and Being | <https://open.umn.edu/opentextbooks/textbooks/making-and-being> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Susan Jahoda, Caroline Woolard… |
+| Who Teaches Writing | <https://open.umn.edu/opentextbooks/textbooks/who-teaches-writing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tyler Branson, Ron Brooks, Dana C… |
+| Patterns for Beginning Programmers | <https://open.umn.edu/opentextbooks/textbooks/patterns-for-beginning-programmers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：David Bernstein。学科： |
+| Methods of Teaching Early Literacy | <https://open.umn.edu/opentextbooks/textbooks/methods-of-teaching-early-literacy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nandita Gurjar, Sohyun Meacham, C… |
+| Big Data for Epidemiology: Applied Data Analysis Using National Health Surveys | <https://open.umn.edu/opentextbooks/textbooks/big-data-for-epidemiology-applied-data-analysis-using-national-health-surveys> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tiffany B Kindratt。学科： |
+| American Literatures Prior to 1865 | <https://open.umn.edu/opentextbooks/textbooks/american-literatures-prior-to-1865> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Scott D. Peterson。学科： |
+| Open Music Theory | <https://open.umn.edu/opentextbooks/textbooks/open-music-theory> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Mark Gotham, Kyle Gullings, Ch… |
+| A People’s History of Structural Racism in Academia: From A(dministration of Justice) to Z(oology) | <https://open.umn.edu/opentextbooks/textbooks/a-people-s-history-of-structural-racism-in-academia-from-a-dministration-of-justice-to-z-oology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Susan Rahman, Prateek Sunder, Dah… |
+| Basic Urdu | <https://open.umn.edu/opentextbooks/textbooks/basic-urdu> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rajiv Ranjan。学科： |
+| American Literatures After 1865 | <https://open.umn.edu/opentextbooks/textbooks/american-literatures-after-1865> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Scott D. Peterson, Amy Berke, … |
+| Contextualised open educational practices: Towards student agency and self-directed learning | <https://open.umn.edu/opentextbooks/textbooks/contextualised-open-educational-practices-towards-student-agency-and-self-directed-learning> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Trayectos 1: Mi vida en la universidad | <https://open.umn.edu/opentextbooks/textbooks/trayectos-1-mi-vida-en-la-universidad-1> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Gabriela C. Zapata。学科： |
 
-查看本分类全部 **400** 条链接 → [教育学与教学法](catalog/zh-CN/education-and-teaching.md)
+查看本分类全部 **452** 条链接 → [教育学与教学法](catalog/zh-CN/education-and-teaching.md)
 
 <a id="languages-and-writing"></a>
 
@@ -745,30 +745,30 @@
 | World Literature I: Beginnings to 1650 | <https://open.umn.edu/opentextbooks/textbooks/world-literature-i-beginnings-to-1650> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Laura Getty, Kyounghye Kwon。学科… |
 | Compact Anthology of World Literature | <https://open.umn.edu/opentextbooks/textbooks/compact-anthology-of-world-literature> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Laura Getty, Kyounghye Kwon。学科… |
 | Greek and Latin Roots: Part I - Latin | <https://open.umn.edu/opentextbooks/textbooks/greek-and-latin-roots-part-i-latin> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Peter Smith。学科： |
-| byoungd/up | <https://github.com/byoungd/up> | 71k★ | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。（GitHub 星标 71,692，许可证：N… |
-| World Literature | <https://pressbooks.nvcc.edu/eng255/> | CC BY-SA | 开放教材，作者：Anita Turlington, Rhonda Kelley, Matthew Horton, Laura Ng et a… |
-| Introduction to Literature | <https://nmoer.pressbooks.pub/introductiontoliterature/> | CC BY | 开放教材，作者：See source page (~752,733 words, Central New Mexico Community … |
-| The Renewable Anthology of Early American Literature 2.0 | <https://open.maricopa.edu/earlyamericanliteratureanthology2ed/> | CC BY-SA | 开放教材，作者：Jared Aragona (~743,828 words, MOD Press)。学科：Biography, Litera… |
-| ATD Introduction to Literature | <https://openfl.pressbooks.pub/herkimerenglish2/> | CC BY | 开放教材，作者：William Stewart (~733,282 words)。学科：Biography, Literature and … |
-| Open Anthology of Earlier American Literature | <https://press.rebus.community/openamlit/> | CC BY | 开放教材，作者：Edited by: Timothy Robbins (~709,639 words)。学科：综合 |
-| American Literature I: An Anthology of Texts From Early America the Early 20th Century | <https://viva.pressbooks.pub/amlit1/> | CC BY-SA | 开放教材，作者：Jenifer Kurtz (~669,042 words, Virtual Library of Virginia Ope… |
-| The Open Anthology of Earlier American Literature: A PSU-Based Project | <https://pressbooks.pub/openeal/> | CC BY | 开放教材，作者：Abby Goode (~608,906 words, Public Commons Publishing)。学科：综合 |
-| Introduction to World Literature Anthology | <https://pressbooks.online.ucf.edu/introtoworldliteratureanthology/> | CC BY | 开放教材，作者：Christian Beck (~591,161 words, UCF Pressbooks)。学科：综合 |
-| American Literature I: An Open Anthology of Texts From Early America Through the Civil War | <https://pressbooks.pub/amlit1to1865/> | CC BY-SA | 开放教材，作者：Edited by Jenifer Kurtz, Remixed by Deborah Gussman (~562,523 … |
-| Open Anthology of American Literature | <https://pressbooks.online.ucf.edu/americanliteratureanthology/> | CC BY | 开放教材，作者：Farrah Cato (~455,739 words, UCF Pressbooks)。学科：综合 |
-| The Open Anthology of Earlier American Literature | <https://pressbooks.pub/timothydrobbins/> | CC BY | 开放教材，作者：Timothy Robbins et al (~393,337 words, Public Commons Publishi… |
-| Writing the Nation: A Concise Introduction to American Literature 1865-Present | <https://pressbooks.nvcc.edu/writingthenation/> | CC BY-SA | 开放教材，作者：Amy Berke, Jordan Cofer, Robert R. Bleil, Doug Davis (~390,335… |
-| The American Gothic | <https://pressbooks.bccampus.ca/americangothic/> | CC BY-SA | 开放教材，作者：Tierney Watkinson (~363,614 words)。学科：The Arts; Biography, Lit… |
-| A Guide to Writing | <https://uen.pressbooks.pub/snowcollegecomp/> | CC BY-SA | 开放教材，作者：Kellyanne Ure (~344,781 words, Snow College)。学科：Writing and ed… |
-| Readings in Western Philosophy for Louisiana Learners | <https://louis.pressbooks.pub/introphilosophy/> | CC BY | 开放教材，作者：Jeff McLaughlin (~331,817 words, LOUIS: The Louisiana Library … |
-| British Literature | <https://pressbooks.nvcc.edu/eng245britlit/> | CC BY | 开放教材，作者：Various Authors (~322,200 words)。学科：The Arts |
-| The Woman in White: Grangerized Edition | <https://wisc.pb.unizin.org/wiwgrangerized/> | CC BY | 开放教材，作者：Wilkie Collins, The 19th-Century Open Pedagogy Project, Naomi … |
-| Beginnings and Endings: A Critical Edition | <https://idaho.pressbooks.pub/beginnings-and-endings-a-critical-edition/> | CC BY | 开放教材，作者：Liza Long (~313,329 words, College of Western Idaho)。学科：Litera… |
-| The Originals: Classic Readings in Western Philosophy | <https://pressbooks.bccampus.ca/classicreadings/> | CC BY | 开放教材，作者：Jeff McLaughlin (~308,669 words, Thompson Rivers University/BC… |
-| Let's Read: A Collection of Texts for College Composition | <https://viva.pressbooks.pub/compreader/> | CC BY-SA | 开放教材，作者：Various Authors (~303,727 words, Virtual Library of Virginia O… |
-| American Literatures Prior to 1865 | <https://umsystem.pressbooks.pub/alpt1865/> | CC BY-SA | 开放教材，作者：Scott D. Peterson (~299,144 words, UMSL Libraries)。学科：Biograph… |
+| Ovid, Amores (Book 1) | <https://open.umn.edu/opentextbooks/textbooks/ovid-amores-book-1> | CC BY | Open Textbook Library 开放教材（CC BY），作者：William Turpin。学科： |
+| Cornelius Nepos, 'Life of Hannibal': Latin Text, Notes, Maps, Illustrations and Vocabulary | <https://open.umn.edu/opentextbooks/textbooks/cornelius-nepos-life-of-hannibal-latin-text-notes-maps-illustrations-and-vocabulary> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bret Mulligan。学科： |
+| Cicero, On Pompey’s Command (De Imperio), 27-49. Latin Text, Study Aids with Vocabulary, Commentary, and Translation | <https://open.umn.edu/opentextbooks/textbooks/cicero-on-pompey-s-command-de-imperio-27-49-latin-text-study-aids-with-vocabulary-commentary-and-translation> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ingo Gildenhard, Louise Hodgson。学… |
+| Tacitus, Annals, 15.20­-23, 33­-45. Latin Text, Study Aids with Vocabulary, and Commentary | <https://open.umn.edu/opentextbooks/textbooks/tacitus-annals-15-20-23-33-45-latin-text-study-aids-with-vocabulary-and-commentary> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mathew Owen, Ingo Gildenhard。学科： |
+| Cicero, Against Verres, 2.1.53-86. Latin Text with Introduction, Study Questions, Commentary and English Translation | <https://open.umn.edu/opentextbooks/textbooks/cicero-against-verres-2-1-53-86-latin-text-with-introduction-study-questions-commentary-and-english-translation> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ingo Gildenhard。学科： |
+| Greek and Latin Roots: Part II - Greek | <https://open.umn.edu/opentextbooks/textbooks/greek-and-latin-roots-part-ii-greek> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Peter Smith。学科： |
+| Recorridos | <https://open.umn.edu/opentextbooks/textbooks/recorridos> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Betsy Arnold, Rose Potter。学科： |
+| Analyzing meaning: An introduction to semantics and pragmatics | <https://open.umn.edu/opentextbooks/textbooks/analyzing-meaning-an-introduction-to-semantics-and-pragmatics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Paul Kroeger。学科： |
+| A Byte of Python | <https://open.umn.edu/opentextbooks/textbooks/a-byte-of-python> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Swaroop C H。学科： |
+| Message Processing: The Science of Creating Understanding | <https://open.umn.edu/opentextbooks/textbooks/message-processing-the-science-of-creating-understanding> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jessica Gasiorek。学科： |
+| British Literature II: Romantic Era to the Twentieth Century and Beyond | <https://open.umn.edu/opentextbooks/textbooks/british-literature-ii-romantic-era-to-the-twentieth-century-and-beyond> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| A grammar of Rapa Nui | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-rapa-nui> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Paulus Kieviet。学科： |
+| A grammar of Mauwake | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-mauwake> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Liisa Berghäll。学科： |
+| Media, Society, Culture and You | <https://open.umn.edu/opentextbooks/textbooks/media-society-culture-and-you> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mark Poepsel。学科： |
+| A grammar of Palula | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-palula> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Henrik Liljegren。学科： |
+| A grammar of Papuan Malay | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-papuan-malay> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Angela Kluge。学科： |
+| A grammar of Yakkha | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-yakkha> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Diana Schackow。学科： |
+| A grammar of Yauyos Quechua | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-yauyos-quechua> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Aviva Shimelman。学科： |
+| The Unicode cookbook for linguists: Managing writing systems using orthography profiles | <https://open.umn.edu/opentextbooks/textbooks/the-unicode-cookbook-for-linguists-managing-writing-systems-using-orthography-profiles> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Steven Moran, Michael Cysouw。学科： |
+| British Literature I Anthology: From the Middle Ages to Neoclassicism and the Eighteenth Century | <https://open.umn.edu/opentextbooks/textbooks/british-literature-i-anthology-from-the-middle-ages-to-neoclassicism-and-the-eighteenth-century> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| A grammar of Pite Saami | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-pite-saami> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Joshua Wilbur。学科： |
+| A grammar of Moloko | <https://open.umn.edu/opentextbooks/textbooks/a-grammar-of-moloko> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dianne Friesen。学科： |
 
-查看本分类全部 **226** 条链接 → [语言、写作与传播](catalog/zh-CN/languages-and-writing.md)
+查看本分类全部 **299** 条链接 → [语言、写作与传播](catalog/zh-CN/languages-and-writing.md)
 
 <a id="chinese-learning"></a>
 
@@ -834,33 +834,33 @@
 | Forest Measurements: An Applied Approach | <https://open.umn.edu/opentextbooks/textbooks/forest-measurements-an-applied-approach> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Joan DeYoung。学科： |
 | Ethics for A-Level | <https://open.umn.edu/opentextbooks/textbooks/ethics-for-a-level> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mark Dimmock, Andrew Fisher。学科： |
 | Ovid, Metamorphoses, 3.511-733. Latin Text with Commentary | <https://open.umn.edu/opentextbooks/textbooks/ovid-metamorphoses-3-511-733-latin-text-with-commentary> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ingo Gildenhard, Andrew Zissos。学科… |
-| Huma 207: Exploring the Arts and Culture of the World | <https://idaho.pressbooks.pub/humanities207/> | CC BY | 开放教材，作者：Karen Brown, Michal Yadlin (~1,087,976 words, College of Weste… |
-| Civil Rights and Liberties | <https://open.oregonstate.education/civilrights/> | CC BY | 开放教材，作者：Collected works (~521,167 words, Oregon State University)。学科：L… |
-| ARTS 101: Art and Architecture from the Prehistoric World through the Medieval World | <https://idaho.pressbooks.pub/arts101draft/> | CC BY | 开放教材，作者：Karen Brown (~508,114 words)。学科：History of art; The Arts: art … |
-| U.S. History | <https://opentext.ku.edu/ushistoryin8weeks/> | CC BY | 开放教材，作者：P. Scott Corbett, Volker Janssen, John M. Lund, Todd Pfannesti… |
-| Women's Autobiography | <https://cod.pressbooks.pub/womenlifewriting/> | CC BY | 开放教材，作者：dixonk (~391,641 words)。学科：综合 |
-| The Taxonomy of the Legal Document | <https://e-publish.uliege.be/taxonomy/> | CC BY | 开放教材，作者：Uri Yiftach (~378,732 words, Presses universitaires de Liège /… |
-| Canadian History: Post-Confederation - 2nd Edition | <https://opentextbc.ca/postconfederation2e/> | CC BY | 开放教材，作者：John Douglas Belshaw (~352,777 words, BCcampus)。学科：History; Ca… |
-| U.S. History, Part II | <https://pressbooks.nvcc.edu/ushistory2/> | CC BY | 开放教材，作者：John M. Lund, P. Scott Corbett, Volker Janssen, Sylvie Waskiew… |
-| Canadian History: Post-Confederation | <https://ecampusontario.pressbooks.pub/histpostconfederation/> | CC BY | 开放教材，作者：John Douglas Belshaw (~349,706 words)。学科：综合 |
-| HIST 204 Abridged Course Text | <https://pressbooks.bccampus.ca/lwiener/> | CC BY | 开放教材，作者：John Douglas Belshaw (~327,760 words)。学科：综合 |
-| American Government 2e | <https://rwu.pressbooks.pub/rwupolsc100/> | CC BY | 开放教材，作者：Joseph W. Roberts, Ph.D., Lindsey Gumb (~317,162 words)。学科：Pol… |
-| American Government (3e - Third Edition)- The University of Arkansas Edition | <https://uark.pressbooks.pub/americangovernment3e/> | CC BY | 开放教材，作者：OpenStax, Lumen Learning (~315,074 words, University of Arkans… |
-| American Government (2e - Second Edition) | <https://pressbooks.online.ucf.edu/americangovernment2e/> | CC BY | 开放教材，作者：OpenStax, Lumen Learning (~308,443 words)。学科：Politics and gove… |
-| American Government (3e - Third Edition) | <https://pressbooks.online.ucf.edu/americangovernment3e/> | CC BY | 开放教材，作者：OpenStax, Lumen Learning (~300,786 words)。学科：Politics and gove… |
-| U.S. History, Part I | <https://pressbooks.nvcc.edu/ushistory/> | CC BY | 开放教材，作者：John M. Lund, P. Scott Corbett, Volker Janssen, Sylvie Waskiew… |
-| Government Powers and Limitations | <https://open.oregonstate.education/governmentpowers/> | CC BY | 开放教材，作者：Collected works (~283,151 words, Oregon State University)。学科：G… |
-| Creating the Modern | <https://opentextbooks.concordia.ca/creating-the-modern/> | CC BY | 开放教材，作者：Loren Lerner, Karine Antaki (~270,248 words, Concordia Univers… |
-| Canadian Intellectual Property Law | <https://pressbooks.atlanticoer-relatlantique.ca/cdniplaw/> | CC BY-SA | 开放教材，作者：Lucie Guibault, Anthony Rosborough, Tiffany Leung, Haley MacLe… |
-| Canadian History: Pre-Confederation - 2nd Edition | <https://opentextbc.ca/preconfederation2e/> | CC BY | 开放教材，作者：John Douglas Belshaw (~252,029 words, BCcampus)。学科：综合 |
-| Western Civilization II | <https://louis.pressbooks.pub/westernciv2/> | CC BY | 开放教材，作者：Ann Kordas, Brooke Nelson, Julie Tatlock, Ryan J. Lynch et al.… |
-| Canadian History: Pre-Confederation | <https://opentextbc.ca/preconfederation/> | CC BY | 开放教材，作者：John Douglas Belshaw (~240,845 words, BCcampus)。学科：History; Ca… |
-| RANGE: Journal of Undergraduate Research (2024) | <https://uen.pressbooks.pub/range25i1/> | CC BY | 开放教材，作者：Office of Undergraduate Research (~232,974 words, University o… |
-| Rights of the Accused | <https://open.oregonstate.education/rightsoftheaccused/> | CC BY | 开放教材，作者：Collected works (~229,711 words, Oregon State University)。学科：C… |
-| American Government (3e) | <https://openwa.pressbooks.pub/americangovscc/> | CC BY | 开放教材，作者：oatkinson (~219,799 words)。学科：综合 |
-| Introduction to Criminal Justice | <https://openwa.pressbooks.pub/criminaljustice1/> | CC BY | 开放教材，作者：Wesley B. Maier, PhD, Kadence Maier, William M. "Bill" Overby,… |
+| Fundamental Methods of Logic | <https://open.umn.edu/opentextbooks/textbooks/fundamental-methods-of-logic> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Matthew Knachel。学科： |
+| The Meaning of Love | <https://open.umn.edu/opentextbooks/textbooks/the-meaning-of-love-second-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Richard Garlikov。学科： |
+| Quantitative Research Methods for Political Science, Public Policy and Public Administration (With Applications in R) | <https://open.umn.edu/opentextbooks/textbooks/quantitative-research-methods-for-political-science-public-policy-and-public-administration-with-applications-in-r-3rd-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Hank Jenkins-Smith, Joseph Ripber… |
+| Personality Theory in a Cultural Context | <https://open.umn.edu/opentextbooks/textbooks/personality-theory-in-a-cultural-context> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mark Kelland。学科： |
+| Intercultural Learning: Critical preparation for international student travel | <https://open.umn.edu/opentextbooks/textbooks/intercultural-learning-critical-preparation-for-international-student-travel> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Peter Jones, Debra Miles, Nara… |
+| Music Fundamentals 1: Pitch and Major Scales and Keys | <https://open.umn.edu/opentextbooks/textbooks/music-fundamentals-1-pitch-and-major-scales-and-keys> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Terry B. Ewell, Catherine Schmidt… |
+| Music Fundamentals 2: Rhythm and Meter | <https://open.umn.edu/opentextbooks/textbooks/music-fundamentals-2-rhythm-and-meter> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Terry B. Ewell, Catherine Schmidt… |
+| Sound Reasoning | <https://open.umn.edu/opentextbooks/textbooks/sound-reasoning> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Anthony Brandt, Robert McClure。学科… |
+| American Environmental History | <https://open.umn.edu/opentextbooks/textbooks/american-environmental-history> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Dan Allosso。学科： |
+| Canadian History: Post-Confederation | <https://open.umn.edu/opentextbooks/textbooks/canadian-history-post-confederation> | CC BY | Open Textbook Library 开放教材（CC BY），作者：John Douglas Belshaw。学科： |
+| Metaethics from a First Person Standpoint: An Introduction to Moral Philosophy | <https://open.umn.edu/opentextbooks/textbooks/metaethics-from-a-first-person-standpoint-an-introduction-to-moral-philosophy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Catherine Wilson。学科： |
+| History of International Relations | <https://open.umn.edu/opentextbooks/textbooks/history-of-international-relations> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Erik Ringmar。学科： |
+| Introduction to Philosophy: Philosophy of Mind | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy-philosophy-of-mind> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Multiple Contributors。学科： |
+| Introduction to Philosophy: Ethics | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy-ethics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：George Matthews, Christina Hendri… |
+| The Pay for Success Handbook | <https://open.umn.edu/opentextbooks/textbooks/the-pay-for-success-handbook> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Suzanne Adatto, Paul Brest。学科： |
+| Slavery to Liberation: The African American Experience | <https://open.umn.edu/opentextbooks/textbooks/slavery-to-liberation-the-african-american-experience-farrington> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Joshua Farrington, Norman W. Powe… |
+| Technical Theatre Practicum | <https://open.umn.edu/opentextbooks/textbooks/technical-theatre-practicum-version-1-boltz> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Christopher R Boltz。学科： |
+| Oregon’s History: People of the Northwest in the Land of Eden | <https://open.umn.edu/opentextbooks/textbooks/oregon-s-history-people-of-the-northwest-in-the-land-of-eden> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Athanasios Michaels。学科： |
+| The American LGBTQ Rights Movement: An Introduction | <https://open.umn.edu/opentextbooks/textbooks/the-american-lgbtq-rights-movement-an-introduction> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Kyle Morgan, Meg Rodriguez。学科： |
+| Introduction to Philosophy: Logic | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy-logic-2020> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Introduction to Philosophy: Philosophy of Religion | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy-philosophy-of-religion> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| The Bible and Music | <https://open.umn.edu/opentextbooks/textbooks/the-bible-and-music> | CC BY | Open Textbook Library 开放教材（CC BY），作者：James F. McGrath。学科： |
+| Religion in the Law: An Open Access Casebook | <https://open.umn.edu/opentextbooks/textbooks/religion-in-the-law-an-open-access-casebook> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Joe Dunman。学科： |
+| Introduction to Philosophy: Epistemology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy-epistemology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科： |
+| Gendered Lives: Global Issues | <https://open.umn.edu/opentextbooks/textbooks/gendered-lives-global-issues> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nadine T. Fernandez, Katie Nelson… |
 
-查看本分类全部 **159** 条链接 → [人文、历史、哲学、法律与艺术](catalog/zh-CN/humanities-history-philosophy-law.md)
+查看本分类全部 **208** 条链接 → [人文、历史、哲学、法律与艺术](catalog/zh-CN/humanities-history-philosophy-law.md)
 
 <a id="study-and-research-tools"></a>
 
@@ -941,44 +941,44 @@
 | A Different Road To College: A Guide For Transitioning Non-Traditional Students | <https://open.umn.edu/opentextbooks/textbooks/a-different-road-to-college-a-guide-for-transitioning-non-traditional-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Alise Lamoreaux。学科： |
 | Web Literacy for Student Fact-Checkers | <https://open.umn.edu/opentextbooks/textbooks/web-literacy-for-student-fact-checkers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mike Caulfield。学科： |
 | Global Women's Issues: Women in the World Today, extended version | <https://open.umn.edu/opentextbooks/textbooks/global-women-s-issues-women-in-the-world-today-extended-version> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Janni Aragon, Mariel Miller。学科： |
-| RANGE: Undergraduate Research Journal (2025) | <https://uen.pressbooks.pub/range26i1/> | CC BY | 开放教材，作者：Office of Undergraduate Research (~348,553 words, University o… |
-| RANGE: Undergraduate Research Journal (2026) | <https://uen.pressbooks.pub/range27i1/> | CC BY | 开放教材，作者：Office of Undergraduate Research (~337,253 words, University o… |
-| The Meaning of Love | <https://pressbooks.pub/troyonline/> | CC BY | 开放教材，作者：jhill124870, Richard Garlikov, Garlikov, Richard (~202,383 wor… |
-| Understanding Research Design in the Social Sciences | <https://uen.pressbooks.pub/fams/> | CC BY-SA | 开放教材，作者：Dr. Rachel Arocho, Dr. Christie Knight, Rachel Munk (~200,914 … |
-| ENG 236: Introduction to the Short Story | <https://pressbooks.nvcc.edu/eng236/> | CC BY | 开放教材，作者：Various Authors (~187,771 words)。学科：The Arts |
-| Stand Up Speak Out | <https://ufl.pb.unizin.org/suso/> | CC BY-SA | 开放教材，作者：Dennis McCarty (~178,548 words, Open Educational Resource)。学科：… |
-| Neuroscience: Canadian 3rd Edition | <https://ecampusontario.pressbooks.pub/neurosciencecdn3/> | CC BY | 开放教材，作者：Dr William Ju, Maksym Shcherbina, Adel Halawa, Justin Jarovi e… |
-| ART105: Exploring Art and Visual Culture | <https://pimaopen.pressbooks.pub/art105/> | CC BY-SA | 开放教材，作者：Mariana Carreras, Mano Sotelo, Gloria Helin Moore, Hiro Tashim… |
-| Introduction to LGBTQ+ Studies: A Cross-Disciplinary Approach | <https://milnepublishing.geneseo.edu/introlgbtqstudies/> | CC BY | 开放教材，作者：Deborah P. Amory, Sean G. Massey, Jennifer Miller, Allison P. … |
-| Neuroscience: Canadian 2nd Edition | <https://ecampusontario.pressbooks.pub/neurosciencecdn2/> | CC BY | 开放教材，作者：Dr William Ju (~159,208 words)。学科：Neurosciences |
-| Utah Conference on Undergraduate Research 2023 - Program | <https://uen.pressbooks.pub/ucur2023/> | CC BY | 开放教材，作者：Office of Undergraduate Research (~158,600 words, University o… |
-| Introduction to Media and Society | <https://unr.pressbooks.pub/intromediasociety/> | CC BY | 开放教材，作者：University of Nevada, Reno (~156,850 words, Pressbooks)。学科：New… |
-| Public/Community Health | <https://uwyo.pressbooks.pub/nurs4630/> | CC BY-SA | 开放教材，作者：University of Wyoming Fay W. Whitney School of Nursing (~155,1… |
-| Mycenaean Greece and Homeric Tradition | <https://ecampusontario.pressbooks.pub/mycenaeangreeceandhomerictradition/> | CC BY | 开放教材，作者：Richard Hope Simpson (~151,779 words)。学科：综合 |
-| Neuroscience: Canadian 1st Edition Open Textbook | <https://ecampusontario.pressbooks.pub/neuroscience/> | CC BY | 开放教材，作者：Dr William Ju (~151,181 words)。学科：Neurosciences |
-| The Recovery Process | <https://cod.pressbooks.pub/therecoveryprocess/> | CC BY | 开放教材，作者：Bruce Sewick (~145,776 words, College of DuPage Digital Press)… |
-| Science of Human Potential | <https://pdx.pressbooks.pub/thescienceofhumanpotential/> | CC BY | 开放教材，作者：See source page (~139,883 words)。学科：综合 |
-| OER: A Field Guide for Academic Librarians \| Editor's Cut | <https://boisestate.pressbooks.pub/oer-field-guide/> | CC BY | 开放教材，作者：Christy Allen, Nicole Allen, Jean Amaral, Alesha Baker et al. … |
-| OER: A Field Guide for Academic Librarians \| Editor&#039;s Cut | <https://idaho.pressbooks.pub/oerforacademiclibrarians/> | CC BY | 开放教材，作者：Christy Allen, Nicole Allen, Jean Amaral, Alesha Baker et al. … |
-| Crop Adaptation and Improvement for Drought-Prone Environments | <https://kstatelibraries.pressbooks.pub/feed-the-future-innovation/> | CC BY-SA | 开放教材，作者：Editors: Ndjido A. Kane, Daniel Foncéka,, Timothy J. Dalton (~… |
-| Traveling Farmer | <https://iu.pressbooks.pub/travelingfarmer/> | CC BY-SA | 开放教材，作者：Rick Bein (~137,603 words)。学科：综合 |
-| Child Development | <https://mhcc.pressbooks.pub/childdevelopment/> | CC BY | 开放教材，作者：Yolanda Buenafe (~135,357 words)。学科：The Arts |
-| Babel Fish Bouillabaisse II | <https://mlpp.pressbooks.pub/babelfish/> | CC BY | 开放教材，作者：Barbara Fister (~135,116 words, Gazornum)。学科：综合 |
-| Perspectives of Uncertainty | <https://pressbooks.bccampus.ca/perspectives/> | CC BY | 开放教材，作者：Edited by Angela O'Sullivan (~132,217 words, BCcampus)。学科：综合 |
-| Studies in Critical Thinking | <https://ecampusontario.pressbooks.pub/criticalthinking1234/> | CC BY | 开放教材，作者：J. Anthony Blair (~130,803 words, Windsor Studies in Argumenta… |
-| Understanding the Whole Child | <https://minnstate.pressbooks.pub/cdev1210/> | CC BY | 开放教材，作者：Jennifer Paris, Antoinette Ricardo, Dawn Rymond (~117,378 word… |
-| Health Equity | <https://uwyo.pressbooks.pub/nurs4640/> | CC BY-SA | 开放教材，作者：University of Wyoming Fay W. Whitney School of Nursing (~113,2… |
-| CWI 101 Pathways | <https://idaho.pressbooks.pub/cwi101/> | CC BY | 开放教材，作者：Joel Gladd (~111,021 words)。学科：The Arts |
-| Technology: Where it Started and Where it’s Going | <https://opentextbooks.clemson.edu/sts1010fidlerfall2021/> | CC BY | 开放教材，作者：Adam Bauer, Adrian Lameg, Alexis Eckerson, Angeliz Diaz et al.… |
-| Lexical Sets for Actors | <https://ecampusontario.pressbooks.pub/lexicalsets/> | CC BY-SA | 开放教材，作者：Eric Armstrong (~108,350 words)。学科：Phonetics, phonology; Actin… |
-| A Reader's Guide to African Folktales at the Internet Archive | <https://pressbooks.pub/bibliography1/> | CC BY | 开放教材，作者：Laura Gibbs (~107,584 words)。学科：Folklore studies / Study of my… |
-| Introduction to Neuroscience | <https://uen.pressbooks.pub/introneuro/> | CC BY-SA | 开放教材，作者：Jim Hutchins, Lindsey Aune, Caleb Bevan, Jackson T. Anderson e… |
-| Dialogues of sustainable urbanisation: Social science research and transitions to urban contexts | <https://pressbooks.pub/isscbookofblogs/> | CC BY | 开放教材，作者：Edited by Jenna Condie, Anna Mary Cooper, Condie (~104,976 wor… |
-| So What? | <https://udel.pressbooks.pub/jykwan/> | CC BY | 开放教材，作者：Jin Yao Kwan (~101,593 words)。学科：Social welfare, social policy… |
-| Collective Bargaining and the Battle for Ohio | <https://pressbooks.pub/collectivebargaining/> | CC BY | 开放教材，作者：John T. McNay (~97,852 words, University of Cincinnati Press)。… |
-| Fundamentals of Federal Taxation | <https://wisconsin.pressbooks.pub/taxation/> | CC BY | 开放教材，作者：Zhuoli Axelton (~97,654 words)。学科：Tax planning and compliance |
+| Virgil, Aeneid, 4.1-299. Latin Text, Study Questions, Commentary and Interpretative Essays | <https://open.umn.edu/opentextbooks/textbooks/virgil-aeneid-4-1-299-latin-text-study-questions-commentary-and-interpretative-essays> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ingo Gildenhard。学科： |
+| Microprocesadores Fundamentos y Aplicaciones | <https://open.umn.edu/opentextbooks/textbooks/microprocesadores-fundamentos-y-aplicaciones> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Carlos Valdivieso, Ronald M. S… |
+| Políticas públicas, Género y Derechos Humanos en América Latina | <https://open.umn.edu/opentextbooks/textbooks/politicas-publicas-genero-y-derechos-humanos-en-america-latin> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Silvia Analía Levín, Oscar Bla… |
+| Temas de Diseño en Interacción Humano-Computadora | <https://open.umn.edu/opentextbooks/textbooks/temas-de-diseno-en-interaccion-humano-computadora> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jaime Muñoz Arteaga, Yosly Car… |
+| Inteligencia Artificial | <https://open.umn.edu/opentextbooks/textbooks/inteligencia-artificial> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Julio Ponce, Aurora Torres Sot… |
+| Diseno e Implementación de Bases de Datos desde una Perspectiva Prática | <https://open.umn.edu/opentextbooks/textbooks/diseno-e-implementacion-de-bases-de-datos-desde-una-perspectiva-pratica> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Héctor Cardona。学科： |
+| Aplicaciones y Teoría de Ingeniería de Microondas | <https://open.umn.edu/opentextbooks/textbooks/aplicaciones-y-teoria-de-ingenieria-de-microondas> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| Calculo diferencial e integral | <https://open.umn.edu/opentextbooks/textbooks/calculo-diferencial-e-integral> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Marta Susana Bonacina, Claudia… |
+| Aprendizaje Colaborativo Apoyado por Computador | <https://open.umn.edu/opentextbooks/textbooks/aprendizaje-colaborativo-apoyado-por-computador> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：César Collazos, Jaime Muñoz, Y… |
+| Antología Abierta De Literatura Hispana | <https://open.umn.edu/opentextbooks/textbooks/antologia-abierta-de-literatura-hispana> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Julie Ann Ward。学科： |
+| To Catch the Rain | <https://open.umn.edu/opentextbooks/textbooks/to-catch-the-rain> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Lonny Grafman。学科： |
+| Wellbeing, Freedom and Social Justice: The Capability Approach Re-Examined | <https://open.umn.edu/opentextbooks/textbooks/wellbeing-freedom-and-social-justice-the-capability-approach-re-examined> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ingrid Robeyns。学科： |
+| High Performance Computing | <https://open.umn.edu/opentextbooks/textbooks/high-performance-computing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Charles Severance, Kevin Dowd。学科： |
+| Keys to Understanding the Middle East | <https://open.umn.edu/opentextbooks/textbooks/keys-to-understanding-the-middle-east> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alam Payind, Melinda McClimans… |
+| Implementing a One Address CPU in Logisim | <https://open.umn.edu/opentextbooks/textbooks/implementing-a-one-address-cpu-in-logisim> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Charles W. Kann。学科： |
+| The Data Journalism Handbook | <https://open.umn.edu/opentextbooks/textbooks/the-data-journalism-handbook> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| OER: A Field Guide for Academic Librarians | <https://open.umn.edu/opentextbooks/textbooks/oer-a-field-guide-for-academic-librarians> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Andrew Wesolek, Jonathan Lashley,… |
+| Desafíos De La Formación Ciudadana En La Era Digital: Estadodelarte | <https://open.umn.edu/opentextbooks/textbooks/desafios-de-la-formacion-ciudadana-en-la-era-digital-estadodelarte> | CC BY | Open Textbook Library 开放教材（CC BY），作者：David Aceituno Silva, Antonio Tap… |
+| Guía Para Realizar Textos Abiertos Con Estudiantes | <https://open.umn.edu/opentextbooks/textbooks/guia-para-realizar-textos-abiertos-con-estudiantes> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Robin DeRosa, Rajiv Jhangiani。… |
+| Inferring and Explaining | <https://open.umn.edu/opentextbooks/textbooks/inferring-and-explaining> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeffery L. Johnson。学科： |
+| Introduction to Design Equity | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-design-equity> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kristine Miller。学科： |
+| Web Accessibility for Developers | <https://open.umn.edu/opentextbooks/textbooks/web-accessibility-for-developers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Digital Education Strategies。学科： |
+| Professional Web Accessibility Auditing Made Easy | <https://open.umn.edu/opentextbooks/textbooks/professional-web-accessibility-auditing-made-easy> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Digital Education Strategies。学… |
+| Agent-Based Evolutionary Game Dynamics | <https://open.umn.edu/opentextbooks/textbooks/agent-based-evolutionary-game-dynamics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Luis R. Izquierdo, Segismundo S. … |
+| Phylogenetic Comparative Methods | <https://open.umn.edu/opentextbooks/textbooks/phylogenetic-comparative-methods> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Luke J. Harmon。学科： |
+| Learning to Learn Online | <https://open.umn.edu/opentextbooks/textbooks/learning-to-learn-online> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Kwantlen Polytechnic Universit… |
+| Rain or Shine | <https://open.umn.edu/opentextbooks/textbooks/rain-or-shine> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tyson Ochsner。学科： |
+| Mathematical Analysis I | <https://open.umn.edu/opentextbooks/textbooks/mathematical-analysis-i> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Elias Zakon。学科： |
+| Child Growth and Development | <https://open.umn.edu/opentextbooks/textbooks/child-growth-and-development> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jennifer Paris, Antoinette Ricard… |
+| An Introduction to the Theory of Numbers | <https://open.umn.edu/opentextbooks/textbooks/an-introduction-to-the-theory-of-numbers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Leo Moser。学科： |
+| Tools for Podcasting | <https://open.umn.edu/opentextbooks/textbooks/tools-for-podcasting> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jill Olmsted。学科： |
+| Drugs quality control (Theoretical foundation and practical application): The Coursebook | <https://open.umn.edu/opentextbooks/textbooks/drugs-quality-control-theoretical-foundation-and-practical-application-the-coursebook> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：T. V. Pleteneva, M.A. Morozova… |
+| Des Bases Physiques Et Chimiques Du Contrôle De La Qualité Des Médicaments | <https://open.umn.edu/opentextbooks/textbooks/des-bases-physiques-et-chimiques-du-controle-de-la-qualite-des-medicaments> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：M.A. Khatchatourian, T.V. Plet… |
+| The American Yawp Vol. I: To 1877 | <https://open.umn.edu/opentextbooks/textbooks/the-american-yawp-vol-i-to-1877> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| The American Yawp Vol. II: Since 1877 | <https://open.umn.edu/opentextbooks/textbooks/the-american-yawp-vol-ii-since-1877> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：多位作者。学科： |
+| Problem Solving in Teams and Groups | <https://open.umn.edu/opentextbooks/textbooks/problem-solving-in-teams-and-groups> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Cameron W. Piercy。学科： |
 
-查看本分类全部 **335** 条链接 → [通识与交叉学科](catalog/zh-CN/general-and-interdisciplinary.md)
+查看本分类全部 **480** 条链接 → [通识与交叉学科](catalog/zh-CN/general-and-interdisciplinary.md)
 
 ## 贡献与链接检查
 

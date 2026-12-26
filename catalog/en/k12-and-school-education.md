@@ -5,7 +5,7 @@
 
 Open curricula, school textbooks, lesson materials, and AP/college-readiness resources.
 
-**Total in this category:** 51 links.
+**Total in this category:** 61 links.
 
 | Name | URL | License / Access | Notes |
 | --- | --- | --- | --- |
@@ -37,6 +37,16 @@ Open curricula, school textbooks, lesson materials, and AP/college-readiness res
 | World Geography Games | <https://world-geography-games.com/en/world.html> | Free access | Interactive map quizzes on countries, states, and physical geography. |
 | The AP Physics Collection | <https://openstax.org/details/books/college-physics-ap-courses> | CC BY 4.0 | OpenStax open textbook by Gregg Wolfe, Erika Gasper, John Stoke, Julie Kretchman, David Anderson, Nathan Czuba, Sudhi Oberoi, Liza Pujji, Irina Lyublinskaya, Douglas Ingram. CC BY 4.0. Direct PDF: https://assets.openstax.org/oscms-prodcms/media/documents/APCollegePhysics-OP_js6ZFp7.pdf |
 | Light and Matter | <https://open.umn.edu/opentextbooks/textbooks/light-and-matter> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Benjamin Crowell. Subjects: . Free PDF download on book page |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-6> | CC BY | Open Textbook Library open textbook (CC BY) by Shantel Ivits. Subjects: . Free PDF download on book page |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-5> | CC BY | Open Textbook Library open textbook (CC BY) by Shantel Ivits. Subjects: . Free PDF download on book page |
+| Advanced High School Statistics | <https://open.umn.edu/opentextbooks/textbooks/advanced-high-school-statistics-first-edition> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by David Diez, Christopher Barr, Mine Çetinkaya-Rundel, Leah Dorazio. Subjects: . Free PDF download on book page |
+| Teaching Mathematics at Secondary Level | <https://open.umn.edu/opentextbooks/textbooks/teaching-mathematics-at-secondary-level> | CC BY | Open Textbook Library open textbook (CC BY) by Tony Gardiner. Subjects: . Free PDF download on book page |
+| Astronomy for Educators | <https://open.umn.edu/opentextbooks/textbooks/astronomy-for-educators> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Daniel E. Barth. Subjects: . Free PDF download on book page |
+| Philosophical Ethics | <https://open.umn.edu/opentextbooks/textbooks/philosophical-ethics> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by George W. Matthews. Subjects: . Free PDF download on book page |
+| Principles of Macroeconomics for AP® Courses 2e | <https://open.umn.edu/opentextbooks/textbooks/principles-of-macroeconomics-for-ap-courses-2e> | CC BY | Open Textbook Library open textbook (CC BY) by Steven A. Greenlaw, David Shapiro. Subjects: . Free PDF download on book page |
+| Exploring Physical Phenomena | <https://open.umn.edu/opentextbooks/textbooks/exploring-physical-phenomena> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Emily van Zee, Elizabeth Gire. Subjects: . Free PDF download on book page |
+| Mathematics Methods for Early Childhood | <https://open.umn.edu/opentextbooks/textbooks/mathematics-methods-for-early-childhood> | CC BY | Open Textbook Library open textbook (CC BY) by Janet Stramel. Subjects: . Free PDF download on book page |
+| Atomic Physics for Everyone: An Introduction to Atomic Physics, Quantum Mechanics, and Precision Spectroscopy with No College-Level Prerequisites | <https://open.umn.edu/opentextbooks/textbooks/atomic-physics-for-everyone-an-introduction-to-atomic-physics-quantum-mechanics-and-precision-spectroscopy-with-no-college-level-prerequisites> | CC BY | Open Textbook Library open textbook (CC BY) by Will Raven. Subjects: . Free PDF download on book page |
 | Douglas College Physics 1104 Custom Textbook - Winter and Summer 2020 | <https://pressbooks.bccampus.ca/practicalphysicsphys1104/> | CC BY | Open textbook by Physics Department of Douglas College, OpenStax (~287,459 words). Subjects: Physics. Free PDF/EPUB download on source page |
 | Student Success | <https://opentextbc.ca/studentsuccess/> | CC BY | Open textbook by Mary Shier (~118,273 words, BCcampus). Subjects: Education / Educational sciences / Pedagogy; Interpersonal communication and skills; Adult education, continuous learning; Study and learning skills: general. Free PDF/EPUB download on source page |
 | Weber State Foundations of College Success | <https://uen.pressbooks.pub/weberfye/> | CC BY | Open textbook by Morgan Voet (~103,543 words, Weber State University). Subjects: Adult education, continuous learning; For higher / tertiary / university education. Free PDF/EPUB download on source page |

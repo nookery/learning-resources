@@ -5,7 +5,7 @@
 
 物理、天文、化学、生物、微生物、生态、地质与环境科学。
 
-**本分类链接数量：** 166 条。
+**本分类链接数量：** 204 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -53,6 +53,44 @@
 | Microbiology | <https://open.umn.edu/opentextbooks/textbooks/microbiology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nina Parker。学科：。书页可免费下载 PDF |
 | Understanding Music: Past and Present | <https://open.umn.edu/opentextbooks/textbooks/understanding-music-past-and-present> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Alan Clark, Thomas Heflin, Jeffery Kluball, Elizabeth Kramer。学科：。书页可免费下载 PDF |
 | British Columbia in a Global Context | <https://open.umn.edu/opentextbooks/textbooks/british-columbia-in-a-global-context> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Laboratory Manual for Introductory Geology | <https://open.umn.edu/opentextbooks/textbooks/laboratory-manual-for-introductory-geology> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Bradley Deline, Randa Harris, Karen Tefend。学科：。书页可免费下载 PDF |
+| Key Elements of Green Chemistry | <https://open.umn.edu/opentextbooks/textbooks/key-elements-of-green-chemistry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lucian Lucia。学科：。书页可免费下载 PDF |
+| Microbiology for Allied Health Students | <https://open.umn.edu/opentextbooks/textbooks/microbiology-for-allied-health-students> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Molly Smith, Sara Selby。学科：。书页可免费下载 PDF |
+| Human Biology | <https://open.umn.edu/opentextbooks/textbooks/human-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Willy Cushwa, Senior Contributors。学科：。书页可免费下载 PDF |
+| Environmental Biology | <https://open.umn.edu/opentextbooks/textbooks/environmental-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Thermodynamics and Chemistry | <https://open.umn.edu/opentextbooks/textbooks/thermodynamics-and-chemistry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Howard DeVoe。学科：。书页可免费下载 PDF |
+| Introduction to Oceanography | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-oceanography> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Paul Webb。学科：。书页可免费下载 PDF |
+| Unfolding the Mystery of Life, Biology Lab Manual for Non-Science Majors | <https://open.umn.edu/opentextbooks/textbooks/unfolding-the-mystery-of-life-biology-lab-manual-for-non-science-majors> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ellen Genovesi, Laura Blinderman, Patrick Natale。学科：。书页可免费下载 PDF |
+| Conservation Biology in Sub-Saharan Africa | <https://open.umn.edu/opentextbooks/textbooks/conservation-biology-in-sub-saharan-africa> | CC BY | Open Textbook Library 开放教材（CC BY），作者：John W. Wilson, Richard B. Primack。学科：。书页可免费下载 PDF |
+| Quantitative Problem Solving in Natural Resources | <https://open.umn.edu/opentextbooks/textbooks/quantitative-problem-solving-in-natural-resources> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Pete L. Moore。学科：。书页可免费下载 PDF |
+| Applications of Maxwell's Equations | <https://open.umn.edu/opentextbooks/textbooks/applications-of-maxwell-s-equations> | CC BY | Open Textbook Library 开放教材（CC BY），作者：John F. Cochran, Bretislav Heinrich。学科：。书页可免费下载 PDF |
+| Introduction to Human Geography | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-human-geography-dorrell> | CC BY | Open Textbook Library 开放教材（CC BY），作者：David Dorrell, Joseph P. Henderson。学科：。书页可免费下载 PDF |
+| Physical Geography | <https://open.umn.edu/opentextbooks/textbooks/physical-geography> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeremy Patrich。学科：。书页可免费下载 PDF |
+| Environmental Toxicology | <https://open.umn.edu/opentextbooks/textbooks/environmental-toxicology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| General Biology I: Survey of Cellular Biology | <https://open.umn.edu/opentextbooks/textbooks/general-biology-i-survey-of-cellular-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lisa Bartee, Christine Anderson。学科：。书页可免费下载 PDF |
+| General Biology II: Survey of Molecular Life and Genetics | <https://open.umn.edu/opentextbooks/textbooks/general-biology-ii-survey-of-molecular-life-and-genetics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lisa Bartee, Christine Anderson。学科：。书页可免费下载 PDF |
+| Principles of Biology: Biology 211, 212, and 213 | <https://open.umn.edu/opentextbooks/textbooks/principles-of-biology-biology-211-212-and-213> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lisa Bartee, Walter Shriner, Catherine Creech。学科：。书页可免费下载 PDF |
+| Marine Ecology Notes | <https://open.umn.edu/opentextbooks/textbooks/marine-ecology-notes> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Carsten F. Dormann, Arne Schroeder。学科：。书页可免费下载 PDF |
+| Inanimate Life | <https://open.umn.edu/opentextbooks/textbooks/inanimate-life> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：George M. Briggs。学科：。书页可免费下载 PDF |
+| Negotiating Climate Change in Crisis | <https://open.umn.edu/opentextbooks/textbooks/negotiating-climate-change-in-crisis> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Introduction to Philosophy | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-philosophy> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Nathan Smith, Gregory Browne, Parish Conkling。学科：。书页可免费下载 PDF |
+| The Path to Funding: The Artist’s Guide to Building Your Audience, Generating Income, and Realizing Career Sustainability | <https://open.umn.edu/opentextbooks/textbooks/the-artist-s-guide-to-building-your-audience-generating-income-and-realizing-career-sustainability> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Zane Forshee, Christina Manceor, Robin McGinness。学科：。书页可免费下载 PDF |
+| Case Studies in Systems Chemistry | <https://open.umn.edu/opentextbooks/textbooks/case-studies-in-systems-chemistry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：George Fleck。学科：。书页可免费下载 PDF |
+| Rangeland Ecosystems of the Western US | <https://open.umn.edu/opentextbooks/textbooks/rangeland-ecosystems-of-the-western-us> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Yvette Gibson。学科：。书页可免费下载 PDF |
+| Fundamentals of Human Geography | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-human-geography> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Wing Cheung。学科：。书页可免费下载 PDF |
+| COMPUTATIONAL PHYSICS: A Practical Introduction to Computational Physics and Scientific Computing (using C++) | <https://open.umn.edu/opentextbooks/textbooks/computational-physics-a-practical-introduction-to-computational-physics-and-scientific-computing-using-c> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Konstantinosn N. Anagnostopoulos。学科：。书页可免费下载 PDF |
+| Introducing Mathematical Biology | <https://open.umn.edu/opentextbooks/textbooks/introducing-mathematical-biology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Alex Best。学科：。书页可免费下载 PDF |
+| Chemistry Techniques and Explorations: An Introductory Chemistry Laboratory Manual | <https://open.umn.edu/opentextbooks/textbooks/chemistry-techniques-and-explorations-an-introductory-chemistry-laboratory-manual> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Daniel R. Albert。学科：。书页可免费下载 PDF |
+| Romance Lands and Conservation in the Greater Yellowstone Ecosystem | <https://open.umn.edu/opentextbooks/textbooks/romance-lands-and-conservation-in-the-greater-yellowstone-ecosystem> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jerry Johnson。学科：。书页可免费下载 PDF |
+| Principles of Mechanics: Fundamental University Physics | <https://open.umn.edu/opentextbooks/textbooks/principles-of-mechanics-fundamental-university-physics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Salma Alrasheed。学科：。书页可免费下载 PDF |
+| Radiobiology Textbook | <https://open.umn.edu/opentextbooks/textbooks/radiobiology-textbook> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Introduction to Environmental Sciences and Sustainability | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-environmental-sciences-and-sustainability> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Emily P. Harris。学科：。书页可免费下载 PDF |
+| Huma 207: Exploring the Arts and Culture of the World | <https://open.umn.edu/opentextbooks/textbooks/huma-207-exploring-the-arts-and-culture-of-the-world> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Karen Brown, Michal Yadlin。学科：。书页可免费下载 PDF |
+| Semiconductor Physics: Theory and Experiments. With applications to Diode, Light Emitting Diode, Transistor, and Solar Cell | <https://open.umn.edu/opentextbooks/textbooks/semiconductor-physics-theory-and-experiments-with-applications-to-diode-light-emitting-diode-transistor-and-solar-cell> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Sven Tougaard。学科：。书页可免费下载 PDF |
+| Introduction to Microbiology | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-microbiology> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ying Liu, Student Authors。学科：。书页可免费下载 PDF |
+| Chemistry and the Environment: A Chemistry Perspective for discussion of Environmental Issues | <https://open.umn.edu/opentextbooks/textbooks/chemistry-and-the-environment-a-chemistry-perspective-for-discussion-of-environmental-issues> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Devin R Latimer。学科：。书页可免费下载 PDF |
+| Introduction to Epigenetics | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-epigenetics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Renato Paro, Ueli Grossniklaus, Raffaella Santoro, Anton Wutz。学科：。书页可免费下载 PDF |
+| Classical Mechanics & Special Relativity for Starters | <https://open.umn.edu/opentextbooks/textbooks/classical-mechanics-special-relativity-for-starters> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Robert F. Mudde, Bernd Rieger, Freek Pols。学科：。书页可免费下载 PDF |
 | ossu/bioinformatics | <https://github.com/ossu/bioinformatics> | 7k★ | :microscope: Path to a free self-taught education in Bioinformatics!（GitHub 星标 7,152，许可证：See repo） |
 | Introduction to Physics - Adapted from Openstax College Physics | <https://pressbooks.bccampus.ca/mxchen604b/> | CC BY | 开放教材，作者：OpenStax (~712,593 words)。学科：综合。书页提供 PDF/EPUB 免费下载 |
 | College Physics | <https://pressbooks.bccampus.ca/collegephysics/> | CC BY | 开放教材，作者：OpenStax (~695,923 words)。学科：综合。书页提供 PDF/EPUB 免费下载 |

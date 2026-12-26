@@ -5,7 +5,7 @@
 
 Programming languages, algorithms, data structures, operating systems, software engineering, and open CS curricula.
 
-**Total in this category:** 171 links.
+**Total in this category:** 184 links.
 
 | Name | URL | License / Access | Notes |
 | --- | --- | --- | --- |
@@ -89,6 +89,19 @@ Programming languages, algorithms, data structures, operating systems, software 
 | Deep into Pharo | <https://open.umn.edu/opentextbooks/textbooks/deep-into-pharo> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Alexandre Bergel, Damien Cassou, Stéphane Ducasse, Jannik Laval. Subjects: . Free PDF download on book page |
 | Computer Networking : Principles, Protocols and Practice | <https://open.umn.edu/opentextbooks/textbooks/computer-networking-principles-protocols-and-practice> | CC BY | Open Textbook Library open textbook (CC BY) by Olivier Bonaventure. Subjects: . Free PDF download on book page |
 | Database Design | <https://open.umn.edu/opentextbooks/textbooks/database-design-2nd-edition> | CC BY | Open Textbook Library open textbook (CC BY) by Adrienne Watt. Subjects: . Free PDF download on book page |
+| Introduction to MIPS Assembly Language Programming | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-mips-assembly-language-programming> | CC BY | Open Textbook Library open textbook (CC BY) by Charles Kann. Subjects: . Free PDF download on book page |
+| The Spec UI framework | <https://open.umn.edu/opentextbooks/textbooks/the-spec-ui-framework> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Johan Fabry, Stephane Ducasse. Subjects: . Free PDF download on book page |
+| Enterprise Pharo a Web Perspective | <https://open.umn.edu/opentextbooks/textbooks/enterprise-pharo-a-web-perspective> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by multiple authors. Subjects: . Free PDF download on book page |
+| Chemical Process Dynamics and Controls | <https://open.umn.edu/opentextbooks/textbooks/chemical-process-dynamics-and-controls> | CC BY | Open Textbook Library open textbook (CC BY) by Peter J. Woolf. Subjects: . Free PDF download on book page |
+| Computer Networks: A Systems Approach | <https://open.umn.edu/opentextbooks/textbooks/computer-networks-a-systems-approach> | CC BY | Open Textbook Library open textbook (CC BY) by Larry Peterson, Bruce Davie. Subjects: . Free PDF download on book page |
+| Blueprints: Creating, Describing, and Implementing Designs for Larger-scale Software Projects | <https://open.umn.edu/opentextbooks/textbooks/blueprints-creating-describing-and-implementing-designs-for-larger-scale-software-projects-davis> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Stephen Davies. Subjects: . Free PDF download on book page |
+| Computer Science I | <https://open.umn.edu/opentextbooks/textbooks/computer-science-i> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Chris Bourke. Subjects: . Free PDF download on book page |
+| An Open Guide to Data Structures and Algorithms | <https://open.umn.edu/opentextbooks/textbooks/an-open-guide-to-data-structures-and-algorithms> | CC BY | Open Textbook Library open textbook (CC BY) by Paul W. Bible, Lucas Moser. Subjects: . Free PDF download on book page |
+| Liquidity, Markets and Trading in Action | <https://open.umn.edu/opentextbooks/textbooks/liquidity-markets-and-trading-in-action> | CC BY | Open Textbook Library open textbook (CC BY) by Deniz Ozenbas , Michael S. Pagano, Robert A. Schwartz , Bruce W. Weber. Subjects: . Free PDF download on book page |
+| Evidence-based Software Engineering | <https://open.umn.edu/opentextbooks/textbooks/evidence-based-software-engineering> | CC BY-SA | Open Textbook Library open textbook (CC BY-SA) by Derek M. Jones. Subjects: . Free PDF download on book page |
+| Earth, Space, and Environmental Science Explorations with ArcGIS Pro | <https://open.umn.edu/opentextbooks/textbooks/earth-space-and-environmental-science-explorations-with-arcgis-pro> | CC BY | Open Textbook Library open textbook (CC BY) by Wing Cheung. Subjects: . Free PDF download on book page |
+| Programming for Computations - Python: A Gentle Introduction to Numerical Simulations with Python 3.6 | <https://open.umn.edu/opentextbooks/textbooks/programming-for-computations-python-a-gentle-introduction-to-numerical-simulations-with-python-3-6> | CC BY | Open Textbook Library open textbook (CC BY) by Svein Linge, Hans Petter Langtangen. Subjects: . Free PDF download on book page |
+| Data Structures, Algorithms, and the Wisdom to Know the Difference | <https://open.umn.edu/opentextbooks/textbooks/data-structures-algorithms-and-the-wisdom-to-know-the-difference> | CC BY | Open Textbook Library open textbook (CC BY) by Bjorn Larson, Geetha Karuppasamy. Subjects: . Free PDF download on book page |
 | codecrafters-io/build-your-own-x | <https://github.com/codecrafters-io/build-your-own-x> | 571k★ | Master programming by recreating your favorite technologies from scratch. (GitHub: 571,094 stars, license: See repo) |
 | EbookFoundation/free-programming-books | <https://github.com/EbookFoundation/free-programming-books> | 404k★ | :books: Freely available programming books (GitHub: 404,348 stars, license: CC-BY-4.0) |
 | donnemartin/system-design-primer | <https://github.com/donnemartin/system-design-primer> | 381k★ | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. (GitHub: 381,479 stars, license: NOASSERTION) |

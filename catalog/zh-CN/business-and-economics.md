@@ -5,7 +5,7 @@
 
 微观/宏观经济学、会计、金融、营销、管理、创业与商业统计。
 
-**本分类链接数量：** 206 条。
+**本分类链接数量：** 251 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -39,6 +39,51 @@
 | Introduction to Tourism and Hospitality in BC | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-tourism-and-hospitality-in-bc> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
 | Project Management | <https://open.umn.edu/opentextbooks/textbooks/project-management> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Adrienne Watt。学科：。书页可免费下载 PDF |
 | Intermediate Financial Accounting | <https://open.umn.edu/opentextbooks/textbooks/intermediate-financial-accounting-volume-2> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Glenn Arnold, Suzanne Kyle。学科：。书页可免费下载 PDF |
+| Entrepreneurship and Innovation Toolkit | <https://open.umn.edu/opentextbooks/textbooks/entrepreneurship-and-innovation-toolkit> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Lee Swanson。学科：。书页可免费下载 PDF |
+| Business Plan Development Guide | <https://open.umn.edu/opentextbooks/textbooks/business-plan-development-guide> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Lee Swanson。学科：。书页可免费下载 PDF |
+| Financial Strategy for Public Managers | <https://open.umn.edu/opentextbooks/textbooks/financial-strategy-for-public-managers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Sharon Kioko, Justin Marlowe。学科：。书页可免费下载 PDF |
+| Media Innovation and Entrepreneurship | <https://open.umn.edu/opentextbooks/textbooks/media-innovation-and-entrepreneurship> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Fundamentals of Infrastructure Management | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-infrastructure-management> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Donald Coffelt, Chris Hendrickson。学科：。书页可免费下载 PDF |
+| Corporate Governance | <https://open.umn.edu/opentextbooks/textbooks/corporate-governance-2014> | CC BY | Open Textbook Library 开放教材（CC BY），作者：William Frey, Jose a Cruz-Cruz。学科：。书页可免费下载 PDF |
+| Introduction to Business | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-business-2e> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lawrence J. Gitman, Carl McDaniel, Amit Shah, Monique Reece, Linda Koffel, Bethann Talsma, James C. Hyatt。学科：。书页可免费下载 PDF |
+| Business Ethics | <https://open.umn.edu/opentextbooks/textbooks/business-ethics-2018> | CC BY | Open Textbook Library 开放教材（CC BY），作者：OpenStax College。学科：。书页可免费下载 PDF |
+| Technical Project Management in Living and Geometric Order | <https://open.umn.edu/opentextbooks/textbooks/technical-project-management-in-living-and-geometric-order> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jeffrey Russell, Wayne Pferdehirt, John Nelson。学科：。书页可免费下载 PDF |
+| Principles of Financial Accounting | <https://open.umn.edu/opentextbooks/textbooks/principles-of-financial-accounting> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Christine Jonick。学科：。书页可免费下载 PDF |
+| Digital Accessibility as a Business Practice | <https://open.umn.edu/opentextbooks/textbooks/digital-accessibility-as-a-business-practice> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Digital Education Strategies。学科：。书页可免费下载 PDF |
+| Principles of Microeconomics: Scarcity and Social Provisioning | <https://open.umn.edu/opentextbooks/textbooks/principles-of-microeconomics-scarcity-and-social-provisioning> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Erik Dean, Justin Elardo, Mitch Green, Benjamin Wilson, Sebastian Berger。学科：。书页可免费下载 PDF |
+| Principles of Management | <https://open.umn.edu/opentextbooks/textbooks/principles-of-management-2019> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Contributing Authors。学科：。书页可免费下载 PDF |
+| Organizational Behavior | <https://open.umn.edu/opentextbooks/textbooks/organizational-behavior-2019> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Multiple Authors。学科：。书页可免费下载 PDF |
+| Intermediate Microeconomics with Microsoft Excel | <https://open.umn.edu/opentextbooks/textbooks/intermediate-microeconomicswith-microsoft-excel-2nd-edition-barreto> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Humberto Barreto。学科：。书页可免费下载 PDF |
+| Fundamentals of Business Law | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-business-law-randall> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Melissa Randall, Community College of Denver Students。学科：。书页可免费下载 PDF |
+| Financial Management for Small Businesses: Financial Statements & Present Value Models | <https://open.umn.edu/opentextbooks/textbooks/financial-management-for-small-businesses-financial-statements-present-value-models> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Lindon J. Robinson, Steven D. Hanson, J. Roy Black。学科：。书页可免费下载 PDF |
+| Inventory Analytics | <https://open.umn.edu/opentextbooks/textbooks/inventory-analytics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Roberto Rossi。学科：。书页可免费下载 PDF |
+| Principles of Finance | <https://open.umn.edu/opentextbooks/textbooks/principles-of-finance> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Julie Dahlquist, Rainford Knight, Alan S. Adams。学科：。书页可免费下载 PDF |
+| Introduction to Social Media | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-social-media> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Cheryl Lawson。学科：。书页可免费下载 PDF |
+| Introduction to Financial Analysis | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-financial-analysis> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Kenneth S. Bigel。学科：。书页可免费下载 PDF |
+| Principles of Managerial Accounting | <https://open.umn.edu/opentextbooks/textbooks/principles-fo-managerial-accounting> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Christine Jonick。学科：。书页可免费下载 PDF |
+| Principles of Marketing | <https://open.umn.edu/opentextbooks/textbooks/principles-of-marketing-2022> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Maria Gomez Albrecht, Mark Green, Linda Hoffman。学科：。书页可免费下载 PDF |
+| A Practicum in Behavioral Economics | <https://open.umn.edu/opentextbooks/textbooks/a-practicum-in-behavioral-economics> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Arthur J Caplan。学科：。书页可免费下载 PDF |
+| Curriculum Development for Christian Ministry | <https://open.umn.edu/opentextbooks/textbooks/curriculum-development-for-christian-ministry> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Karen E. Jones。学科：。书页可免费下载 PDF |
+| Methods for Stress Management | <https://open.umn.edu/opentextbooks/textbooks/methods-for-stress-management> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Allen Urich。学科：。书页可免费下载 PDF |
+| Teaching Methods & Practices | <https://open.umn.edu/opentextbooks/textbooks/teaching-methods-practices> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jason Proctor。学科：。书页可免费下载 PDF |
+| Foundations in Digital Marketing | <https://open.umn.edu/opentextbooks/textbooks/foundations-in-digital-marketing> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Rochelle Grayson。学科：。书页可免费下载 PDF |
+| Indigenous Perspectives on Business Ethics and Business Law in British Columbia | <https://open.umn.edu/opentextbooks/textbooks/indigenous-perspectives-on-business-ethics-and-business-law-in-british-columbia> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Annette Sorensen, Scott van Dyk。学科：。书页可免费下载 PDF |
+| Green Tea Intermediate English Communication OER | <https://open.umn.edu/opentextbooks/textbooks/green-tea-intermediate-english-communication-oer> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Eric Dodson, Luciana Diniz, Nanci Leiton。学科：。书页可免费下载 PDF |
+| Introduction to business law in Papua New Guinea | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-business-law-in-papua-new-guinea> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Andrew Gibson。学科：。书页可免费下载 PDF |
+| Institutional Racism in the United States Revisited | <https://open.umn.edu/opentextbooks/textbooks/institutional-racism-in-the-united-states-revisited> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Carmichael Peters, Louis L. Knowles, Rodè F. Cramer, Glennan Keldin, Hayley Nelson。学科：。书页可免费下载 PDF |
+| The DEI Metadata Handbook: A Guide to Diverse, Equitable, and Inclusive Description | <https://open.umn.edu/opentextbooks/textbooks/the-dei-metadata-handbook-a-guide-to-diverse-equitable-and-inclusive-description> | CC BY | Open Textbook Library 开放教材（CC BY），作者：H. E. Wintermute, Heather M. Campbell, Christopher S. Dieckman。学科：。书页可免费下载 PDF |
+| Introduction to Marketing – MKTG 3433 | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-marketing-mktg-3433> | CC BY | Open Textbook Library 开放教材（CC BY），作者：WCOB Marketing Faculty。学科：。书页可免费下载 PDF |
+| Economics for the Greater Good | <https://open.umn.edu/opentextbooks/textbooks/economics-for-the-greater-good> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Caroline Krafft。学科：。书页可免费下载 PDF |
+| Management: Financial, Social, and Ecological Well-Being | <https://open.umn.edu/opentextbooks/textbooks/management-financial-social-and-ecological-well-being> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Bruno Dyck, Arran Caza, Patrick Adriel H. Aure。学科：。书页可免费下载 PDF |
+| Digital Entrepreneurship: Impact on Business and Society | <https://open.umn.edu/opentextbooks/textbooks/digital-entrepreneurship-impact-on-business-and-society> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Principles of Financial Management | <https://open.umn.edu/opentextbooks/textbooks/principles-of-financial-management> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Andrew Carr。学科：。书页可免费下载 PDF |
+| Data Analytics with Applications in Business | <https://open.umn.edu/opentextbooks/textbooks/data-analytics-with-applications-in-business> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Elbert L. Hearon。学科：。书页可免费下载 PDF |
+| Applied Business Analytics for Marketing Decision-Making | <https://open.umn.edu/opentextbooks/textbooks/applied-business-analytics-for-marketing-decision-making> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Jose Mendoza。学科：。书页可免费下载 PDF |
+| Accounting Analytics: An Integrated Approach | <https://open.umn.edu/opentextbooks/textbooks/accounting-analytics-an-integrated-approach> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Mauricio Codesso。学科：。书页可免费下载 PDF |
+| Warehousing and Inventory Management | <https://open.umn.edu/opentextbooks/textbooks/warehousing-and-inventory-management-first-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Adam Sandow Saani, Mohammed Awal Zingnaa Iddrisu, Lord Emmanuel Yamoah。学科：。书页可免费下载 PDF |
+| International Purchasing and Supply Management | <https://open.umn.edu/opentextbooks/textbooks/international-purchasing-and-supply-management-first-edition> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mustapha Abdul-Aziz, Adam Sandow Saani, Mohammed Awal Zingnaa Iddrisu。学科：。书页可免费下载 PDF |
+| E-Logistics and Procurement Management | <https://open.umn.edu/opentextbooks/textbooks/e-logistics-and-procurement-management> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Mustapha Abdul-Aziz, Adam Sandow Saani, Mohammed Awal Zingnaa Iddrisu。学科：。书页可免费下载 PDF |
+| Introduction to cost-benefit analysis: Theoretical foundations and rules of practice | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-cost-benefit-analysistheoretical-foundations-and-rules-of-practice> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Philippe Barla。学科：。书页可免费下载 PDF |
 | Principles of Economics: Scarcity and Social Provisioning (3rd Ed.) | <https://openoregon.pressbooks.pub/socialprovisioning3/> | CC BY | 开放教材，作者：Erik Dean, Justin Elardo, Mitch Green, Benjamin Wilson et al. (~599,886 words)。学科：Economics。书页提供 PDF/EPUB 免费下载 |
 | Introduction to Sociology – 3rd Canadian Edition | <https://opentextbc.ca/introductiontosociology3rdedition/> | CC BY | 开放教材，作者：William Little (~480,271 words, BCcampus)。学科：Sociology。书页提供 PDF/EPUB 免费下载 |
 | Principles of Economics | <https://pressbooks.bccampus.ca/oceconomics/> | CC BY | 开放教材，作者：OpenStax (~439,055 words)。学科：综合。书页提供 PDF/EPUB 免费下载 |

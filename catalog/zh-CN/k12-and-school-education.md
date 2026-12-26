@@ -5,7 +5,7 @@
 
 开放 K-12 课程、中小学教材、教案与大学先修（AP）资源。
 
-**本分类链接数量：** 51 条。
+**本分类链接数量：** 61 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -37,6 +37,16 @@
 | World Geography 地理测验 | <https://world-geography-games.com/en/world.html> | 免费访问 | 交互式国家、州省与自然地理地图测验。 |
 | The AP Physics Collection | <https://openstax.org/details/books/college-physics-ap-courses> | CC BY 4.0 | OpenStax 开放教材，作者：Gregg Wolfe, Erika Gasper, John Stoke, Julie Kretchman, David Anderson, Nathan Czuba, Sudhi Oberoi, Liza Pujji, Irina Lyublinskaya, Douglas Ingram（CC BY 4.0，允许商用）。PDF 直链：https://assets.openstax.org/oscms-prodcms/media/documents/APCollegePhysics-OP_js6ZFp7.pdf |
 | Light and Matter | <https://open.umn.edu/opentextbooks/textbooks/light-and-matter> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Benjamin Crowell。学科：。书页可免费下载 PDF |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-6> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Shantel Ivits。学科：。书页可免费下载 PDF |
+| BC Reads: Adult Literacy Fundamental English | <https://open.umn.edu/opentextbooks/textbooks/bc-reads-adult-literacy-fundamental-english-course-pack-5> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Shantel Ivits。学科：。书页可免费下载 PDF |
+| Advanced High School Statistics | <https://open.umn.edu/opentextbooks/textbooks/advanced-high-school-statistics-first-edition> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：David Diez, Christopher Barr, Mine Çetinkaya-Rundel, Leah Dorazio。学科：。书页可免费下载 PDF |
+| Teaching Mathematics at Secondary Level | <https://open.umn.edu/opentextbooks/textbooks/teaching-mathematics-at-secondary-level> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Tony Gardiner。学科：。书页可免费下载 PDF |
+| Astronomy for Educators | <https://open.umn.edu/opentextbooks/textbooks/astronomy-for-educators> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Daniel E. Barth。学科：。书页可免费下载 PDF |
+| Philosophical Ethics | <https://open.umn.edu/opentextbooks/textbooks/philosophical-ethics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：George W. Matthews。学科：。书页可免费下载 PDF |
+| Principles of Macroeconomics for AP® Courses 2e | <https://open.umn.edu/opentextbooks/textbooks/principles-of-macroeconomics-for-ap-courses-2e> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Steven A. Greenlaw, David Shapiro。学科：。书页可免费下载 PDF |
+| Exploring Physical Phenomena | <https://open.umn.edu/opentextbooks/textbooks/exploring-physical-phenomena> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Emily van Zee, Elizabeth Gire。学科：。书页可免费下载 PDF |
+| Mathematics Methods for Early Childhood | <https://open.umn.edu/opentextbooks/textbooks/mathematics-methods-for-early-childhood> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Janet Stramel。学科：。书页可免费下载 PDF |
+| Atomic Physics for Everyone: An Introduction to Atomic Physics, Quantum Mechanics, and Precision Spectroscopy with No College-Level Prerequisites | <https://open.umn.edu/opentextbooks/textbooks/atomic-physics-for-everyone-an-introduction-to-atomic-physics-quantum-mechanics-and-precision-spectroscopy-with-no-college-level-prerequisites> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Will Raven。学科：。书页可免费下载 PDF |
 | Douglas College Physics 1104 Custom Textbook - Winter and Summer 2020 | <https://pressbooks.bccampus.ca/practicalphysicsphys1104/> | CC BY | 开放教材，作者：Physics Department of Douglas College, OpenStax (~287,459 words)。学科：Physics。书页提供 PDF/EPUB 免费下载 |
 | Student Success | <https://opentextbc.ca/studentsuccess/> | CC BY | 开放教材，作者：Mary Shier (~118,273 words, BCcampus)。学科：Education / Educational sciences / Pedagogy; Interpersonal communication and skills; Adult education, continuous learning; Study and learning skills: general。书页提供 PDF/EPUB 免费下载 |
 | Weber State Foundations of College Success | <https://uen.pressbooks.pub/weberfye/> | CC BY | 开放教材，作者：Morgan Voet (~103,543 words, Weber State University)。学科：Adult education, continuous learning; For higher / tertiary / university education。书页提供 PDF/EPUB 免费下载 |

@@ -5,7 +5,7 @@
 
 机械、电气、土木、电子、制造、职业技术与工程技术教育。
 
-**本分类链接数量：** 74 条。
+**本分类链接数量：** 100 条。
 
 | 资料名称 | 链接 | 许可 / 访问方式 | 简介 |
 | --- | --- | --- | --- |
@@ -29,6 +29,32 @@
 | A First Course in Electrical and Computer Engineering | <https://open.umn.edu/opentextbooks/textbooks/a-first-course-in-electrical-and-computer-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Louis Scharf。学科：。书页可免费下载 PDF |
 | History in the Making: A History of the People of the United States of America to 1877 | <https://open.umn.edu/opentextbooks/textbooks/history-in-the-making-a-history-of-the-people-of-the-united-states-of-america-to-1877> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Catherine Locks, Sarah K. Mergel, Pamela Thomas Roseman, Tamara Spike。学科：。书页可免费下载 PDF |
 | Introduction to Women, Gender, Sexuality Studies | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-women-gender-sexuality-studies> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Miliann Kang, Donovan Lessard, Laura Heston, Sonny Nordmarken。学科：。书页可免费下载 PDF |
+| Electromagnetics | <https://open.umn.edu/opentextbooks/textbooks/electromagnetics-vol-1> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Steven W. Ellingson。学科：。书页可免费下载 PDF |
+| Modern Blueprint for College and Career Success | <https://open.umn.edu/opentextbooks/textbooks/blueprint-for-success-in-college-and-career> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dave Dillon。学科：。书页可免费下载 PDF |
+| A Brief Introduction to Engineering Computation with MATLAB | <https://open.umn.edu/opentextbooks/textbooks/a-brief-introduction-to-engineering-computation-with-matlab> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Serhat Beyenir。学科：。书页可免费下载 PDF |
+| Building Maintenance & Construction: Tools and Maintenance Tasks | <https://open.umn.edu/opentextbooks/textbooks/building-maintenance-construction-tools-and-maintenance-tasks> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Clifford Rutherford。学科：。书页可免费下载 PDF |
+| Object-Oriented Reengineering Patterns | <https://open.umn.edu/opentextbooks/textbooks/object-oriented-reengineering-patterns> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Serge Demeyer, Stéphane Ducasse, Oscar Nierstrasz。学科：。书页可免费下载 PDF |
+| Manufacturing Processes | <https://open.umn.edu/opentextbooks/textbooks/manufacturing-processes-4-5> | CC BY | Open Textbook Library 开放教材（CC BY），作者：LamNgeun Virasak。学科：。书页可免费下载 PDF |
+| Electromagnetics | <https://open.umn.edu/opentextbooks/textbooks/electromagnetics-vol-2> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Steven W. Ellingson。学科：。书页可免费下载 PDF |
+| Introduction to Biosystems Engineering | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-biosystems-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Applied Fluid Mechanics Lab Manual | <https://open.umn.edu/opentextbooks/textbooks/applied-fluid-mechanics-lab-manual-ahmari> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Habib Ahmari, Shah Md Imran Kabir。学科：。书页可免费下载 PDF |
+| Introduction to Industrial Engineering | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-industrial-engineering> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Bonnie Boardman。学科：。书页可免费下载 PDF |
+| Basic Blueprint Reading | <https://open.umn.edu/opentextbooks/textbooks/basic-blueprint-reading> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Ric Costin。学科：。书页可免费下载 PDF |
+| Fundamentals of Aerospace Engineering | <https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-aerospace-engineering> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Manuel Soler Arnedo。学科：。书页可免费下载 PDF |
+| Introduction to Mechanical Engineering Design | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-mechanical-engineering-design> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Jacqulyn A. Baughman。学科：。书页可免费下载 PDF |
+| Building Information Modeling using Revit for Architects and Engineers | <https://open.umn.edu/opentextbooks/textbooks/building-information-modeling-using-revit-for-architects-and-engineers> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Atefe Makhmalbaf。学科：。书页可免费下载 PDF |
+| Analysis and Design of Elementary MOS Amplifier Stages | <https://open.umn.edu/opentextbooks/textbooks/analysis-and-design-of-elementary-mos-amplifier-stages> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Boris Murmann。学科：。书页可免费下载 PDF |
+| Plan para el éxito en la universidad y la carrera profesional | <https://open.umn.edu/opentextbooks/textbooks/plan-para-el-exito-en-la-universidad-y-la-carrera-profesional-v-1-3> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Dave Dillon, Linda Bruce Hill, Alise Lamoreaux。学科：。书页可免费下载 PDF |
+| Essential Mechanics - Statics and Strength of Materials with MATLAB and Octave | <https://open.umn.edu/opentextbooks/textbooks/essential-mechanics-statics-and-strength-of-materials-with-matlab-and-octave> | CC BY | Open Textbook Library 开放教材（CC BY），作者：P. Venkataraman。学科：。书页可免费下载 PDF |
+| Structured Electronics Design: A Conceptual Approach to Amplifier Design | <https://open.umn.edu/opentextbooks/textbooks/structured-electronics-design-a-conceptual-approach-to-amplifier-design> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Anton J.M. Montagne。学科：。书页可免费下载 PDF |
+| Fracture Mechanics: An Engineering Primer | <https://open.umn.edu/opentextbooks/textbooks/fracture-mechanics-an-engineering-primer> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Michael Janssen, Jan Zuidema, Russell Wanhill。学科：。书页可免费下载 PDF |
+| Electrolysers, Fuel Cells and Batteries: Analytical Modelling | <https://open.umn.edu/opentextbooks/textbooks/electrolysers-fuel-cells-and-batteries-analytical-modelling> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Willem Haverkort。学科：。书页可免费下载 PDF |
+| Engineering Thermodynamics | <https://open.umn.edu/opentextbooks/textbooks/engineering-thermodynamics> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Olivier Cleynen。学科：。书页可免费下载 PDF |
+| Making Meaning With & Through Writing: An Approach to Research Writing | <https://open.umn.edu/opentextbooks/textbooks/making-meaning-with-through-writing-an-approach-to-research-writing> | CC BY-SA | Open Textbook Library 开放教材（CC BY-SA），作者：Ilknur Sancak-Marusa。学科：。书页可免费下载 PDF |
+| Engineering Signal Analysis: From Fourier to filtering: Theory | <https://open.umn.edu/opentextbooks/textbooks/engineering-signal-analysis-from-fourier-to-filtering-theory> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Christian Tiberius, Max Mulder。学科：。书页可免费下载 PDF |
+| Introduction to Drafting and AutoCAD 2D | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-drafting-and-autocad-2d> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Introduction to Drafting and AutoCAD 3D | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-drafting-and-autocad-3d> | CC BY | Open Textbook Library 开放教材（CC BY），作者：多位作者。学科：。书页可免费下载 PDF |
+| Introduction to Welding | <https://open.umn.edu/opentextbooks/textbooks/introduction-to-welding> | CC BY | Open Textbook Library 开放教材（CC BY），作者：Douglas Rupik, David Colameco, Cameron Kjeldgaard, David Ridge, Stephanie Oostman, Karl Fulton。学科：。书页可免费下载 PDF |
 | Modern Blueprint for College and Career Success | <https://pressbooks.pub/modernblueprint/> | CC BY | 开放教材，作者：Dave Dillon (~420,111 words)。学科：Education / Educational sciences / Pedagogy。书页提供 PDF/EPUB 免费下载 |
 | US History II | <https://pimaopen.pressbooks.pub/ushistory2/> | CC BY | 开放教材，作者：Pima Community College (~344,574 words)。学科：History。书页提供 PDF/EPUB 免费下载 |
 | Introduction to Machining | <https://openwa.pressbooks.pub/intromachining1/> | CC BY | 开放教材，作者：Micky R. Jennings, D.M. Donner, Tim A. Bacon (~223,767 words)。学科：The Arts。书页提供 PDF/EPUB 免费下载 |
