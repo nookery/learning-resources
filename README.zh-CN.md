@@ -4,6 +4,8 @@
 
 🌐 **网页版导航（中英双语切换、搜索筛选、插画卡片体验更佳）：https://nookery.github.io/learning-resources/**
 
+🎯 **考试与考证专题（考研、高考、中考、四六级、雅思托福GRE、公务员、教资、法考、软考、CPA 十个独立专题页）：https://nookery.github.io/learning-resources/#topics**
+
 
 
 一个按学科整理的学习资料总索引，**清楚列出每项资料的名称、链接、许可/访问方式和简介**，覆盖开放教材、OER 平台、免费课程、自学路线图与科研工具。

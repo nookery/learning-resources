@@ -6,7 +6,9 @@
       skip: 'Skip to resources',
       brand: 'Open Learning Atlas',
       brandSub: 'Open textbooks & self-learning links',
+      navTopics: 'Topics',
       navSubjects: 'Subjects',
+      backHome: 'Home',
       navBrowse: 'Browse',
       navLicenses: 'Licenses',
       eyebrow: 'CC BY · CC BY-SA · OER · Free Courses',
@@ -67,12 +69,26 @@
       tools: 'Tools',
       catUnit: 'links',
       sourceUrl: 'Source page',
+      topicsEyebrow: 'Focused exam prep packs',
+      topicsTitle: 'Exam & certification topics',
+      topicsSub: 'Each topic has its own dedicated page with only that exam\'s past papers, notes, practice tools and official portals. Click a track tag to jump straight to a sub-track.',
+      topicResourcesTitle: 'Topic resources',
+      topicSearchPh: 'Search within this topic...',
+      allTracks: 'All tracks',
+      webApp: 'Web app',
+      topicItemCount: (n) => `${n.toLocaleString()} curated resources`,
+      trackUnit: (n) => `${n} sub-tracks`,
+      topicLicNote: 'GitHub repos show their CC license where verified, otherwise star count. “Free access” means free to use on the website. Check each source’s terms before redistributing.',
+      topicEmptyTitle: 'No matching items in this topic',
+      topicAllTitle: (t) => `${t} resources`,
     },
     zh: {
       skip: '跳到资源列表',
       brand: '开放学习图鉴',
       brandSub: '开放教材与自学资源精选',
+      navTopics: '专题',
       navSubjects: '学科分类',
+      backHome: '首页',
       navBrowse: '浏览资源',
       navLicenses: '许可说明',
       eyebrow: 'CC BY · CC BY-SA · OER · 免费课程',
@@ -133,6 +149,18 @@
       tools: '工具',
       catUnit: '条',
       sourceUrl: '作品原页',
+      topicsEyebrow: '考试与考证专题',
+      topicsTitle: '专题精选 · 专注备考',
+      topicsSub: '每个专题拥有独立页面，只收录该专题的真题、笔记、刷题工具与官方入口。点击卡片进入专题页，点击标签可直达子方向。',
+      topicResourcesTitle: '本专题资料',
+      topicSearchPh: '在本专题内搜索关键词……',
+      allTracks: '全部方向',
+      webApp: '在线版',
+      topicItemCount: (n) => `共 ${n.toLocaleString()} 条专题精选资料`,
+      trackUnit: (n) => `${n} 个子方向`,
+      topicLicNote: 'GitHub 仓库仅在核实到 CC 许可时标注许可类型，否则标注星标数；“免费访问”指网站可免费使用。转载或二次分发前请查看原始链接的具体条款。',
+      topicEmptyTitle: '本专题下没有找到匹配资料',
+      topicAllTitle: (t) => `${t}精选资源`,
     },
   };
 
@@ -156,6 +184,11 @@
   let catMap = {};
   let filtered = [];
   let searchTimer = null;
+  let currentView = 'home';
+  let topicMap = {};
+  let topicFiltered = [];
+  let topicTimer = null;
+  const tState = { topicId: null, track: 'all', q: '', src: 'all', shown: PAGE_SIZE, renderedKey: '' };
 
   const $ = (id) => document.getElementById(id);
 
@@ -322,40 +355,47 @@
       return;
     }
 
-    const html = [];
-    for (let i = 0; i < shown; i++) {
-      const it = filtered[i];
-      const name = state.lang === 'zh' && it.nz ? it.nz : it.n;
-      const desc = state.lang === 'zh' ? (it.dz || it.d) : (it.d || it.dz);
-      const b = badgeInfo(it.t);
-      const url = safeUrl(it.u);
-      const pdfUrl = it.p ? safeUrl(it.p) : null;
-      const catLinks = it.c.slice(0, 2).map((cid) => {
+    renderCardItems(grid, filtered.slice(0, shown), terms);
+  }
+
+  function buildCardHtml(it, terms, tagsHtml) {
+    const d = I18N[state.lang];
+    const name = state.lang === 'zh' && it.nz ? it.nz : it.n;
+    const desc = state.lang === 'zh' ? (it.dz || it.d) : (it.d || it.dz);
+    const b = badgeInfo(it.t);
+    const url = safeUrl(it.u);
+    const pdfUrl = it.p ? safeUrl(it.p) : null;
+    const webUrl = it.w ? safeUrl(it.w) : null;
+    return `<article class="res-card">
+      <div class="res-card__top">
+        <div class="res-badges">
+          <span class="badge ${b.cls}">${esc(b.label)}</span>
+          <span class="badge badge--src">${esc(it.s)}</span>
+        </div>
+      </div>
+      <h3><a href="${esc(url)}" target="_blank" rel="noopener">${highlight(name, terms)}</a></h3>
+      <p class="res-card__desc">${highlight(desc, terms)}</p>
+      <div class="res-card__foot">
+        <div class="res-card__cats">${tagsHtml || ''}</div>
+        <div class="res-links">
+          ${webUrl ? `<a class="res-webapp" href="${esc(webUrl)}" target="_blank" rel="noopener">${esc(d.webApp)} ↗</a>` : ''}
+          ${pdfUrl ? `<a class="res-pdf" href="${esc(pdfUrl)}" target="_blank" rel="noopener">${esc(d.pdf)}</a>` : ''}
+          <a class="res-open" href="${esc(url)}" target="_blank" rel="noopener">${esc(d.openSite)} ↗</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function renderCardItems(grid, items, terms) {
+    grid.innerHTML = items.map((it) => {
+      const catLinks = (it.c || []).slice(0, 2).map((cid) => {
         const c = catMap[cid];
         if (!c) return '';
         const label = state.lang === 'zh' ? c.zh : c.en;
         return `<button type="button" class="cat-mini-link" data-cat="${esc(cid)}">${esc(label)}</button>`;
       }).filter(Boolean).join('');
-
-      html.push(`<article class="res-card">
-        <div class="res-card__top">
-          <div class="res-badges">
-            <span class="badge ${b.cls}">${esc(b.label)}</span>
-            <span class="badge badge--src">${esc(it.s)}</span>
-          </div>
-        </div>
-        <h3><a href="${esc(url)}" target="_blank" rel="noopener">${highlight(name, terms)}</a></h3>
-        <p class="res-card__desc">${highlight(desc, terms)}</p>
-        <div class="res-card__foot">
-          <div class="res-card__cats">${catLinks}</div>
-          <div class="res-links">
-            ${pdfUrl ? `<a class="res-pdf" href="${esc(pdfUrl)}" target="_blank" rel="noopener">${esc(d.pdf)}</a>` : ''}
-            <a class="res-open" href="${esc(url)}" target="_blank" rel="noopener">${esc(d.openSite)} ↗</a>
-          </div>
-        </div>
-      </article>`);
-    }
-    grid.innerHTML = html.join('');
+      return buildCardHtml(it, terms, catLinks);
+    }).join('');
 
     grid.querySelectorAll('.cat-mini-link').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -387,6 +427,214 @@
         setCategory(state.cat === id ? 'all' : id, true);
       });
     });
+  }
+
+  function trackLabel(tr) {
+    return state.lang === 'zh' ? tr.zh : tr.en;
+  }
+
+  function renderTopicsPlaza() {
+    const grid = $('topicGrid');
+    grid.innerHTML = (DATA.topics || []).map((t) => {
+      const title = state.lang === 'zh' ? t.zh : t.en;
+      const desc = state.lang === 'zh' ? t.desc_zh : t.desc_en;
+      const count = (DATA.topic_items || []).filter((it) => it.tp && it.tp[t.id]).length;
+      const tags = t.tracks.map((tr) => `<a class="topic-tag" href="#topic/${esc(t.id)}/${esc(tr.id)}">${esc(trackLabel(tr))}</a>`).join('');
+      return `<article class="topic-card" data-topic-card="${esc(t.id)}">
+        <a class="topic-card__art" href="#topic/${esc(t.id)}" tabindex="-1" aria-hidden="true">
+          <img src="./${esc(t.img)}" alt="" loading="lazy" width="360" height="240">
+        </a>
+        <div class="topic-card__body">
+          <div class="topic-card__title-row">
+            <h3><a href="#topic/${esc(t.id)}" data-topic-open="${esc(t.id)}">${esc(title)}</a></h3>
+            <span class="cat-card__count">${count.toLocaleString()}</span>
+          </div>
+          <p class="topic-card__desc">${esc(desc)}</p>
+          <div class="topic-card__tracks">${tags}</div>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  function topicTrackHref(tid, trackId) {
+    return trackId && trackId !== 'all' ? `#topic/${encodeURIComponent(tid)}/${encodeURIComponent(trackId)}` : `#topic/${encodeURIComponent(tid)}`;
+  }
+
+  function renderTopicBanner(topic) {
+    const d = I18N[state.lang];
+    const title = state.lang === 'zh' ? topic.zh : topic.en;
+    const desc = state.lang === 'zh' ? topic.desc_zh : topic.desc_en;
+    const count = (DATA.topic_items || []).filter((it) => it.tp && it.tp[topic.id]).length;
+    $('topicCrumbCurrent').textContent = title;
+    $('topicBanner').innerHTML = `<div class="topic-banner__copy">
+      <span class="eyebrow">${esc(d.topicsEyebrow)}</span>
+      <h1 id="topicDetailHeading">${esc(title)}</h1>
+      <p>${esc(desc)}</p>
+      <div class="topic-banner__stats">
+        <span>${esc(d.topicItemCount(count))}</span>
+        <span>${esc(d.trackUnit(topic.tracks.length))}</span>
+      </div>
+    </div>
+    <div class="topic-banner__art">
+      <img src="./${esc(topic.img)}" alt="${esc(title)}" width="380" height="253">
+    </div>`;
+  }
+
+  function renderTopicTrackChips(topic) {
+    const d = I18N[state.lang];
+    const pool = (DATA.topic_items || []).filter((it) => it.tp && it.tp[topic.id]);
+    const chips = [{ id: 'all', label: d.allTracks, count: pool.length }].concat(
+      topic.tracks.map((tr) => ({ id: tr.id, label: trackLabel(tr), count: pool.filter((it) => it.tp[topic.id].includes(tr.id)).length }))
+    );
+    $('topicTrackChips').innerHTML = chips.map((c) => {
+      const active = tState.track === c.id ? ' active' : '';
+      return `<a class="chip${active}" href="${esc(topicTrackHref(topic.id, c.id))}" data-ttrack="${esc(c.id)}" aria-current="${tState.track === c.id ? 'page' : 'false'}">${esc(c.label)}<span class="chip-count">${c.count}</span></a>`;
+    }).join('');
+  }
+
+  function applyTopicFilters() {
+    const topic = topicMap[tState.topicId];
+    if (!topic) return;
+    const rawTerms = tState.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    topicFiltered = (DATA.topic_items || []).filter((it) => {
+      const trs = it.tp && it.tp[tState.topicId];
+      if (!trs || !trs.length) return false;
+      if (tState.track !== 'all' && !trs.includes(tState.track)) return false;
+      if (tState.src !== 'all' && it.s !== tState.src) return false;
+      for (const term of rawTerms) {
+        if (!it._hay.includes(term)) return false;
+      }
+      return true;
+    });
+    tState.shown = PAGE_SIZE;
+    renderTopicResults(rawTerms);
+  }
+
+  function renderTopicResults(terms) {
+    const topic = topicMap[tState.topicId];
+    if (!topic) return;
+    const d = I18N[state.lang];
+    const grid = $('topicResultsGrid');
+    const total = topicFiltered.length;
+    const shown = Math.min(tState.shown, total);
+
+    $('topicResultCount').textContent = total === (DATA.topic_items || []).filter((it) => it.tp && it.tp[topic.id]).length && tState.track === 'all' && tState.src === 'all' && !tState.q.trim()
+      ? d.topicItemCount(total)
+      : d.showing(shown, total);
+
+    $('topicLoadMoreBtn').hidden = shown >= total;
+    if (shown < total) {
+      $('topicLoadMoreBtn').textContent = state.lang === 'zh'
+        ? `加载更多（还有 ${(total - shown).toLocaleString()} 条）`
+        : `Load more (${(total - shown).toLocaleString()} remaining)`;
+    }
+
+    grid.classList.toggle('list-view', state.view === 'list');
+
+    if (total === 0) {
+      grid.innerHTML = `<div class="empty-state">
+        <img src="./assets/illustrations/empty.webp" alt="" loading="lazy">
+        <h3>${esc(d.topicEmptyTitle)}</h3>
+        <p>${esc(d.emptyDesc)}</p>
+        <button type="button" class="btn btn--primary" id="topicEmptyResetBtn">${esc(d.resetFilters)}</button>
+      </div>`;
+      $('topicEmptyResetBtn').addEventListener('click', () => {
+        tState.q = ''; tState.src = 'all';
+        $('topicSearch').value = ''; $('topicClearSearchBtn').hidden = true;
+        document.querySelectorAll('#topicSourceChips [data-tsrc]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-tsrc') === 'all'));
+        if (tState.track !== 'all') location.hash = topicTrackHref(topic.id, 'all');
+        else applyTopicFilters();
+      });
+      return;
+    }
+
+    grid.innerHTML = topicFiltered.slice(0, shown).map((it) => {
+      const trs = (it.tp[topic.id] || []).slice(0, 2).map((trId) => {
+        const tr = topic.tracks.find((x) => x.id === trId);
+        if (!tr) return '';
+        return `<a class="cat-mini-link" href="${esc(topicTrackHref(topic.id, tr.id))}"># ${esc(trackLabel(tr))}</a>`;
+      }).filter(Boolean).join('');
+      return buildCardHtml(it, terms, trs);
+    }).join('');
+  }
+
+  function updateTopicViewButtons() {
+    const isGrid = state.view !== 'list';
+    $('topicViewGridBtn').classList.toggle('active', isGrid);
+    $('topicViewListBtn').classList.toggle('active', !isGrid);
+    $('topicViewGridBtn').setAttribute('aria-pressed', String(isGrid));
+    $('topicViewListBtn').setAttribute('aria-pressed', String(!isGrid));
+  }
+
+  function showOnlyView(view) {
+    currentView = view;
+    $('homeView').hidden = view !== 'home';
+    $('topicsView').hidden = view !== 'topics';
+    $('topicDetailView').hidden = view !== 'topic';
+    document.querySelectorAll('.topnav a.nav-topics').forEach((a) => a.classList.toggle('active', view === 'topics'));
+    document.querySelectorAll('.topnav a.nav-home').forEach((a) => a.classList.remove('active'));
+  }
+
+  function parseHash() {
+    const raw = window.location.hash.replace(/^#/, '');
+    let decoded = raw;
+    try { decoded = decodeURIComponent(raw); } catch (e) { decoded = raw; }
+    const parts = decoded.split('/').filter(Boolean);
+    return { raw: decoded, parts };
+  }
+
+  function route(keepScroll = false) {
+    if (!DATA.topics || !DATA.topics.length) return;
+    topicMap = {};
+    DATA.topics.forEach((t) => { topicMap[t.id] = t; });
+    const { parts } = parseHash();
+    const d = I18N[state.lang];
+    const defaultTitle = state.lang === 'zh'
+      ? '开放学习图鉴 · 开放教材与自学资源导航'
+      : 'Open Learning Atlas · Open Textbooks & Learning Resources';
+
+    if (parts[0] === 'topics' && parts.length === 1) {
+      tState.topicId = null;
+      showOnlyView('topics');
+      renderTopicsPlaza();
+      document.title = `${d.topicsTitle} · ${d.brand}`;
+      if (!keepScroll) window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+
+    if (parts[0] === 'topic' && parts[1] && topicMap[parts[1]]) {
+      const topic = topicMap[parts[1]];
+      const changedTopic = tState.topicId !== topic.id;
+      tState.topicId = topic.id;
+      const validTrack = topic.tracks.some((tr) => tr.id === parts[2]) ? parts[2] : 'all';
+      tState.track = validTrack;
+      if (changedTopic) {
+        tState.q = ''; tState.src = 'all'; tState.renderedKey = '';
+        $('topicSearch').value = '';
+        $('topicClearSearchBtn').hidden = true;
+        document.querySelectorAll('#topicSourceChips [data-tsrc]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-tsrc') === 'all'));
+      }
+      showOnlyView('topic');
+      renderTopicBanner(topic);
+      renderTopicTrackChips(topic);
+      updateTopicViewButtons();
+      applyTopicFilters();
+      const title = state.lang === 'zh' ? topic.zh : topic.en;
+      document.title = `${title} · ${d.brand}`;
+      if (!keepScroll) window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+
+    const prevView = currentView;
+    tState.topicId = null;
+    showOnlyView('home');
+    document.title = defaultTitle;
+    if (!keepScroll && prevView !== 'home') {
+      if (parts.length === 1 && ['subjects', 'explorer', 'licenses'].includes(parts[0])) {
+        const target = document.getElementById(parts[0]);
+        if (target) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+      }
+    }
   }
 
   function renderCredits() {
@@ -466,6 +714,7 @@
       renderCategories();
       renderCredits();
       applyFilters();
+      route(true);
     });
 
     $('themeToggle').addEventListener('click', () => {
@@ -544,12 +793,16 @@
     document.addEventListener('keydown', (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        document.getElementById('explorer').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        setTimeout(() => $('mainSearch').focus(), 150);
+        if (currentView !== 'home') location.hash = '#explorer';
+        setTimeout(() => {
+          document.getElementById('explorer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          $('mainSearch').focus();
+        }, 80);
       }
       if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
         e.preventDefault();
-        $('mainSearch').focus();
+        if (currentView !== 'home') location.hash = '#explorer';
+        setTimeout(() => $('mainSearch').focus(), 80);
       }
     });
 
@@ -565,6 +818,55 @@
 
     $('backTop').addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    window.addEventListener('hashchange', () => route(false));
+
+    $('topicSearch').addEventListener('input', () => {
+      $('topicClearSearchBtn').hidden = !$('topicSearch').value;
+      clearTimeout(topicTimer);
+      topicTimer = setTimeout(() => {
+        tState.q = $('topicSearch').value;
+        applyTopicFilters();
+      }, 120);
+    });
+
+    $('topicClearSearchBtn').addEventListener('click', () => {
+      $('topicSearch').value = '';
+      tState.q = '';
+      $('topicClearSearchBtn').hidden = true;
+      applyTopicFilters();
+    });
+
+    $('topicSourceChips').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-tsrc]');
+      if (!btn) return;
+      tState.src = btn.getAttribute('data-tsrc');
+      document.querySelectorAll('#topicSourceChips [data-tsrc]').forEach((b) => b.classList.toggle('active', b === btn));
+      applyTopicFilters();
+    });
+
+    $('topicViewGridBtn').addEventListener('click', () => {
+      state.view = 'grid';
+      $('viewGridBtn').classList.add('active'); $('viewListBtn').classList.remove('active');
+      $('viewGridBtn').setAttribute('aria-pressed', 'true'); $('viewListBtn').setAttribute('aria-pressed', 'false');
+      updateTopicViewButtons();
+      renderResults(state.q.trim().toLowerCase().split(/\s+/).filter(Boolean));
+      applyTopicFilters();
+    });
+
+    $('topicViewListBtn').addEventListener('click', () => {
+      state.view = 'list';
+      $('viewListBtn').classList.add('active'); $('viewGridBtn').classList.remove('active');
+      $('viewListBtn').setAttribute('aria-pressed', 'true'); $('viewGridBtn').setAttribute('aria-pressed', 'false');
+      updateTopicViewButtons();
+      renderResults(state.q.trim().toLowerCase().split(/\s+/).filter(Boolean));
+      applyTopicFilters();
+    });
+
+    $('topicLoadMoreBtn').addEventListener('click', () => {
+      tState.shown += PAGE_SIZE;
+      renderTopicResults(tState.q.trim().toLowerCase().split(/\s+/).filter(Boolean));
     });
   }
 
@@ -589,6 +891,16 @@
       DATA.items.forEach((it) => {
         it._hay = `${it.n} ${it.nz || ''} ${it.d || ''} ${it.dz || ''} ${it.u} ${it.t} ${it.s}`.toLowerCase();
       });
+      (DATA.topic_items || []).forEach((it) => {
+        const trNames = [];
+        (DATA.topics || []).forEach((t) => {
+          (it.tp && it.tp[t.id] ? it.tp[t.id] : []).forEach((trId) => {
+            const tr = t.tracks.find((x) => x.id === trId);
+            if (tr) trNames.push(tr.en, tr.zh);
+          });
+        });
+        it._hay = `${it.n} ${it.nz || ''} ${it.d || ''} ${it.dz || ''} ${it.u} ${it.t} ${it.s} ${trNames.join(' ')}`.toLowerCase();
+      });
       if (!catMap[state.cat]) state.cat = 'all';
       $('mainSearch').value = state.q;
       $('heroSearchInput').value = state.q;
@@ -598,6 +910,7 @@
       renderCategories();
       renderCredits();
       applyFilters();
+      route(false);
     } catch (err) {
       const d = I18N[state.lang];
       $('resultsGrid').innerHTML = `<div class="empty-state"><h3>${esc(d.loadingFailed)}</h3><button type="button" class="btn btn--primary" onclick="location.reload()">${esc(d.retry)}</button></div>`;
@@ -609,5 +922,9 @@
   bindEvents();
   loadData();
 
-  window.__OLA__ = { state, get filtered() { return filtered; }, get data() { return DATA; }, applyFilters };
+  window.__OLA__ = {
+    state, tState, get view() { return currentView; },
+    get filtered() { return filtered; }, get topicFiltered() { return topicFiltered; },
+    get data() { return DATA; }, applyFilters, route,
+  };
 })();
