@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open Learning Atlas — A curated index of open textbooks, OER platforms, courses and self-learning resources. 开放学习图鉴：开放教材与自学资源大合集。">
+  <meta name="theme-color" content="#f7f3ea">
+  <title>Open Learning Atlas · Open Textbooks &amp; Learning Resources</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f7f3ea'/%3E%3Cpath d='M6 9c4-2 8-2 10 1 2-3 6-3 10-1v14c-4-2-8-2-10 1-2-3-6-3-10-1V9z' fill='none' stroke='%23c2410c' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#explorer" data-i18n="skip">Skip to resources</a>
+
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M5 9.5c4.2-2.2 8.5-2.2 11 1 2.5-3.2 6.8-3.2 11-1v15c-4.2-2.2-8.5-2.2-11 1-2.5-3.2-6.8-3.2-11-1v-15z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 10.5v15" stroke="currentColor" stroke-width="2.2"/></svg>
+        </span>
+        <span class="brand__text">
+          <strong data-i18n="brand">Open Learning Atlas</strong>
+          <small data-i18n="brandSub">Open textbooks &amp; self-learning links</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#subjects" data-i18n="navSubjects">Subjects</a>
+        <a href="#explorer" data-i18n="navBrowse">Browse</a>
+        <a href="#licenses" data-i18n="navLicenses">Licenses</a>
+      </nav>
+      <div class="topbar__actions">
+        <button type="button" class="icon-btn" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span id="themeIcon">◐</span>
+        </button>
+        <button type="button" class="lang-btn" id="langToggle">简体中文</button>
+        <a class="gh-btn" href="https://github.com/nookery/learning-resources" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.93c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.4-5.26 5.69.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow" data-i18n="eyebrow">CC BY · CC BY-SA · OER · Free Courses</span>
+          <h1 data-i18n="heroTitle">Every great open book and course, in one beautiful index.</h1>
+          <p class="hero__lead" data-i18n="heroLead">Over 3,100 curated links to open textbooks, OER repositories, university courses and self-learning roadmaps — organized by subject with clear license labels.</p>
+          <form class="hero-search" id="heroSearchForm" role="search">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" id="heroSearchInput" data-i18n-ph="searchHeroPh" placeholder="Search calculus, Python, nursing, Chinese..." autocomplete="off">
+            <kbd>⌘K</kbd>
+            <button type="submit" class="btn btn--primary" data-i18n="searchBtn">Search</button>
+          </form>
+          <div class="hero__stats">
+            <div class="stat"><strong id="statTotal">3,130</strong><span data-i18n="statLinks">curated links</span></div>
+            <div class="stat"><strong>16</strong><span data-i18n="statSubjects">subject areas</span></div>
+            <div class="stat"><strong>690+</strong><span>CC BY / CC BY-SA</span></div>
+          </div>
+        </div>
+        <div class="hero__art">
+          <div class="hero__art-blob"></div>
+          <img id="heroImg" src="./assets/illustrations/hero.webp" alt="" width="700" height="467" fetchpriority="high">
+          <div class="float-card float-card--top">
+            <span class="dot dot--green"></span> <span data-i18n="floatVerified">License-checked links</span>
+          </div>
+          <div class="float-card float-card--bottom">
+            <span data-i18n="floatBilingual">English &amp; Chinese</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="subjectsTitle">Browse by subject</h2>
+            <p data-i18n="subjectsSub">Pick a topic to jump straight into its open books, courses and tools.</p>
+          </div>
+          <button type="button" class="text-btn" id="clearCatTop" data-i18n="showAll">Show all subjects</button>
+        </div>
+        <div class="cat-grid" id="catGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="explorer">
+      <div class="container">
+        <div class="explorer-panel">
+          <div class="explorer-head">
+            <div>
+              <h2 data-i18n="explorerTitle">Explore all resources</h2>
+              <p class="result-count" id="resultCount">Loading...</p>
+            </div>
+            <div class="view-toggle" role="group" aria-label="View mode">
+              <button type="button" id="viewGridBtn" class="seg-btn active" data-i18n="viewGrid" aria-pressed="true">Cards</button>
+              <button type="button" id="viewListBtn" class="seg-btn" data-i18n="viewList" aria-pressed="false">Compact</button>
+            </div>
+          </div>
+
+          <div class="filters">
+            <div class="search-row">
+              <div class="filter-search">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <input type="search" id="mainSearch" data-i18n-ph="searchMainPh" placeholder="Filter by keyword, author, subject or URL..." autocomplete="off">
+                <button type="button" class="clear-x" id="clearSearchBtn" aria-label="Clear search" hidden>×</button>
+              </div>
+              <label class="sort-wrap">
+                <span data-i18n="sortLabel">Sort</span>
+                <select id="sortSelect">
+                  <option value="featured" data-i18n="sortFeatured">Featured</option>
+                  <option value="az" data-i18n="sortAZ">Name A–Z</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="chip-row" id="licenseChips" role="group" aria-label="License filter">
+              <button type="button" class="chip active" data-lic="all" data-i18n="licAll">All licenses</button>
+              <button type="button" class="chip" data-lic="cc-by">CC BY</button>
+              <button type="button" class="chip" data-lic="cc-by-sa">CC BY-SA</button>
+              <button type="button" class="chip" data-lic="free" data-i18n="licFree">Free access</button>
+              <button type="button" class="chip" data-lic="oer">OER</button>
+              <button type="button" class="chip" data-lic="public-domain" data-i18n="licPD">Public domain</button>
+            </div>
+
+            <div class="chip-row chip-row--sub" id="sourceChips" role="group" aria-label="Source filter">
+              <span class="filter-caption" data-i18n="sourceCaption">Source:</span>
+              <button type="button" class="chip chip--sm active" data-src="all" data-i18n="srcAll">All sources</button>
+              <button type="button" class="chip chip--sm" data-src="OpenStax">OpenStax</button>
+              <button type="button" class="chip chip--sm" data-src="Pressbooks">Pressbooks</button>
+              <button type="button" class="chip chip--sm" data-src="Open Textbook Library">Open Textbook Library</button>
+              <button type="button" class="chip chip--sm" data-src="GitHub">GitHub</button>
+              <button type="button" class="chip chip--sm" data-src="Web" data-i18n="srcWeb">Learning sites</button>
+            </div>
+
+            <div class="active-filters" id="activeFilters" hidden></div>
+          </div>
+
+          <div id="resultsGrid" class="res-grid" aria-live="polite"></div>
+
+          <div class="results-more">
+            <button type="button" class="btn btn--primary btn--lg" id="loadMoreBtn" data-i18n="loadMore">Load more resources</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="licenses">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="licGuideTitle">Understand the license before you use a book</h2>
+            <p data-i18n="licGuideSub">Free to read does not always mean free to modify or resell. Here is the quick guide.</p>
+          </div>
+        </div>
+        <div class="lic-grid">
+          <div class="lic-card lic-card--green">
+            <span class="lic-badge">CC BY</span>
+            <h3 data-i18n="licCardByT">Creative Commons Attribution</h3>
+            <p data-i18n="licCardByD">Share, adapt, translate and use commercially — just give credit to the authors and link to the license.</p>
+          </div>
+          <div class="lic-card lic-card--teal">
+            <span class="lic-badge">CC BY-SA</span>
+            <h3 data-i18n="licCardBySaT">Attribution + ShareAlike</h3>
+            <p data-i18n="licCardBySaD">Commercial use and adaptation are allowed, but modified versions must carry the same CC BY-SA license.</p>
+          </div>
+          <div class="lic-card lic-card--amber">
+            <span class="lic-badge lic-badge--free" data-i18n="licFree">Free access</span>
+            <h3 data-i18n="licCardFreeT">Free to learn, not always open</h3>
+            <p data-i18n="licCardFreeD">Platforms marked Free access or OER may mix licenses. Check the specific book or course page before redistributing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <strong data-i18n="brand">Open Learning Atlas</strong>
+          <p data-i18n="footerNote">Curated from official OpenStax, Pressbooks Directory, Open Textbook Library and verified open-source learning indexes. Linked materials remain under their own licenses.</p>
+        </div>
+        <div class="footer__links">
+          <a href="https://github.com/nookery/learning-resources" target="_blank" rel="noopener">GitHub Repository</a>
+          <a href="https://github.com/nookery/learning-resources#readme" target="_blank" rel="noopener">README</a>
+          <a href="https://illustrations.coffic.cn/" target="_blank" rel="noopener">Cosy Illustrations</a>
+        </div>
+      </div>
+      <p class="ill-credit-line">
+        <span data-i18n="illCreditLabel">Illustrations by</span>
+        <a href="https://illustrations.coffic.cn/" target="_blank" rel="noopener">CofficLab, Cosy Illustrations</a>
+        · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+        · <span data-i18n="illModNote">Resized for web use</span>
+      </p>
+      <details class="credits-details">
+        <summary data-i18n="creditsSummary">View individual illustration credits (CC BY 4.0)</summary>
+        <ul class="credits-list" id="creditsList"></ul>
+      </details>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top" hidden>↑</button>
+
+  <script src="./app.js"></script>
+</body>
+</html>

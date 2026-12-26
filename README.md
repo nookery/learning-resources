@@ -4,6 +4,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+🌐 **Browse the website (bilingual, searchable, illustrated): https://nookery.github.io/learning-resources/**
+
 A curated master index of **open textbooks, OER repositories, free courses, self-learning curricula, and learning tools** with clear names and direct links.
 
 **Scale:** **3,130 unique URLs** across **16 subject categories** (3,138 category entries), listed below (top 50 per category) and in full in the bilingual `catalog/` files.
