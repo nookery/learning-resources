@@ -69,9 +69,15 @@
       tools: 'Tools',
       catUnit: 'links',
       sourceUrl: 'Source page',
-      topicsEyebrow: 'Focused exam prep packs',
-      topicsTitle: 'Exam & certification topics',
-      topicsSub: 'Each topic has its own dedicated page with only that exam\'s past papers, notes, practice tools and official portals. Click a track tag to jump straight to a sub-track.',
+      topicsEyebrow: 'Exam prep, skills & curiosity',
+      topicsTitle: 'Topics & learning paths',
+      topicsSub: '16 dedicated topic pages: 10 exam prep packs plus 6 self-learning packs. Open a topic page or click a track tag to jump straight to a sub-track.',
+      examGroupTitle: 'Exam & certification',
+      examGroupSub: 'Focused prep packs with past papers, notes, question banks and official portals.',
+      growthGroupTitle: 'Learning & growth',
+      growthGroupSub: 'Self-study packs for skills, languages, subjects and hobbies — built for curious learners, not just test-takers.',
+      examBannerEyebrow: 'Exam & certification pack',
+      growthBannerEyebrow: 'Learning & growth pack',
       topicResourcesTitle: 'Topic resources',
       topicSearchPh: 'Search within this topic...',
       allTracks: 'All tracks',
@@ -149,9 +155,15 @@
       tools: '工具',
       catUnit: '条',
       sourceUrl: '作品原页',
-      topicsEyebrow: '考试与考证专题',
-      topicsTitle: '专题精选 · 专注备考',
-      topicsSub: '每个专题拥有独立页面，只收录该专题的真题、笔记、刷题工具与官方入口。点击卡片进入专题页，点击标签可直达子方向。',
+      topicsEyebrow: '考试备考与自我成长',
+      topicsTitle: '专题广场',
+      topicsSub: '共 16 个独立专题：10 个考试考证专题专注备考冲刺，6 个学习成长专题聚焦自学技能与兴趣。点击卡片进入专题页，点击标签直达子方向。',
+      examGroupTitle: '考试考证',
+      examGroupSub: '专注备考冲刺：真题试卷、笔记讲义、题库工具与官方报名入口。',
+      growthGroupTitle: '学习成长',
+      growthGroupSub: '面向好奇心与自我提升：编程 AI、语言、学习方法、学科拓展与兴趣技能。',
+      examBannerEyebrow: '考试与考证专题',
+      growthBannerEyebrow: '学习成长专题',
       topicResourcesTitle: '本专题资料',
       topicSearchPh: '在本专题内搜索关键词……',
       allTracks: '全部方向',
@@ -434,8 +446,14 @@
   }
 
   function renderTopicsPlaza() {
-    const grid = $('topicGrid');
-    grid.innerHTML = (DATA.topics || []).map((t) => {
+    const topics = DATA.topics || [];
+    const examGrid = $('topicGrid');
+    const growthGrid = $('growthTopicGrid');
+    if (examGrid) examGrid.innerHTML = topics.filter((t) => (t.group || 'exam') === 'exam').map(topicCardHtml).join('');
+    if (growthGrid) growthGrid.innerHTML = topics.filter((t) => t.group === 'growth').map(topicCardHtml).join('');
+  }
+
+  function topicCardHtml(t) {
       const title = state.lang === 'zh' ? t.zh : t.en;
       const desc = state.lang === 'zh' ? t.desc_zh : t.desc_en;
       const count = (DATA.topic_items || []).filter((it) => it.tp && it.tp[t.id]).length;
@@ -453,7 +471,6 @@
           <div class="topic-card__tracks">${tags}</div>
         </div>
       </article>`;
-    }).join('');
   }
 
   function topicTrackHref(tid, trackId) {
@@ -467,7 +484,7 @@
     const count = (DATA.topic_items || []).filter((it) => it.tp && it.tp[topic.id]).length;
     $('topicCrumbCurrent').textContent = title;
     $('topicBanner').innerHTML = `<div class="topic-banner__copy">
-      <span class="eyebrow">${esc(d.topicsEyebrow)}</span>
+      <span class="eyebrow">${esc(topic.group === 'growth' ? d.growthBannerEyebrow : d.examBannerEyebrow)}</span>
       <h1 id="topicDetailHeading">${esc(title)}</h1>
       <p>${esc(desc)}</p>
       <div class="topic-banner__stats">

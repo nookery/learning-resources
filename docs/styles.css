@@ -376,6 +376,10 @@ html[data-theme="dark"] .back-top { color: #1a1205; }
 
 .topics-head { margin-bottom: 24px; }
 .topics-head h2 { margin-top: 12px; }
+.topic-group + .topic-group { margin-top: 44px; }
+.topic-group__head { margin-bottom: 18px; }
+.topic-group__head h3 { margin: 0 0 4px; font-size: 1.3rem; letter-spacing: -0.01em; }
+.topic-group__head p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
 
 .topic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .topic-card {

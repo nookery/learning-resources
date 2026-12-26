@@ -187,12 +187,25 @@
         </nav>
         <div class="section-head topics-head">
           <div>
-            <span class="eyebrow" data-i18n="topicsEyebrow">Focused exam prep packs</span>
-            <h2 id="topicsTitle" data-i18n="topicsTitle">Exam &amp; certification topics</h2>
-            <p data-i18n="topicsSub">Each topic has its own dedicated page with only that exam's past papers, notes, practice tools and official portals.</p>
+            <span class="eyebrow" data-i18n="topicsEyebrow">Exam prep, skills &amp; curiosity</span>
+            <h2 id="topicsTitle" data-i18n="topicsTitle">Topics &amp; learning paths</h2>
+            <p data-i18n="topicsSub">16 dedicated topic pages: 10 exam prep packs plus 6 self-learning packs. Open a topic page or click a track tag to jump straight to a sub-track.</p>
           </div>
         </div>
-        <div class="topic-grid" id="topicGrid"></div>
+        <section class="topic-group" data-topic-group="exam" aria-labelledby="examGroupTitle">
+          <div class="topic-group__head">
+            <h3 id="examGroupTitle" data-i18n="examGroupTitle">Exam &amp; certification</h3>
+            <p data-i18n="examGroupSub">Focused prep packs with past papers, notes, question banks and official portals.</p>
+          </div>
+          <div class="topic-grid" id="topicGrid"></div>
+        </section>
+        <section class="topic-group" data-topic-group="growth" aria-labelledby="growthGroupTitle">
+          <div class="topic-group__head">
+            <h3 id="growthGroupTitle" data-i18n="growthGroupTitle">Learning &amp; growth</h3>
+            <p data-i18n="growthGroupSub">Self-study packs for skills, languages, subjects and hobbies — built for curious learners, not just test-takers.</p>
+          </div>
+          <div class="topic-grid" id="growthTopicGrid"></div>
+        </section>
       </div>
     </section>
 

@@ -6,7 +6,7 @@
 
 🌐 **Browse the website (bilingual, searchable, illustrated): https://nookery.github.io/learning-resources/**
 
-🎯 **Exam & certification topics (Kaoyan, Gaokao, Zhongkao, CET-4/6, IELTS/TOEFL/GRE, civil service, teacher, law, ruankao, CPA — 10 dedicated pages): https://nookery.github.io/learning-resources/#topics**
+🎯 **Topics & learning paths (10 exam prep packs from Kaoyan/Gaokao to CPA + 6 self-learning packs: study skills, coding & AI, languages, K-12 subjects, college core courses and hobbies — 16 dedicated pages): https://nookery.github.io/learning-resources/#topics**
 
 A curated master index of **open textbooks, OER repositories, free courses, self-learning curricula, and learning tools** with clear names and direct links.
 
